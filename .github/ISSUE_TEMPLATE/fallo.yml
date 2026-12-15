@@ -25,7 +25,7 @@ body:
     id: version
     attributes:
       label: Versión del parche
-      placeholder: "v8"
+      placeholder: "Juego 1 · Pre-release 1"
     validations:
       required: true
   - type: dropdown
@@ -58,8 +58,9 @@ body:
     validations:
       required: true
   - type: checkboxes
-    id: japones
+    id: sha256
     attributes:
       label: Comprobación
       options:
         - label: He comprobado que el SHA-256 de mi GAME.cpk original coincide con el de la guía.
+          required: true
