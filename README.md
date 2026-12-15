@@ -21,12 +21,15 @@
 </p>
 
 Parches fan en **español castellano** para los juegos japoneses de
-**Diabolik Lovers** en PS Vita, traducidos **desde el japonés**. Se reparten como
+**Diabolik Lovers** en PS Vita, traducidos **desde el japonés** con ayuda de IA
+(Claude) y revisados por mí ([créditos](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md)). Se reparten como
 parches **xdelta**: no llevan ningún archivo del juego, se aplican sobre tu
 propia copia.
 
 El objetivo es una traducción completa: diálogos, elecciones, menús, texto del
 sistema y texturas con texto, con tildes y eñes, sin frases cortadas.
+
+> 🧪 **Probado hasta ahora:** Vita3K en PC (Windows). **Sin probar todavía:** PS Vita con rePatch y Vita3K en Android; sus guías siguen el método habitual de cada herramienta.
 
 <a id="por-que-hago-esto"></a>
 
@@ -51,7 +54,7 @@ así que va a su ritmo. Lo pruebo todo en Vita3K y, al final, en mi propia Vita 
 
 | # | Juego | Title ID | Estado |
 |---|---|---|---|
-| 1 | Diabolik Lovers Limited V Edition | `PCSG00272` | 🧪 Texto 96,8 % · UI 84 % · pre-release ([detalles](https://github.com/liln0e/diabolik-lovers-vita-es#progreso-juego-1)) |
+| 1 | Diabolik Lovers Limited V Edition | `PCSG00272` | 🧪 Texto 96,8 % · UI 84 % · pre-release ([detalles](#progreso-juego-1)) |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Pendiente |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Pendiente |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Pendiente |
@@ -65,13 +68,13 @@ así que va a su ritmo. Lo pruebo todo en Vita3K y, al final, en mi propia Vita 
 **Texto: 96,8 %** (25.065 de 25.887 mensajes)
 
 - Traducidos: el prólogo, las 6 rutas, las 396 elecciones, los menús y los textos del sistema.
-- Faltan 822 mensajes de escenas para adultos (452 de la ruta de Laito y 370 de la de Subaru). Esas líneas las traduce liln0e y, mientras tanto, salen en japonés.
+- Faltan 822 mensajes de escenas para adultos (452 de la ruta de Laito y 370 de la de Subaru). Esas líneas las traduzco yo y, mientras tanto, salen en japonés.
 - Se cuenta por mensajes (cada bloque de texto que sale en pantalla), no por palabras.
 
 **Interfaz: 84 %** (27 de las 32 imágenes con texto)
 
-- Las 27 son nuestras y están en castellano: pantalla del nombre, títulos de capítulo, Historial, Estado, Opciones, galería, música, vídeos, Heaven, perfiles, aviso legal y avisos de «After desbloqueado».
-- Las otras 5 se quedan, por ahora, como en el juego japonés: el logo, el menú del sistema, los valores de Opciones, los nombres de Elige personaje y la pantalla de Elige capítulo. Las nuestras no cabían o se leían mal, y las estamos rehaciendo.
+- Las 27 son propias y están en castellano: pantalla del nombre, títulos de capítulo, Historial, Estado, Opciones, galería, música, vídeos, Heaven, perfiles, aviso legal y avisos de «After desbloqueado».
+- Las otras 5 se quedan, por ahora, como en el juego japonés: el logo, el menú del sistema, los valores de Opciones, los nombres de Elige personaje y la pantalla de Elige capítulo. Las mías no cabían o se leían mal, y las estoy rehaciendo.
 
 **Lo que no cuenta** (ni suma ni resta):
 

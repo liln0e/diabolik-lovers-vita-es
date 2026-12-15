@@ -1,6 +1,7 @@
 # 🚀 Instalación
 
 > 🧪 Guía en preparación: el parche del juego 1 todavía está en pruebas.
+> **Probado hasta ahora:** Vita3K en PC (Windows). **Sin probar todavía:** PS Vita con rePatch y Vita3K en Android; sus guías siguen el método habitual de cada herramienta.
 
 Hace falta tu propia copia del juego japonés. El parche es un archivo
 **xdelta**: no lleva ningún archivo del juego, solo los cambios. Se aplica sobre
@@ -39,11 +40,16 @@ descifrado con [VitaShell](https://github.com/TheOfficialFloW/VitaShell):
 |---|---|---|---|
 | 1 · Limited V Edition (`PCSG00272`) | 01.00 | 982.757.424 B | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
 
+Después de parchear, el `GAME-es.cpk` de la pre-release 1 debe dar
+`E10691888054B0C65781C8F1E8540CE68E428375A2B165C96AAD2FB1E51BEAE7`.
+
 En Windows, desde PowerShell, en la carpeta del archivo:
 
 ```powershell
 Get-FileHash .\GAME.cpk -Algorithm SHA256
 ```
+
+En Linux o en Android (con Termux): `sha256sum GAME.cpk`. En macOS: `shasum -a 256 GAME.cpk`.
 
 Si el hash no coincide, el parche no se puede aplicar a esa copia.
 

@@ -14,7 +14,7 @@
 
 ## Fuentes consultadas (solo como contexto y referencia técnica)
 - Guía de traducciones de **dialovers-translations** (Tumblr, blog inactivo), para los 6 juegos: https://www.tumblr.com/dialovers-translations/622198730628775936/diabolik-lovers-english-translations-masterlist
-- Solo juego 1: parche inglés de fans del equipo Otogetranslations (v1.1). Copia de respaldo de su página: https://www.gamebrew.org/wiki/Diabolik_Lovers_Limited_V_Edition_English_Patch_Vita
+- Solo juego 1: parche inglés de fans del equipo Otogetranslations (v1.1). Página en GameBrew: https://www.gamebrew.org/wiki/Diabolik_Lovers_Limited_V_Edition_English_Patch_Vita
 
 Las personas y proyectos citados no han participado en este parche ni lo respaldan: se mencionan como fuentes consultadas.
 
