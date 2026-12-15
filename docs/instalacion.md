@@ -75,7 +75,7 @@ una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
 **Línea de comandos: [xdelta3](https://github.com/jmacd/xdelta)**
 
 ```
-xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease1-r2-GAME.xdelta GAME-es.cpk
+xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease1-GAME.xdelta GAME-es.cpk
 ```
 
 Al acabar, comprueba que el SHA-256 de `GAME-es.cpk` coincide con el que pone en la Release.
