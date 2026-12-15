@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Diabolik Lovers · PS Vita · Parche fan en castellano">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1029"/>
+      <stop offset="0.55" stop-color="#3b1a5c"/>
+      <stop offset="1" stop-color="#7a2a6e"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c77dff"/>
+      <stop offset="1" stop-color="#ff7ab6"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .s{animation:tw 3s ease-in-out infinite}
+      .s2{animation-delay:1s}.s3{animation-delay:2s}
+      @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+      .bob{animation:bob 2.4s ease-in-out infinite}
+      @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+      @media (prefers-reduced-motion: reduce){.s,.bob{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <circle cx="1010" cy="95" r="58" fill="#ffd1ea" opacity=".14"/>
+  <g fill="#ffd1ea">
+    <circle class="s" cx="760" cy="58" r="2.5"/><circle class="s s2" cx="1120" cy="200" r="2"/>
+    <circle class="s s3" cx="690" cy="240" r="2"/><circle class="s" cx="1150" cy="260" r="2.5"/>
+    <circle class="s s2" cx="610" cy="40" r="1.8"/><circle class="s s3" cx="840" cy="250" r="1.8"/>
+  </g>
+  <text class="t" x="70" y="122" font-size="60" font-weight="700" fill="url(#txt)">Diabolik Lovers</text>
+  <text class="t" x="72" y="172" font-size="26" fill="#efe6ff">Parche fan en castellano · PS Vita</text>
+  <text class="t" x="72" y="216" font-size="20" fill="#cdb8ef">traducido del japonés · rePatch · Vita3K · xdelta</text>
+  <!-- murcielago pixel-art -->
+  <g transform="translate(860 110)"><g class="bob">
+    <g transform="scale(10)">
+      <rect x="0" y="2" width="2" height="1" fill="#9d4edd"/>
+      <rect x="1" y="3" width="4" height="1" fill="#9d4edd"/>
+      <rect x="2" y="4" width="4" height="2" fill="#9d4edd"/>
+      <rect x="3" y="6" width="2" height="1" fill="#9d4edd"/>
+      <rect x="20" y="2" width="2" height="1" fill="#9d4edd"/>
+      <rect x="17" y="3" width="4" height="1" fill="#9d4edd"/>
+      <rect x="16" y="4" width="4" height="2" fill="#9d4edd"/>
+      <rect x="17" y="6" width="2" height="1" fill="#9d4edd"/>
+      <rect x="8" y="0" width="1" height="2" fill="#c77dff"/>
+      <rect x="13" y="0" width="1" height="2" fill="#c77dff"/>
+      <rect x="6" y="2" width="10" height="5" rx="1" fill="#c77dff"/>
+      <rect x="8" y="3" width="2" height="2" fill="#ff7ab6"/>
+      <rect x="12" y="3" width="2" height="2" fill="#ff7ab6"/>
+      <rect x="9" y="6" width="1" height="1" fill="#ffd1ea"/>
+      <rect x="12" y="6" width="1" height="1" fill="#ffd1ea"/>
+      <rect x="8" y="7" width="6" height="2" rx="1" fill="#9d4edd"/>
+    </g>
+  </g></g>
+</svg>

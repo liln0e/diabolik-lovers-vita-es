@@ -1,0 +1,13 @@
+# Nunca al repo: archivos del juego ni tablas con texto del juego
+*.cpk
+*.pkg
+*.bin
+*.PUP
+*.sfo
+*.vpk
+*.sav
+*.gbin
+*.tsv
+jp/
+en/
+trabajo/

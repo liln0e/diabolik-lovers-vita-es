@@ -1,0 +1,102 @@
+# 🚀 Instalación
+
+> 🧪 Guía en preparación: el parche del juego 1 todavía está en pruebas.
+
+Hace falta tu propia copia del juego japonés. El parche es un archivo
+**xdelta**: no lleva ningún archivo del juego, solo los cambios. Se aplica sobre
+tu `GAME.cpk` y crea uno nuevo en castellano, que luego copias al emulador o a
+la consola.
+
+Resumen:
+
+1. [Saca tu `GAME.cpk`](#1-saca-tu-gamecpk) (de Vita3K o de la Vita).
+2. [Comprueba que es el correcto](#2-comprueba-que-es-el-correcto).
+3. [Aplica el parche xdelta](#3-aplica-el-parche-xdelta) (en PC o en Android).
+4. Instálalo: [Vita3K (PC y Android)](#4a-instalar-en-vita3k-pc-y-android) o [PS Vita con rePatch](#4b-instalar-en-ps-vita-con-repatch).
+
+## 1. Saca tu GAME.cpk
+
+**Vita3K (PC y Android).** Con el juego instalado en el emulador, el archivo
+está dentro de la carpeta de datos de Vita3K, en:
+
+```
+ux0/app/PCSG00272/data/GAME.cpk
+```
+
+Cópialo a otra carpeta para trabajar con él (y guarda el original).
+
+**PS Vita.** El `GAME.cpk` de la consola está cifrado, así que hay que copiarlo
+descifrado con [VitaShell](https://github.com/TheOfficialFloW/VitaShell):
+
+1. En VitaShell, entra en `ux0:app`, ponte encima de la carpeta `PCSG00272` y pulsa △ → **Open decrypted**.
+2. Entra en `data`, marca `GAME.cpk` con □ y pulsa △ → **Copy**.
+3. Vuelve a la raíz `ux0:` con ○ y pulsa △ → **Paste**. Espera sin dejar que la consola se suspenda.
+4. Pásalo al PC (por USB o FTP desde VitaShell).
+
+## 2. Comprueba que es el correcto
+
+| Juego | Versión | Tamaño | SHA-256 |
+|---|---|---|---|
+| 1 · Limited V Edition (`PCSG00272`) | 01.00 | 982.757.424 B | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
+
+En Windows, desde PowerShell, en la carpeta del archivo:
+
+```powershell
+Get-FileHash .\GAME.cpk -Algorithm SHA256
+```
+
+Si el hash no coincide, el parche no se puede aplicar a esa copia.
+
+## 3. Aplica el parche xdelta
+
+Descarga el `.xdelta` de la [Release](https://github.com/liln0e/diabolik-lovers-vita-es/releases) del juego y aplícalo con
+una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
+**parche** es el `.xdelta`, y el resultado llámalo `GAME-es.cpk`.
+
+**PC (Windows, Linux o macOS), con ventana: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)**
+
+1. Haz una copia de tu `GAME.cpk` y llámala `GAME-es.cpk`: Delta Patcher modifica el archivo que le das.
+2. Abre Delta Patcher y, en *Original file*, elige `GAME-es.cpk`.
+3. En *XDelta patch*, elige el `.xdelta`.
+4. Pulsa *Apply patch*.
+
+**Android: [UniPatcher](https://github.com/btimofeev/UniPatcher)** (también en F-Droid)
+
+1. Copia el `GAME.cpk` y el `.xdelta` al móvil.
+2. En UniPatcher, elige el `.xdelta` como parche y el `GAME.cpk` como archivo original.
+3. Aplica el parche y guarda el resultado.
+
+**Línea de comandos: [xdelta3](https://github.com/jmacd/xdelta)**
+
+```
+xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease1-GAME.xdelta GAME-es.cpk
+```
+
+Al acabar, comprueba que el SHA-256 de `GAME-es.cpk` coincide con el que pone en la Release.
+
+## 4a. Instalar en Vita3K (PC y Android)
+
+Es igual en PC y en Android:
+
+1. Cierra Vita3K del todo.
+2. Guarda una copia del original: `ux0/app/PCSG00272/data/GAME.cpk` (dentro de la carpeta de datos de Vita3K).
+3. Copia `GAME-es.cpk` en esa misma carpeta, con el nombre `GAME.cpk`, encima del original.
+4. Abre Vita3K y juega.
+
+Para volver al japonés, copia de nuevo el original.
+
+## 4b. Instalar en PS Vita con rePatch
+
+Hace falta el plugin [rePatch reDux0](https://github.com/dots-tb/rePatch-reDux0)
+instalado ([instrucciones de instalación](https://github.com/dots-tb/rePatch-reDux0/wiki/)).
+Con rePatch el juego original de `ux0:app` no se toca: el archivo nuevo va en
+una carpeta aparte.
+
+1. Conecta la Vita al PC con VitaShell (USB o FTP).
+2. Crea la carpeta `ux0:rePatch/PCSG00272/data/` si no existe.
+3. Copia `GAME-es.cpk` dentro, con el nombre `GAME.cpk`.
+4. Desconecta, reinicia la consola y abre el juego.
+
+Para volver al japonés, borra `ux0:rePatch/PCSG00272/data/GAME.cpk`.
+
+> 💡 Antes de tocar nada en la consola, haz una copia de tus partidas.

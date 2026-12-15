@@ -1,0 +1,25 @@
+name: 💜 Sugerencia de traducción
+description: Una frase que suena rara, una errata o una idea para mejorar el texto.
+title: "[Texto] "
+labels: ["traducción"]
+body:
+  - type: input
+    id: donde
+    attributes:
+      label: Juego, ruta y capítulo
+      placeholder: "Juego 1 · Kanato · Maniac 02"
+    validations:
+      required: true
+  - type: textarea
+    id: frase
+    attributes:
+      label: La frase
+      description: Copia la frase tal como sale en el juego (o una captura).
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Tu propuesta y por qué
+    validations:
+      required: false
