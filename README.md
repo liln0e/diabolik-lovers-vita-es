@@ -125,7 +125,7 @@ La traducción, las guías y las imágenes propias del parche están bajo
 sin uso comercial y con la misma licencia. El juego y sus recursos son de sus
 titulares y no entran en esta licencia (texto japonés, gráficos, música y voces).
 
-© 2026 Noelia Castro. El archivo [LICENSE](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE) contiene el texto legal completo de la licencia, en inglés.
+© 2026 Noelia Castro Rodríguez. El archivo [LICENSE](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE) contiene el texto legal completo de la licencia, en inglés.
 
 ## 💜 Agradecimientos
 
