@@ -2,6 +2,9 @@
 
 ## Juego 1 · Limited V Edition
 
+### Pre-release 1, revisión 2 (15-12-2026)
+- Solo cambia el `.xdelta`: se le quitaron rutas de carpetas de mi PC que la herramienta guardaba en la cabecera. El juego parcheado es idéntico (mismo SHA-256 del resultado). La revisión 1 sigue publicada sin cambios.
+
 ### Pre-release 1 (15-12-2026)
 - Texto al 96,8 %: prólogo, las 6 rutas, elecciones, menús y textos del sistema. Faltan 822 mensajes de escenas para adultos (Laito y Subaru), que salen en japonés.
 - Interfaz al 84 %: 27 de las 32 imágenes con texto son propias; las otras 5 se quedan como en el juego japonés mientras las rehago.
