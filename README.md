@@ -38,7 +38,8 @@ imágenes con texto, con tildes y eñes y sin frases cortadas.
 *Looking for a Diabolik Lovers Spanish patch? [Read this page in English](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/README.en.md).*
 
 <p align="center">
-  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip"><b>⬇️ Descargar el instalador para Vita3K (Windows)</b></a><br>
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Windows.exe"><b>⬇️ Descargar el launcher para Windows</b></a><br>
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-macOS.zip">macOS</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Linux">Linux</a> · <a href="https://liln0e.github.io/diabolik-lovers-vita-es/launcher/">Android (web)</a><br>
   <a href="#instalacion">Cómo se usa</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">PS Vita, Android, iPhone, Linux y macOS</a>
 </p>
 
@@ -130,14 +131,14 @@ Estos datos son de la **pre-release 1**, la versión publicada.
 |---|---|---|
 | 1 · Pre-release 1 del juego 1 | Prólogo, 6 rutas, elecciones, menús y 27 imágenes (texto 96,8 %, UI 84 %) | ✅ Publicada |
 | 2 · Interfaz nueva | Toda la interfaz rehecha desde cero, con tildes y eñes | 🎨 En marcha |
-| 3 · Launcher | Un solo programa para los 6 juegos: Windows, Linux y macOS, y una web para Android | 🛠️ En marcha |
+| 3 · Launcher | Un solo programa para los 6 juegos: Windows, Linux y macOS, y una web para Android | ✅ Publicado |
 | 4 · Pre-release 2 | Cuando la interfaz nueva y todas las funciones estén al 100 % en el juego | ⏳ Siguiente |
 | 5 · Escenas para adultos | 822 mensajes (452 de Laito y 370 de Subaru), lo último antes de la versión oficial | ✍️ Al final |
 | 6 · Prueba en PS Vita | rePatch, tildes, rendimiento y partidas en una consola real | ⏳ Pendiente |
 | 7 · Primera versión oficial | Juego 1 al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
 | 8 · Juego 2 | MORE,BLOOD Limited V Edition | 💤 Después |
 
-Ahora mismo estoy haciendo y probando la interfaz nueva y el launcher; todavía no están publicados. La segunda versión seguirá siendo pre-release porque las escenas para adultos, que traduzco yo, van al final.
+Ahora mismo estoy haciendo y probando la interfaz nueva; todavía no está publicada. La segunda versión seguirá siendo pre-release porque las escenas para adultos, que traduzco yo, van al final.
 
 No hay fechas, y más allá del juego 1 no prometo nada: el resto llegará si sale bien (｡•̀ᴗ-)✧
 
@@ -159,27 +160,29 @@ copia es la correcta antes de parchear.
 
 Hace falta tu propia copia del juego japonés.
 
-**En Windows con Vita3K, lo fácil es el instalador:**
+Puedes hacerlo con el launcher o a mano; el resultado es el mismo.
 
-1. Descarga [DL1-castellano-instalador-Vita3K.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip) y extráelo entero.
-2. Cierra Vita3K y haz doble clic en `INSTALAR.cmd`.
-3. Pulsa **Instalar en castellano**.
+**Con el launcher (Vita3K)**
+
+1. Descárgalo para [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-macOS.zip) o [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Linux). En Android se usa la [versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/).
+2. Cierra Vita3K y abre el launcher. Si Windows o macOS te avisan, [aquí explico cómo seguir](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#avisos).
+3. Pulsa **Instalar**.
 
 <p align="center">
-  <img src="docs/capturas/instalador.png" alt="Ventana del instalador, con los botones Instalar en castellano y Volver al japonés" width="520">
+  <img src="docs/capturas/launcher.png" alt="Ventana del launcher con los seis juegos y el botón Instalar en el primero" width="620">
 </p>
 
 Encuentra el juego solo, comprueba que tu copia es la correcta, guarda el
-original al lado y te deja volver al japonés con un botón. No hay que instalar
-nada más ni pide permisos de administrador. Si Windows te avisa al abrirlo,
-[aquí explico por qué](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#aviso-windows).
+original al lado y te deja volver al japonés con un botón. Sirve para los seis
+juegos: cuando salga otra traducción, aparecerá en el mismo launcher.
+
+**A mano (Vita3K y PS Vita)**
+
+Aplicas el parche xdelta a tu `GAME.cpk` y lo cambias tú. Está
+[explicado paso a paso](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#a-mano).
 
 **¿Pantalla negra, no guarda o vienes del parche inglés?** Mira la
 [ayuda](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#pantalla-negra) y las [preguntas frecuentes](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#preguntas).
-
-Para lo demás, la guía completa está en [docs/instalacion.md](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md): cómo sacar
-tu `GAME.cpk`, cómo aplicar el parche xdelta (en PC o en Android) y cómo
-instalarlo.
 
 * 💻📱 [Vita3K (PC y Android)](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#4a-instalar-en-vita3k-pc-y-android)
 * 🕹️ [PS Vita con rePatch](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#4b-instalar-en-ps-vita-con-repatch)
@@ -196,10 +199,12 @@ Todos los créditos y las fuentes consultadas están en [CREDITS.md](https://git
 
 ## 📄 Licencia
 
-La traducción, el instalador, las guías y las imágenes propias del parche están bajo
+La traducción, los parches, el instalador, las guías y las imágenes propias del parche están bajo
 [CC BY-NC-SA 4.0](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE) (texto legal en inglés): puedes compartirlas y adaptarlas citando la fuente,
 sin uso comercial y con la misma licencia. El juego y sus recursos son de sus
 titulares y no entran en esta licencia (texto japonés, gráficos, música y voces); tampoco lo que se ve de él en las capturas.
+
+El código del [launcher](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/launcher) tiene su propia licencia, [MIT](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/launcher/LICENSE).
 
 © 2026 Noelia Castro Rodríguez
 

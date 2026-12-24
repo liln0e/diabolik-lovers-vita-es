@@ -76,14 +76,14 @@ These figures are for **pre-release 1**, the published version.
 |---|---|---|
 | 1 · Game 1 pre-release 1 | Prologue, 6 routes, choices, menus and 27 images (text 96.8%, UI 84%) | ✅ Released |
 | 2 · New UI | The whole UI redone from scratch, with accents and ñ | 🎨 In progress |
-| 3 · Launcher | A single program for all 6 games: Windows, Linux and macOS, plus a web version for Android | 🛠️ In progress |
+| 3 · Launcher | A single program for all 6 games: Windows, Linux and macOS, plus a web version for Android | ✅ Released |
 | 4 · Pre-release 2 | When the new UI and every feature are 100% working in the game | ⏳ Next |
 | 5 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Last |
 | 6 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
 | 7 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
 | 8 · Game 2 | MORE,BLOOD Limited V Edition | 💤 Later |
 
-Right now I am building and testing the new UI and the launcher; neither is released yet. The second version will still be a pre-release because the adult scenes, which I translate myself, come last.
+Right now I am building and testing the new UI; it is not released yet. The second version will still be a pre-release because the adult scenes, which I translate myself, come last.
 
 There are no dates: I work on this in my free time.
 
@@ -91,20 +91,23 @@ There are no dates: I work on this in my free time.
 
 You need your own copy of the Japanese game, version 01.00.
 
-**Vita3K on Windows**
+You can use the launcher or do it by hand. The result is the same.
 
-1. Download [DL1-castellano-instalador-Vita3K.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip) and extract all of it.
-2. Close Vita3K and double-click `INSTALAR.cmd`.
-3. Click **Instalar en castellano** (install in Spanish). To undo it, click **Volver al japonés** (back to Japanese).
+**With the launcher (Vita3K)**
 
-The installer finds the game, checks its SHA-256 and keeps your original next to
-the new file. Windows may warn you because the installer is not signed. It has
-no `.exe`, and you can [read its code](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/instalador).
+1. Download it for [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-macOS.zip) or [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Linux). On Android, use the [web version](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) with the ZIP of your decrypted game.
+2. Close Vita3K and open the launcher.
+3. Click **Instalar** (install). To undo it, click **Volver al japonés** (back to Japanese).
 
-If you already use another patch, the installer looks for your original Japanese
+It finds the game, checks its SHA-256 and keeps your original next to the new
+file. It is not signed, so the system will warn you. On Windows, click **More
+info** and then **Run anyway**. On macOS, go to **System Settings** → **Privacy &
+Security** and click **Open Anyway**. You can [read its code](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/launcher) (MIT licence).
+
+If you already use another patch, the launcher looks for your original Japanese
 `GAME.cpk` in the game folder, or lets you choose it.
 
-**Vita3K on Android, Linux or macOS**
+**By hand, on any system**
 
 1. Apply the `.xdelta` from [Releases](https://github.com/liln0e/diabolik-lovers-vita-es/releases) to your decrypted `GAME.cpk` with Delta Patcher, UniPatcher or xdelta3.
 2. Close Vita3K and keep a copy of the original `ux0/app/PCSG00272/data/GAME.cpk`.

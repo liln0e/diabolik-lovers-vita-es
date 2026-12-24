@@ -1,0 +1,63 @@
+{
+  "formato": 1,
+  "juegos": [
+    {
+      "numero": 1,
+      "plataforma": "vita3k",
+      "id": "PCSG00272",
+      "nombre": "Haunted Dark Bridal",
+      "subtitulo": "Limited V Edition",
+      "version": "Pre-release 1",
+      "archivos": [
+        {
+          "nombre": "GAME.cpk",
+          "original": {
+            "bytes": 982757424,
+            "sha256": "5b1158fdfb70c3a5d99ec1b77a44b235c021f031da86432d72b6a9bee43c009f"
+          },
+          "resultado": {
+            "bytes": 1063659568,
+            "sha256": "e10691888054b0c65781c8f1e8540ce68e428375a2b165c96aad2fb1e51beae7"
+          },
+          "parche": {
+            "nombre": "DL1-castellano-prerelease1-launcher.xdelta",
+            "bytes": 18403501,
+            "sha256": "db5577787e2afdf6dbf344f47902911de1ec0310b5e150758fc29e3b8706e9ca",
+            "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-prerelease1-launcher.xdelta"
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "plataforma": "vita3k",
+      "id": "PCSG00476",
+      "nombre": "More, Blood",
+      "subtitulo": "Limited V Edition"
+    },
+    {
+      "numero": 3,
+      "plataforma": "vita3k",
+      "id": "PCSG00472",
+      "nombre": "Vandead Carnival"
+    },
+    {
+      "numero": 4,
+      "plataforma": "vita3k",
+      "id": "PCSG00530",
+      "nombre": "Dark Fate"
+    },
+    {
+      "numero": 5,
+      "plataforma": "vita3k",
+      "id": "PCSG00826",
+      "nombre": "Lunatic Parade"
+    },
+    {
+      "numero": 6,
+      "plataforma": "vita3k",
+      "id": "PCSG00910",
+      "nombre": "Lost Eden"
+    }
+  ]
+}

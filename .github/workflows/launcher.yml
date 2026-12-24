@@ -1,0 +1,46 @@
+name: Launcher
+on:
+  push:
+    branches: [main, prueba-launcher]
+    paths: ['launcher/**', '.github/workflows/launcher.yml']
+permissions:
+  contents: read
+jobs:
+  prueba:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    defaults:
+      run: {shell: bash, working-directory: launcher}
+    env: {PYTHONUTF8: '1'}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: '3.13'}
+      - uses: actions/setup-go@v6
+        with: {go-version: '1.27.5', cache: false}
+      - run: go test . ./nucleo && bash construir.sh && ls -l sal
+      - name: Preparar juegos de mentira
+        run: |
+          python -m pip install -q playwright
+          python -m playwright install --with-deps chromium firefox webkit > /dev/null
+          SISTEMAS="$(go env GOOS)/$(go env GOARCH)" bash pruebas/preparar.sh "$PWD/mundo"
+      - name: App de principio a fin
+        run: python pruebas/e2e.py mundo mundo/launcher-$(go env GOOS)$(go env GOEXE) 2>&1 | tail -15
+      - name: Web en los tres motores
+        if: always()
+        run: |
+          mal=; for n in chromium firefox ${{ runner.os != 'Windows' && 'webkit' || '' }}; do python pruebas/e2e_web.py mundo sal/web $n 2>&1 | tail -12 || mal="$mal $n"; done
+          [ -z "$mal" ] || { echo "Falla:$mal"; exit 1; }
+      - name: Aviso de macOS
+        if: always() && runner.os == 'macOS'
+        run: |
+          A="sal/DL en castellano.app"; codesign --verify --deep --strict --verbose=2 "$A"; mkdir d; ditto -x -k sal/DL-castellano-macOS.zip d
+          xattr -w com.apple.quarantine "0081;00000000;Safari;" "d/DL en castellano.app"; spctl --assess --type execute -vv "d/DL en castellano.app" || true
+          "$A/Contents/MacOS/launcher" -sin-navegador & sleep 3; pgrep -fl MacOS/launcher
+      - uses: actions/upload-artifact@v5
+        if: always()
+        with: {name: "launcher-${{ matrix.os }}", path: launcher/sal, retention-days: 5}
