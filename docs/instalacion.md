@@ -7,19 +7,22 @@
 
 ## La forma fácil: Vita3K en Windows
 
+**Ayuda rápida:** [pantalla negra](#pantalla-negra) · [partidas y versión de Vita3K](#partidas) · [preguntas frecuentes](#preguntas)
+
 1. Descarga [DL1-castellano-instalador-Vita3K.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip).
 2. Clic derecho en el ZIP y **Extraer todo**.
 3. Cierra Vita3K y haz doble clic en `INSTALAR.cmd`.
 4. Pulsa **Instalar en castellano**. Cuando ponga «¡Listo!», abre Vita3K y juega.
 
-Necesitas Windows 10 u 11, el juego japonés ya instalado en Vita3K y 1,2 GB
+Necesitas Windows 10 u 11, Vita3K con el firmware y las fuentes instalados, el juego japonés ya instalado en Vita3K y 1,2 GB
 libres en ese disco. Para volver atrás, abre otra vez el instalador y pulsa
 **Volver al japonés**.
 
 | Si pasa esto | Haz esto |
 |---|---|
 | «No encuentro el juego» | Pulsa **Elegir carpeta…** y elige la carpeta de Vita3K, o la carpeta `PCSG00272` del juego |
-| «Este GAME.cpk no es el original» | Lleva otro parche o es otra versión. Reinstala el juego japonés en Vita3K y abre otra vez el instalador |
+| «Este GAME.cpk no es el original» | Lleva otro parche, como el inglés. Si guardaste el japonés, pulsa **Elegir mi GAME.cpk original…**. Si no, [copia tus partidas](#partidas) y reinstala el juego japonés |
+| Pantalla negra al abrir el juego | Mira [Pantalla negra](#pantalla-negra) |
 | «Vita3K está abierto» | Ciérralo del todo, también en la bandeja del sistema, y pulsa otra vez |
 | «Windows no me deja escribir» | Mueve Vita3K fuera de «Archivos de programa» |
 | Se fue la luz a medias | Abre otra vez el instalador y pulsa **Instalar en castellano**: recupera el original y empieza de nuevo |
@@ -76,7 +79,7 @@ descifrado con [VitaShell](https://github.com/TheOfficialFloW/VitaShell):
 
 | Juego | Versión | Tamaño | SHA-256 |
 |---|---|---|---|
-| 1 · Limited V Edition (`PCSG00272`) | 01.00 | 982.757.424 B | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
+| 1 · Haunted Dark Bridal (Limited V Edition) (`PCSG00272`) | 01.00 | 982.757.424 B | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
 
 Después de parchear, el `GAME-es.cpk` de la pre-release 1 debe dar
 `E10691888054B0C65781C8F1E8540CE68E428375A2B165C96AAD2FB1E51BEAE7`.
@@ -120,19 +123,34 @@ Al acabar, comprueba que el SHA-256 de `GAME-es.cpk` coincide con el que pone en
 
 ## 4a. Instalar en Vita3K (PC y Android)
 
-Es igual en PC y en Android:
+**En PC (Windows, Linux o macOS):**
 
 1. Cierra Vita3K del todo.
 2. Guarda una copia del original: `ux0/app/PCSG00272/data/GAME.cpk` (dentro de la carpeta de datos de Vita3K).
-3. Copia `GAME-es.cpk` en esa misma carpeta, con el nombre `GAME.cpk`, encima del original.
+3. Copia `GAME-es.cpk` en esa misma carpeta, con el nombre `GAME.cpk`, encima del original. Tiene que quedar un solo archivo llamado así.
 4. Abre Vita3K y juega.
 
 Para volver al japonés, copia de nuevo el original.
 
+<a id="android"></a>
+
+**En Android (sin probar por mí).** El archivo y la carpeta son los mismos, pero
+desde Android 11 el sistema no deja entrar en las carpetas de otras aplicaciones
+con un explorador normal. Otras personas lo han resuelto así:
+
+- con un explorador que sí llegue a esa carpeta, como Material Files, o con ayuda de Shizuku;
+- o cambiando el `GAME.cpk` dentro del ZIP del juego antes de instalarlo en Vita3K. Solo vale si el ZIP es de una copia descifrada.
+
+Si lo pruebas, cuéntame en un [issue](https://github.com/liln0e/diabolik-lovers-vita-es/issues) qué móvil tienes y si ha funcionado.
+
 ## 4b. Instalar en PS Vita con rePatch
 
-Hace falta el plugin [rePatch reDux0](https://github.com/dots-tb/rePatch-reDux0)
-instalado ([instrucciones de instalación](https://github.com/dots-tb/rePatch-reDux0/wiki/)).
+> 🧪 Sin probar todavía en una consola real.
+
+Hace falta el plugin [rePatch reLoaded](https://github.com/SonicMastr/rePatch-reLoaded/releases),
+que sustituye a rePatch reDux0 (ya no se actualiza). Según sus autores, funciona
+hasta el firmware 3.74 y también con cartuchos. Se instala
+[igual que reDux0](https://github.com/dots-tb/rePatch-reDux0/wiki/).
 Con rePatch el juego original de `ux0:app` no se toca: el archivo nuevo va en
 una carpeta aparte.
 
@@ -144,3 +162,62 @@ una carpeta aparte.
 Para volver al japonés, borra `ux0:rePatch/PCSG00272/data/GAME.cpk`.
 
 > 💡 Antes de tocar nada en la consola, haz una copia de tus partidas.
+
+<a id="pantalla-negra"></a>
+
+## 🖤 Pantalla negra o no arranca
+
+Lo primero es saber si el juego funciona **en japonés**. En Windows, pulsa
+**Volver al japonés** en el instalador; a mano, vuelve a poner tu `GAME.cpk` original.
+
+**Si en japonés funciona**, el problema está en el archivo del parche:
+
+1. Comprueba que tu juego es el `PCSG00272`. Cada juego necesita su propio parche.
+2. Mira que en la carpeta `data` haya un solo `GAME.cpk` y que su SHA-256 sea [el del resultado](#2-comprueba-que-es-el-correcto).
+3. Instálalo otra vez, mejor con el [instalador](#instalador-windows).
+
+**Si en japonés tampoco funciona**, el problema está en Vita3K o en el juego:
+
+1. Instala los **dos** paquetes de Sony: el firmware y las fuentes ([guía oficial de Vita3K](https://vita3k.org/quickstart)). Si te sale un aviso de que faltan las fuentes, es el segundo.
+2. En los ajustes gráficos de Vita3K, pon **Vulkan** y resolución **1×**, guarda y reinicia Vita3K.
+3. Actualiza el controlador de la tarjeta gráfica y [Visual C++ 2015-2022 (x64)](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist).
+4. [Copia tus partidas](#partidas) y reinstala el juego.
+5. Si el ordenador es antiguo, prueba con OpenGL en vez de Vulkan.
+
+**Fondos negros o naranjas, o rayas:** es el paso 2, Vulkan y 1×.
+
+<a id="partidas"></a>
+
+## 💾 Partidas y versión de Vita3K
+
+- **Al guardar, ✕ acepta y ○ cancela**, al revés que en el resto del juego. Si pulsas ○, no se guarda.
+- Tus partidas están en `ux0/user/00/savedata/PCSG00272`. Copia esa carpeta antes de actualizar Vita3K o reinstalar el juego.
+- La versión con la que he probado el parche es la [4437](https://github.com/Vita3K/Vita3K-builds/releases/tag/4437). Con la 4583, a mí se me cerró al autoguardar; no sé si le pasa a todo el mundo. Si la tuya va bien, no hace falta que la cambies.
+
+<a id="preguntas"></a>
+
+## ❓ Preguntas frecuentes
+
+**¿Qué juego es este?** *Haunted Dark Bridal (Limited V Edition)*, el primero, con el código `PCSG00272`.
+
+**Ya tengo el parche inglés, ¿puedo poner este?** Sí, pero no encima: hace falta el
+`GAME.cpk` japonés. El instalador lo busca en la carpeta del juego, aunque tenga
+otro nombre, y si no lo encuentra te deja elegirlo. Si no lo guardaste,
+[copia tus partidas](#partidas) y reinstala el juego japonés.
+
+**¿Por qué tengo bloqueados los capítulos 9 y 10, o algún final?** No es un fallo:
+dependen de los puntos que ganas con tus elecciones.
+
+**¿Vale para PSP, iPhone o Switch?** No. Solo para la versión de PS Vita, en la consola
+o en Vita3K. Los parcheadores web tampoco son buena idea: el archivo pesa casi 1 GB.
+
+**¿Qué teclas uso en el PC?** Las que trae Vita3K:
+
+| Vita | Teclado | Vita | Teclado |
+|---|---|---|---|
+| ✕ | X | L / R | Q / E |
+| ○ | C | START | Intro |
+| □ | Z | SELECT | Mayús derecha |
+| △ | V | Cruceta | Flechas |
+
+**No está aquí lo mío.** Mira los [problemas conocidos](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/PROBLEMAS_CONOCIDOS.md) o abre un [issue](https://github.com/liln0e/diabolik-lovers-vita-es/issues).

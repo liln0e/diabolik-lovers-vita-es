@@ -5,7 +5,7 @@ el capítulo, si juegas en Vita o en Vita3K (y su versión) y una captura.
 
 Origen: **juego** (pasa también en el japonés original) · **Vita3K** · **parche** · **sin diagnosticar**.
 
-## Juego 1 · Limited V Edition (pre-release 1)
+## Juego 1 · Haunted Dark Bridal (Limited V Edition) (pre-release 1)
 
 > 💡 **Consejo:** deja el nombre por defecto de la protagonista (Yui Komori). Así evitas los fallos 3 a 6 de esta tabla.
 
@@ -29,5 +29,7 @@ Origen: **juego** (pasa también en el japonés original) · **Vita3K** · **par
 | Problema | Juego | Estado |
 |---|---|---|
 | En el diálogo de guardado, ✕ acepta y ○ cancela | Todos | normal en Vita3K, no es del parche |
+| Fondos negros o naranjas, o rayas | Todos | pon Vulkan y resolución 1× ([guía](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#pantalla-negra)) |
+| Vita3K 4583 se cierra al autoguardar | 1 | visto en un PC, sin causa confirmada; con la 4437 va bien |
 | Fallos gráficos (sprites rotos, personajes que desaparecen) | 5 · Lunatic Parade | ya reportado en Vita3K ([Vita3K #660](https://github.com/Vita3K/compatibility/issues/660)) |
 | Fallos gráficos | 6 · Lost Eden | ya reportado en Vita3K ([Vita3K #659](https://github.com/Vita3K/compatibility/issues/659)) |

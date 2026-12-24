@@ -1,4 +1,5 @@
 DIABOLIK LOVERS LIMITED V EDITION EN CASTELLANO
+HAUNTED DARK BRIDAL (PCSG00272)
 Instalador para Vita3K en Windows 10 y 11 · Pre-release 1
 
 CÓMO SE USA
@@ -8,6 +9,15 @@ CÓMO SE USA
 
 Necesitas el juego japonés (PCSG00272) ya instalado en Vita3K y 1,2 GB libres.
 El original se guarda al lado y puedes volver a él con «Volver al japonés».
+
+SI YA TENÍAS OTRO PARCHE (POR EJEMPLO, EL INGLÉS)
+El instalador busca tu GAME.cpk japonés en la carpeta del juego, aunque tenga otro
+nombre. Si no lo encuentra, te deja elegirlo. Si no lo guardaste, copia tus partidas
+(ux0\user\00\savedata\PCSG00272) y reinstala el juego japonés en Vita3K.
+
+AL JUGAR
+- En la pantalla de guardado, ✕ acepta y ○ cancela.
+- Si los fondos salen negros, pon Vulkan y resolución 1× en los ajustes de Vita3K.
 
 SI WINDOWS AVISA AL ABRIRLO
 Es normal: el instalador no lleva firma digital, que es de pago. Pulsa «Más

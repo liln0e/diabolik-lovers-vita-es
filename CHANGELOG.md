@@ -1,9 +1,11 @@
 # 📝 Cambios
 
-## Juego 1 · Limited V Edition
+## Juego 1 · Haunted Dark Bridal (Limited V Edition)
 
 ### Instalador para Vita3K en Windows (24-12-2026)
 - Instala la pre-release 1 con un botón, guarda el original y permite volver al japonés. La traducción es la misma: no hace falta volver a instalarla.
+- Si vienes de otro parche, busca tu `GAME.cpk` japonés aunque tenga otro nombre, o te deja elegirlo.
+- Guía nueva: pantalla negra, partidas, Android y preguntas frecuentes.
 - Web del proyecto, capturas, hoja de ruta y README en inglés.
 
 ### Pre-release 1 (15-12-2026)

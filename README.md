@@ -81,7 +81,7 @@ así que va a su ritmo. Lo pruebo todo en Vita3K y, al final, en mi propia Vita 
 
 | # | Juego | Title ID | Estado |
 |---|---|---|---|
-| 1 | Diabolik Lovers Limited V Edition | `PCSG00272` | 🧪 Texto 96,8 % · UI 84 % · pre-release ([detalles](#progreso-juego-1)) |
+| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Texto 96,8 % · UI 84 % · pre-release ([detalles](#progreso-juego-1)) |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Pendiente |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Pendiente |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Pendiente |
@@ -165,6 +165,9 @@ Encuentra el juego solo, comprueba que tu copia es la correcta, guarda el
 original al lado y te deja volver al japonés con un botón. No hay que instalar
 nada más ni pide permisos de administrador. Si Windows te avisa al abrirlo,
 [aquí explico por qué](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#aviso-windows).
+
+**¿Pantalla negra, no guarda o vienes del parche inglés?** Mira la
+[ayuda](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#pantalla-negra) y las [preguntas frecuentes](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#preguntas).
 
 Para lo demás, la guía completa está en [docs/instalacion.md](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md): cómo sacar
 tu `GAME.cpk`, cómo aplicar el parche xdelta (en PC o en Android) y cómo

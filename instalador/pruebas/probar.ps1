@@ -66,6 +66,22 @@ try {
     $d = New-Game $vieja; [IO.File]::WriteAllBytes((Join-Path $d 'GAME.cpk.japones'), $orig); (New-Motor).Instalar($d)
     Assert-True 'actualizar una version anterior nuestra, sin restos' (((Get-FileSha $d 'GAME.cpk') -eq $R) -and ((Get-Names $d) -eq 'GAME.cpk,GAME.cpk.japones'))
 
+    foreach ($nom in 'GAME.cpk_bak', 'GAME - copia.cpk') {
+        $d = New-Game $otro; [IO.File]::WriteAllBytes((Join-Path $d 'GAME.cpk.japones'), $malo); [IO.File]::WriteAllBytes((Join-Path $d $nom), $orig); (New-Motor).Instalar($d)
+        Assert-True "encuentra el original llamado [$nom] y aparta el danado" (((Get-FileSha $d 'GAME.cpk') -eq $R) -and ((Get-FileSha $d 'GAME.cpk.japones') -eq $O) -and ((Get-FileSha $d 'GAME.cpk.japones.otro') -eq (Get-Sha $malo)))
+        (New-Motor).Restaurar($d); Assert-True '  y vuelve al japones' ((Get-FileSha $d 'GAME.cpk') -eq $O)
+    }
+    $d = New-Game $null; [IO.File]::WriteAllBytes((Join-Path $d 'GAME.cpk_bak'), $orig); (New-Motor).Instalar($d)
+    Assert-True 'sin GAME.cpk pero con el original al lado: instala' (((Get-FileSha $d 'GAME.cpk') -eq $R) -and ((Get-Names $d) -eq 'GAME.cpk,GAME.cpk.japones'))
+    $fuera = Join-Path $raiz 'mi copia.cpk'; [IO.File]::WriteAllBytes($fuera, $orig)
+    $d = New-Game $otro; $x = New-Motor; $x.Elegido = $fuera; $x.Instalar($d)
+    Assert-True 'original elegido en otra carpeta: instala y no lo mueve' (((Get-FileSha $d 'GAME.cpk') -eq $R) -and ((Get-FileSha $d 'GAME.cpk.japones') -eq $O) -and [IO.File]::Exists($fuera) -and ((Get-FileSha $d 'GAME.cpk.anterior') -eq (Get-Sha $otro)))
+    [IO.File]::WriteAllBytes($fuera, $malo); $d = New-Game $otro; $x = New-Motor; $x.Elegido = $fuera
+    Assert-True 'elegido que no es el original: se niega' ((Get-Error { $x.Instalar($d) }) -like '*has elegido no es*')
+    Assert-True 'y no toca nada' ((Get-Names $d) -eq 'GAME.cpk')
+    $d = New-Game $orig; [IO.File]::WriteAllBytes((Join-Path $d 'GAME.cpk.japones.parcial'), $otro); (New-Motor).Instalar($d)
+    Assert-True 'corte copiando el original: limpia el resto' ((Get-Names $d) -eq 'GAME.cpk,GAME.cpk.japones')
+
     'Parche danado'
     $px = Join-Path $pk 'parche.xdelta'; $roto = [byte[]]$xd.Clone(); $roto[60] = $roto[60] -bxor 255; [IO.File]::WriteAllBytes($px, $roto)
     $d = New-Game $orig
@@ -98,6 +114,10 @@ try {
     [IO.File]::WriteAllText((Join-Path $e 'config.yml'), "a: 1`npref-path: $v\`n"); Assert-True 'desde config.yml (pref-path)' ($B::DesdeCarpeta($e, 'PCSG00272') -eq $d)
     [IO.File]::WriteAllText((Join-Path $e 'config.yml'), "pref-path: `"$($v.Replace('\','\\'))`"`n"); Assert-True 'pref-path entre comillas' ($B::DesdeCarpeta($e, 'PCSG00272') -eq $d)
     Assert-True 'carpeta sin juego: nada' ($null -eq $B::DesdeCarpeta($pk, 'PCSG00272'))
+
+    $o2 = Join-Path $raiz 'otra\ux0\app\PCSG00826\data'; [void][IO.Directory]::CreateDirectory($o2); [IO.File]::WriteAllBytes((Join-Path $o2 'STORY.cpk'), $otro)
+    Assert-True 'otro juego de la saga: lo reconoce' ($B::OtroJuego((Join-Path $raiz 'otra'), 'PCSG00272') -like 'LUNATIC*')
+    Assert-True 'y no lo confunde con el nuestro' (($null -eq $B::DesdeCarpeta((Join-Path $raiz 'otra'), 'PCSG00272')) -and ($null -eq $B::OtroJuego($v, 'PCSG00272')))
 
     'Informe'
     $l = [DLCastellano.Ventana]::Limpiar("Error en 'C:\Users\Ana Ruiz\Vita3K\GAME.cpk' y D:\Mis cosas\x.cs:line 3")

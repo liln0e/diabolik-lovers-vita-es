@@ -42,7 +42,7 @@ From pre-release 1 of game 1, running in Vita3K.
 
 | # | Game | Title ID | Status |
 |---|---|---|---|
-| 1 | Diabolik Lovers Limited V Edition | `PCSG00272` | 🧪 Pre-release: text 96.8%, UI 84% |
+| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release: text 96.8%, UI 84% |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Not started |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Not started |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Not started |
@@ -91,13 +91,16 @@ The installer finds the game, checks its SHA-256 and keeps your original next to
 the new file. Windows may warn you because the installer is not signed. It has
 no `.exe`, and you can [read its code](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/instalador).
 
+If you already use another patch, the installer looks for your original Japanese
+`GAME.cpk` in the game folder, or lets you choose it.
+
 **Vita3K on Android, Linux or macOS**
 
 1. Apply the `.xdelta` from [Releases](https://github.com/liln0e/diabolik-lovers-vita-es/releases) to your decrypted `GAME.cpk` with Delta Patcher, UniPatcher or xdelta3.
 2. Close Vita3K and keep a copy of the original `ux0/app/PCSG00272/data/GAME.cpk`.
-3. Put the result in its place, with the name `GAME.cpk`.
+3. Put the result in its place, with the name `GAME.cpk`. On Android 11 or later, the system blocks that folder for normal file managers. I have not tested Android yet.
 
-**PS Vita with [rePatch reDux0](https://github.com/dots-tb/rePatch-reDux0)**
+**PS Vita with [rePatch reLoaded](https://github.com/SonicMastr/rePatch-reLoaded/releases)**
 
 Apply the `.xdelta` in the same way, then copy the result to
 `ux0:rePatch/PCSG00272/data/GAME.cpk`. The game in `ux0:app` is not modified.
@@ -108,6 +111,10 @@ Apply the `.xdelta` in the same way, then copy the result to
 | Result of pre-release 1 | `E10691888054B0C65781C8F1E8540CE68E428375A2B165C96AAD2FB1E51BEAE7` |
 
 ## 🧩 Something wrong?
+
+- **Saving:** in the save screen, ✕ accepts and ○ cancels.
+- **Black screen:** first check that the game runs in Japanese without the patch. Vita3K needs two Sony packages, firmware and fonts, and works best here with Vulkan at 1×.
+- **Vita3K version:** I tested the patch with build [4437](https://github.com/Vita3K/Vita3K-builds/releases/tag/4437).
 
 Check the [known issues](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/PROBLEMAS_CONOCIDOS.md) (in Spanish), or open an
 [issue](https://github.com/liln0e/diabolik-lovers-vita-es/issues) with the route, the chapter and a screenshot. English is fine.

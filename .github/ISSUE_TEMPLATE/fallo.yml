@@ -7,13 +7,14 @@ body:
     attributes:
       value: |
         ¡Gracias por avisar! (｡•̀ᴗ-)✧ Cuantos más detalles, antes lo encuentro.
+        ¿Pantalla negra o no guarda? Mira antes la [ayuda](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#pantalla-negra).
         No pegues enlaces para descargar juegos ni archivos del juego.
   - type: dropdown
     id: juego
     attributes:
       label: Juego
       options:
-        - 1 · Limited V Edition (PCSG00272)
+        - 1 · Haunted Dark Bridal (Limited V Edition) (PCSG00272)
         - 2 · MORE,BLOOD Limited V Edition (PCSG00476)
         - 3 · VANDEAD CARNIVAL (PCSG00472)
         - 4 · DARK FATE (PCSG00530)
@@ -44,10 +45,26 @@ body:
       label: Versión de Vita3K (si usas Vita3K)
       placeholder: "0.2.1 build 4437"
   - type: input
+    id: sistema
+    attributes:
+      label: Sistema y tarjeta gráfica (si usas Vita3K)
+      placeholder: "Windows 11 · NVIDIA RTX 3060 · Vulkan 1×"
+  - type: dropdown
+    id: japones
+    attributes:
+      label: ¿Pasa también en japonés, sin el parche?
+      description: En Windows puedes comprobarlo con «Volver al japonés» en el instalador.
+      options:
+        - No lo he probado
+        - Sí, pasa igual
+        - No, solo con el parche
+    validations:
+      required: true
+  - type: input
     id: donde
     attributes:
-      label: Ruta y capítulo
-      placeholder: "Ayato · Dark 03"
+      label: Ruta y capítulo, o en qué momento
+      placeholder: "Ayato · Dark 03, o al abrir el juego"
     validations:
       required: true
   - type: textarea
@@ -63,4 +80,4 @@ body:
       label: Comprobación
       options:
         - label: He comprobado que el SHA-256 de mi GAME.cpk original coincide con el de la guía.
-          required: true
+          required: false

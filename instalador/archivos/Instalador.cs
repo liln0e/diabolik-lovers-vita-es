@@ -229,6 +229,7 @@ namespace DLCastellano
         public const string Cpk = "GAME.cpk";
         public const string Copia = "GAME.cpk.japones";      // el original, guardado al lado
         public const string Temporal = "GAME.cpk.parcial";   // solo existe mientras se instala
+        public const string TemporalCopia = "GAME.cpk.japones.parcial";
         public const string Otro = "GAME.cpk.anterior";      // otro parche que hubiera antes
 
         readonly Parche P;
@@ -258,13 +259,79 @@ namespace DLCastellano
             return Estado.Desconocido;
         }
 
-        public bool HayCopia(string data) { return Tam(Path.Combine(data, Copia)) == P.TamOriginal; }
+        // Archivos con el tamaño del original, tengan el nombre que tengan
+        // (GAME.cpk_bak, «GAME - copia.cpk»…), en data y en la carpeta del juego.
+        public List<string> Candidatos(string data)
+        {
+            var l = new List<string>();
+            string copia = Path.Combine(data, Copia);
+            if (Tam(copia) == P.TamOriginal) l.Add(copia);
+            foreach (string c in new[] { data, Path.GetDirectoryName(data) })
+                try
+                {
+                    foreach (string f in Directory.GetFiles(c))
+                    {
+                        string n = Path.GetFileName(f);
+                        if (n.Equals(Cpk, StringComparison.OrdinalIgnoreCase) || n.EndsWith(".parcial") || f == copia) continue;
+                        if (Tam(f) == P.TamOriginal) l.Add(f);
+                    }
+                }
+                catch (Exception) { }
+            return l;
+        }
+
+        public bool HayCopia(string data) { return Candidatos(data).Count > 0; }
+
+        // GAME.cpk original elegido a mano (puede estar en otra carpeta o disco).
+        public string Elegido;
+        public bool PareceOriginal(string f) { return Tam(f) == P.TamOriginal; }
+
+        // Deja el japonés, ya comprobado, guardado como GAME.cpk.japones.
+        bool AsegurarCopia(string data, int desde, int hasta)
+        {
+            string copia = Path.Combine(data, Copia);
+            foreach (string f in Candidatos(data))
+            {
+                if (Sha(f, "Comprobando el original guardado", desde, hasta) != P.ShaOriginal) continue;
+                if (f != copia) { Apartar(copia); File.Move(f, copia); }
+                return true;
+            }
+            if (Elegido == null) return false;
+            if (!PareceOriginal(Elegido) || Sha(Elegido, "Comprobando el archivo elegido", desde, hasta) != P.ShaOriginal)
+                throw new Aviso("El archivo que has elegido no es el GAME.cpk japonés original de la versión 01.00. No he cambiado nada.");
+            Espacio(data, P.TamOriginal + P.TamResultado);
+            string tmp = Path.Combine(data, TemporalCopia);
+            try
+            {
+                using (var o = new FileStream(Elegido, FileMode.Open, FileAccess.Read, FileShare.Read, 1, FileOptions.SequentialScan))
+                using (var d = new FileStream(tmp, FileMode.Create, FileAccess.Write, FileShare.None, 1))
+                {
+                    var b = new byte[4 << 20]; int n;
+                    while ((n = o.Read(b, 0, b.Length)) > 0) { Parar(); d.Write(b, 0, n); Avance("Guardando el original", hasta); }
+                    d.Flush(true);
+                }
+                if (Sha(tmp, "Comprobando la copia", hasta, hasta) != P.ShaOriginal) throw new Aviso("El original no se ha copiado bien. No he cambiado nada.");
+                Apartar(copia); File.Move(tmp, copia);
+            }
+            finally { if (File.Exists(tmp)) Borrar(tmp); }
+            return true;
+        }
+
+        static void Apartar(string f) { if (File.Exists(f)) File.Move(f, NombreLibre(f + ".otro")); }
+
+        void Espacio(string data, long hace)
+        {
+            hace += 64L << 20;
+            if (EspacioLibre(data) < hace)
+                throw new Aviso("Falta espacio en el disco del juego: hacen falta unos " + Math.Ceiling(hace / 1e8) / 10 + " GB libres.");
+        }
 
         // Si un corte de luz dejó la instalación a medias, el juego vuelve a su sitio.
         public bool Recuperar(string data)
         {
-            string cpk = Path.Combine(data, Cpk), copia = Path.Combine(data, Copia), tmp = Path.Combine(data, Temporal);
+            string cpk = Path.Combine(data, Cpk), copia = Path.Combine(data, Copia), tmp = Path.Combine(data, Temporal), tmp2 = Path.Combine(data, TemporalCopia);
             bool algo = false;
+            if (File.Exists(tmp2)) { Borrar(tmp2); algo = true; }
             if (!File.Exists(cpk) && File.Exists(copia)) { File.Move(copia, cpk); algo = true; }
             if (File.Exists(tmp)) { Borrar(tmp); algo = true; }
             return algo;
@@ -327,21 +394,17 @@ namespace DLCastellano
                 else if (P.Anteriores.ContainsKey(sha)) e = Estado.CastellanoAnterior;
                 else e = Estado.Desconocido;
             }
-            if (e == Estado.NoEncontrado) throw new Aviso("No encuentro el GAME.cpk del juego en esa carpeta.");
             if (e == Estado.Castellano) return;
 
             string fuente = cpk;
             if (e != Estado.Japones)
             {
-                if (!HayCopia(data) || Sha(copia, "Comprobando el original guardado", 20, 38) != P.ShaOriginal)
-                    throw new Aviso("Tu GAME.cpk no es el japonés original de la versión 01.00: puede llevar otro parche o estar dañado.\n\n" +
-                        "Vuelve a instalar el juego japonés en Vita3K y abre otra vez este instalador. No he cambiado nada.");
+                if (!AsegurarCopia(data, 20, 38))
+                    throw new Aviso("Tu GAME.cpk no es el japonés original de la versión 01.00: puede llevar otro parche o estar dañado. No he cambiado nada.\n\n" + Reinstalar(P));
                 fuente = copia;
             }
 
-            if (EspacioLibre(data) < P.TamResultado + (64L << 20))
-                throw new Aviso("Falta espacio en el disco del juego: hacen falta unos " +
-                    Math.Ceiling((P.TamResultado + (64L << 20)) / 1e8) / 10 + " GB libres.");
+            Espacio(data, P.TamResultado);
 
             try
             {
@@ -359,6 +422,11 @@ namespace DLCastellano
             }
             finally { if (File.Exists(tmp)) Borrar(tmp); }
             Avance("Listo", 100);
+        }
+
+        public static string Reinstalar(Parche p)
+        {
+            return "Si guardaste el original, elígelo con el botón. Si no, reinstala el juego japonés en Vita3K, pero copia antes tus partidas: están en ux0\\user\\00\\savedata\\" + p.TitleId + ".";
         }
 
         // Pone `nuevo` como GAME.cpk. Lo que había se borra solo si es nuestro.
@@ -402,10 +470,10 @@ namespace DLCastellano
             string cpk = Path.Combine(data, Cpk), copia = Path.Combine(data, Copia);
             Estado e = Mirar(data);
             if (e == Estado.Japones && Sha(cpk, "Comprobando tu juego", 0, 45) == P.ShaOriginal) return;
-            if (!File.Exists(copia))
-                throw new Aviso("No está el original guardado (" + Copia + "). Para volver al japonés, haz una copia de tus partidas y reinstala el juego en Vita3K.");
-            if (Sha(copia, "Comprobando el original guardado", 45, 75) != P.ShaOriginal)
-                throw new Aviso("El original guardado está dañado, así que no lo he usado. El juego sigue como estaba.");
+            bool habia = File.Exists(copia);
+            if (!AsegurarCopia(data, 45, 75))
+                throw new Aviso(habia ? "El original guardado está dañado, así que no lo he usado. El juego sigue como estaba."
+                    : "No encuentro el original guardado. " + Reinstalar(P));
             bool nuestro = false;
             if (e == Estado.Castellano || e == Estado.CastellanoAnterior)
             {
@@ -442,9 +510,20 @@ namespace DLCastellano
                     {
                         string d = Path.GetFullPath(Path.Combine(r, s));
                         if (d.IndexOf(id, StringComparison.OrdinalIgnoreCase) < 0) continue;
-                        if (File.Exists(Path.Combine(d, Motor.Cpk)) || File.Exists(Path.Combine(d, Motor.Copia))) return d;
+                        if (Directory.Exists(d) && Directory.GetFiles(d, "*.cpk*").Length > 0) return d;
                     }
                     catch (Exception) { }
+            return null;
+        }
+
+        public static readonly Dictionary<string, string> Saga = new Dictionary<string, string> {
+            { "PCSG00272", "Haunted Dark Bridal (Limited V Edition)" }, { "PCSG00476", "MORE,BLOOD" }, { "PCSG00472", "VANDEAD CARNIVAL" },
+            { "PCSG00530", "DARK FATE" }, { "PCSG00826", "LUNATIC PARADE" }, { "PCSG00910", "LOST EDEN" } };
+
+        // ¿Hay en esa carpeta otro juego de la saga? Devuelve su nombre.
+        public static string OtroJuego(string c, string id)
+        {
+            foreach (var j in Saga) if (j.Key != id && DesdeCarpeta(c, j.Key) != null) return j.Value + " (" + j.Key + ")";
             return null;
         }
 
@@ -471,11 +550,12 @@ namespace DLCastellano
             "appdata", "programdata", ".git", "windowsapps", "ux0" };
 
         // Primero los sitios normales; después busca Vita3K.exe, con límite de tiempo.
-        public static List<string> Buscar(string id, int segundos)
+        public static List<string> Buscar(string id, int segundos, List<string> otros)
         {
             var res = new List<string>();
             string rom = Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData);
             Anadir(res, DesdeCarpeta(Path.Combine(rom, "Vita3K", "Vita3K"), id));
+            Anadir(otros, OtroJuego(Path.Combine(rom, "Vita3K", "Vita3K"), id));
             Anadir(res, DesdeCarpeta(Path.Combine(rom, "Vita3K"), id));
             string loc = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
             Anadir(res, DesdeCarpeta(Path.Combine(loc, "Vita3K"), id));
@@ -493,7 +573,10 @@ namespace DLCastellano
                 try
                 {
                     if (File.Exists(Path.Combine(a.Key, "Vita3K.exe")) || Directory.Exists(Path.Combine(a.Key, "ux0", "app")))
+                    {
                         Anadir(res, DesdeCarpeta(a.Key, id));
+                        Anadir(otros, OtroJuego(a.Key, id));
+                    }
                     if (a.Value == 0) continue;
                     foreach (string d in Directory.GetDirectories(a.Key))
                     {
@@ -543,7 +626,8 @@ namespace DLCastellano
         readonly ProgressBar barra = new ProgressBar();
         readonly Boton instalar, volver, elegir, ayuda;
         Motor motor;
-        bool ocupado, sinActivar;
+        bool ocupado, sinActivar, pedirOriginal;
+        string otroJuego, elegido;
         string ultimoError = "";
 
         protected override bool ShowWithoutActivation { get { return sinActivar; } }
@@ -580,7 +664,7 @@ namespace DLCastellano
             Texto(detalle, "", 30, 208, 560, 74, Font, Claro);
             barra.SetBounds(30, 288, 560, 14); barra.Visible = false; Controls.Add(barra);
             instalar = Crear("Instalar en castellano", 30, 318, 330, 50, true, 0);
-            instalar.Click += delegate { if (ocupado) { motor.Cancelado = true; detalle.Text = "Cancelando…"; } else Lanzar(true); };
+            instalar.Click += delegate { if (ocupado) { motor.Cancelado = true; detalle.Text = "Cancelando…"; } else if (!pedirOriginal || ElegirOriginal()) Lanzar(true); };
             volver = Crear("Volver al japonés", 372, 318, 218, 50, false, 1);
             volver.Click += delegate { Lanzar(false); };
             ayuda = Crear("Ayuda y fallos", 30, 384, 140, 30, false, 4);
@@ -622,7 +706,7 @@ namespace DLCastellano
         void Buscar()
         {
             var w = new BackgroundWorker();
-            w.DoWork += delegate(object s, DoWorkEventArgs a) { a.Result = Buscador.Buscar(P.TitleId, 12); };
+            w.DoWork += delegate(object s, DoWorkEventArgs a) { var otros = new List<string>(); a.Result = Buscador.Buscar(P.TitleId, 12, otros); if (otros.Count > 0) otroJuego = otros[0]; };
             w.RunWorkerCompleted += delegate(object s, RunWorkerCompletedEventArgs a)
             {
                 if (a.Error == null) foreach (string d in (List<string>)a.Result) if (!lista.Items.Contains(d)) lista.Items.Add(d);
@@ -640,20 +724,42 @@ namespace DLCastellano
                 f.Description = "Elige la carpeta de Vita3K o la carpeta " + P.TitleId + " del juego."; f.ShowNewFolderButton = false;
                 if (f.ShowDialog(this) != DialogResult.OK) return;
                 string d = Buscador.DesdeCarpeta(f.SelectedPath, P.TitleId);
-                if (d == null) MessageBox.Show(this, "Ahí no está el juego.\n\nEn Vita3K, clic derecho en el juego y abre su carpeta: es la que se llama " + P.TitleId + ".", Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                string otro = d == null ? Buscador.OtroJuego(f.SelectedPath, P.TitleId) : null;
+                if (otro != null) MessageBox.Show(this, SoloPara(otro), Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                else if (d == null) MessageBox.Show(this, "Ahí no está el juego.\n\nEn Vita3K, clic derecho en el juego y abre su carpeta: es la que se llama " + P.TitleId + ".", Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
                 else Poner(d);
+            }
+        }
+
+        string SoloPara(string otro) { return "Tienes " + otro + ", pero este parche es solo para " + P.Juego + ", " + P.TitleId + "."; }
+
+        // Para quien viene de otro parche y guardó su GAME.cpk japonés.
+        bool ElegirOriginal()
+        {
+            using (var f = new OpenFileDialog())
+            {
+                f.Title = "Elige tu GAME.cpk japonés original"; f.Filter = "GAME.cpk y copias|*cpk*|Todos los archivos|*.*";
+                if (f.ShowDialog(this) != DialogResult.OK) return false;
+                if (!motor.PareceOriginal(f.FileName))
+                {
+                    MessageBox.Show(this, "Ese archivo no es el GAME.cpk japonés original: no tiene el mismo tamaño.\n\n" + Motor.Reinstalar(P), Text, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    return false;
+                }
+                elegido = f.FileName; return true;
             }
         }
 
         void Refrescar()
         {
             if (ocupado) return;
+            pedirOriginal = false; elegido = null;
             string d = lista.SelectedItem as string;
             instalar.Text = "Instalar en castellano";
             if (d == null)
             {
                 estado.Text = "No encuentro el juego";
-                detalle.Text = "Instala el juego japonés (" + P.TitleId + ") en Vita3K. Si ya lo tienes, pulsa «Elegir carpeta…» y elige la carpeta de Vita3K.";
+                detalle.Text = otroJuego != null ? SoloPara(otroJuego) + " Si también lo tienes, pulsa «Elegir carpeta…»."
+                    : "Instala el juego japonés (" + P.TitleId + ") en Vita3K. Si ya lo tienes, pulsa «Elegir carpeta…» y elige la carpeta de Vita3K.";
                 instalar.Enabled = volver.Enabled = false; return;
             }
             Estado e = motor.Mirar(d); bool copia = motor.HayCopia(d);
@@ -669,15 +775,17 @@ namespace DLCastellano
                     instalar.Enabled = false; break;
                 case Estado.CastellanoAnterior:
                     estado.Text = "Tienes una versión anterior del parche";
-                    detalle.Text = "Pulsa «Actualizar» para poner la nueva."; instalar.Text = "Actualizar"; instalar.Enabled = copia; break;
+                    detalle.Text = "Pulsa «Actualizar» para poner la nueva."; instalar.Text = "Actualizar"; if (!copia) PedirOriginal(); break;
                 default:
-                    estado.Text = "Este GAME.cpk no es el original";
-                    detalle.Text = copia
-                        ? "Parece que lleva otro parche, pero tengo guardado el japonés y puedo usarlo. Lo que hay ahora se conserva como " + Motor.Otro + "."
-                        : "Puede llevar otro parche o ser otra versión del juego. Reinstala el juego japonés en Vita3K y vuelve a abrir este instalador.";
-                    instalar.Enabled = copia; break;
+                    estado.Text = e == Estado.NoEncontrado ? "Falta el GAME.cpk del juego" : "Este GAME.cpk no es el original";
+                    if (copia) detalle.Text = "He encontrado al lado lo que parece el japonés original. Pulsa «Instalar» y lo compruebo antes de usarlo." +
+                        (e == Estado.NoEncontrado ? "" : " Lo que hay ahora se conserva como " + Motor.Otro + ".");
+                    else { detalle.Text = "Puede llevar otro parche, como el inglés. " + Motor.Reinstalar(P); PedirOriginal(); }
+                    break;
             }
         }
+
+        void PedirOriginal() { pedirOriginal = true; instalar.Text = "Elegir mi GAME.cpk original…"; }
 
         void Ocupar(bool si)
         {
@@ -688,7 +796,7 @@ namespace DLCastellano
         void Lanzar(bool poner)
         {
             string d = (string)lista.SelectedItem;
-            motor = new Motor(P);
+            motor = new Motor(P); motor.Elegido = elegido;
             Ocupar(true); estado.Text = poner ? "Instalando…" : "Volviendo al japonés…"; detalle.Text = "";
             var w = new BackgroundWorker(); w.WorkerReportsProgress = true;
             int ultimo = -1;
@@ -705,7 +813,7 @@ namespace DLCastellano
                 if (a.Error == null)
                 {
                     estado.Text = poner ? "¡Listo! Ya está en castellano" : "Hecho: el juego vuelve a estar en japonés";
-                    if (poner) detalle.Text = "Abre Vita3K y juega. Si algún día quieres el japonés, abre esto otra vez y pulsa «Volver al japonés».";
+                    if (poner) detalle.Text = "Abre Vita3K y juega.\n• Al guardar la partida, ✕ acepta y ○ cancela.\n• Si los fondos salen negros, pon Vulkan y resolución 1× en los ajustes de Vita3K.";
                 }
                 else if (a.Error is OperationCanceledException) { estado.Text = "Cancelado"; detalle.Text = "El juego sigue como estaba."; }
                 else
