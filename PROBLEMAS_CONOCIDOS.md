@@ -23,6 +23,7 @@ Origen: **juego** (pasa también en el japonés original) · **Vita3K** · **par
 | 10 | 5 imágenes siguen en japonés: logo, menú del sistema, valores de Opciones, nombres de Elige personaje y Elige capítulo | parche | las estoy rehaciendo |
 | 11 | La barra de ayuda de abajo sale sin tildes («Cambiar de pagina», «Menu del sistema») | parche | en estudio |
 | 12 | En Estado, «Grado S» y «Grado M» se leen con dificultad | parche | se mejorará al rehacer la imagen |
+| 13 | En 7 escenas con texto a pantalla completa se cuelan barras «/» entre las palabras | parche | corregido, saldrá en la pre-release 2 |
 
 ## Vita3K
 
