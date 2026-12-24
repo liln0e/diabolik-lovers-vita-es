@@ -190,7 +190,7 @@ Lo primero es saber si el juego funciona **en japonés**. En Windows, pulsa
 
 ## 💾 Partidas y versión de Vita3K
 
-- **Al guardar, ✕ acepta y ○ cancela**, al revés que en el resto del juego. Si pulsas ○, no se guarda.
+- **Al guardar, ✕ acepta y ○ cancela**, al revés que en el resto del juego. Sale marcado «No»: pasa a «Yes» y pulsa ✕. Si pulsas ○, no se guarda.
 - Tus partidas están en `ux0/user/00/savedata/PCSG00272`. Copia esa carpeta antes de actualizar Vita3K o reinstalar el juego.
 - La versión con la que he probado el parche es la [4437](https://github.com/Vita3K/Vita3K-builds/releases/tag/4437). Con la 4583, a mí se me cerró al autoguardar; no sé si le pasa a todo el mundo. Si la tuya va bien, no hace falta que la cambies.
 

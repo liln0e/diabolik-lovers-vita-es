@@ -4,6 +4,7 @@
 
 ### Instalador para Vita3K en Windows (24-12-2026)
 - Instala la pre-release 1 con un botón, guarda el original y permite volver al japonés. La traducción es la misma: no hace falta volver a instalarla.
+- Ventana con el estilo de los menús del juego, letra legible y tamaño correcto con cualquier escala de Windows.
 - Si vienes de otro parche, busca tu `GAME.cpk` japonés aunque tenga otro nombre, o te deja elegirlo.
 - Guía nueva: pantalla negra, partidas, Android y preguntas frecuentes.
 - Web del proyecto, capturas, hoja de ruta y README en inglés.

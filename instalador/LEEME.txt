@@ -16,7 +16,7 @@ nombre. Si no lo encuentra, te deja elegirlo. Si no lo guardaste, copia tus part
 (ux0\user\00\savedata\PCSG00272) y reinstala el juego japonés en Vita3K.
 
 AL JUGAR
-- En la pantalla de guardado, ✕ acepta y ○ cancela.
+- En la pantalla de guardado sale marcado «No»: pasa a «Yes» y pulsa ✕ (○ cancela).
 - Si los fondos salen negros, pon Vulkan y resolución 1× en los ajustes de Vita3K.
 
 SI WINDOWS AVISA AL ABRIRLO

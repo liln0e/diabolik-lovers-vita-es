@@ -600,15 +600,163 @@ namespace DLCastellano
 
     // ------------------------------------------------------------------- ventana
     // Botón que se sigue leyendo cuando está desactivado.
-    public class Boton : Button
+    // Colores y adornos inspirados en los menús del juego: papel, tinta y rojo sangre.
+    // Todo está dibujado aquí, sin imágenes del juego. Cada texto pasa de 4,5:1 de contraste
+    // y, con el modo de contraste alto de Windows, se usan los colores del sistema.
+    public static class Tema
     {
+        public static readonly bool Alto = SystemInformation.HighContrast;
+        public static readonly Color
+            Papel = C(244, 239, 231, SystemColors.Window), Hoja = C(255, 252, 247, SystemColors.Window),
+            PapelOscuro = C(231, 220, 205, SystemColors.Window), Tinta = C(30, 20, 22, SystemColors.WindowText),
+            Sangre = C(122, 20, 32, SystemColors.Highlight), SangreViva = C(150, 28, 42, SystemColors.Highlight),
+            SangreHonda = C(92, 12, 22, SystemColors.Highlight), Crema = C(255, 248, 240, SystemColors.HighlightText),
+            Noche = C(20, 12, 14, SystemColors.Window), SobreNoche = C(250, 244, 236, SystemColors.WindowText),
+            Tenue = C(226, 214, 202, SystemColors.WindowText), InicialNoche = C(240, 110, 120, SystemColors.WindowText),
+            InicialPapel = C(122, 20, 32, SystemColors.WindowText),
+            Apagado = C(221, 212, 202, SystemColors.Window), TextoApagado = C(92, 80, 76, SystemColors.GrayText);
+
+        static Color C(int r, int g, int b, Color sistema) { return Alto ? sistema : Color.FromArgb(r, g, b); }
+
+        public static void Estrella(Graphics g, Color c, float x, float y, float r)
+        {
+            var p = new PointF[8];
+            for (int i = 0; i < 8; i++)
+            {
+                double a = Math.PI * i / 4; float d = i % 2 == 0 ? r : r * 0.32F;
+                p[i] = new PointF(x + (float)Math.Cos(a) * d, y + (float)Math.Sin(a) * d);
+            }
+            using (var b = new SolidBrush(c)) g.FillPolygon(b, p);
+        }
+
+        // Salpicadura: tríos (x, y, radio). Las gotas grandes tienen el borde irregular, siempre igual.
+        public static void Mancha(Graphics g, Color c, float[] m)
+        {
+            var azar = new Random(7);
+            using (var b = new SolidBrush(c)) using (var t = new GraphicsPath(FillMode.Winding))
+            {
+                for (int i = 0; i < m.Length; i += 3)
+                {
+                    float r = m[i + 2]; int n = r < 7 ? 8 : 22; var p = new PointF[n];
+                    for (int j = 0; j < n; j++)
+                    {
+                        double a = 2 * Math.PI * j / n;
+                        float d = r < 7 ? r : r * (float)(j % 3 == 0 ? 1.0 + 0.38 * azar.NextDouble() : 0.78 + 0.14 * azar.NextDouble());
+                        p[j] = new PointF(m[i] + (float)Math.Cos(a) * d, m[i + 1] + (float)Math.Sin(a) * d);
+                    }
+                    t.AddClosedCurve(p, 0.6F);
+                }
+                g.FillPath(b, t);
+            }
+        }
+
+        // Voluta de esquina; sx y sy (1 o -1) la reflejan.
+        public static void Voluta(Graphics g, float x, float y, int sx, int sy)
+        {
+            using (var p = new Pen(Tinta, 1.8F))
+            {
+                p.StartCap = p.EndCap = LineCap.Round;
+                g.DrawBezier(p, x, y, x - 13 * sx, y, x - 15 * sx, y + 16 * sy, x - 5 * sx, y + 15 * sy);
+                g.DrawBezier(p, x - 5 * sx, y + 15 * sy, x + 1 * sx, y + 14 * sy, x - 1 * sx, y + 7 * sy, x - 6 * sx, y + 9 * sy);
+                g.DrawBezier(p, x - 9 * sx, y + 4 * sy, x - 12 * sx, y + 18 * sy, x - 8 * sx, y + 26 * sy, x - 11 * sx, y + 32 * sy);
+            }
+        }
+
+        public static Icon Gota()
+        {
+            using (var b = new Bitmap(32, 32)) using (var g = Graphics.FromImage(b)) using (var c = new GraphicsPath())
+            {
+                g.SmoothingMode = SmoothingMode.AntiAlias;
+                c.AddBezier(16, 1, 18, 9, 27, 14, 27, 20); c.AddBezier(27, 20, 27, 34, 5, 34, 5, 20); c.AddBezier(5, 20, 5, 14, 14, 9, 16, 1);
+                using (var r = new SolidBrush(Color.FromArgb(178, 30, 46))) g.FillPath(r, c);
+                using (var p = new Pen(Color.FromArgb(255, 236, 228), 1.6F)) g.DrawPath(p, c);
+                return Icon.FromHandle(b.GetHicon());
+            }
+        }
+    }
+
+    // Texto con la inicial en rojo, como los títulos de los menús del juego.
+    public class Titular : Label
+    {
+        public Color Inicial = Tema.InicialPapel;
         protected override void OnPaint(PaintEventArgs e)
         {
-            if (Enabled) { base.OnPaint(e); return; }
-            using (var b = new SolidBrush(BackColor)) e.Graphics.FillRectangle(b, ClientRectangle);
-            using (var l = new Pen(Color.FromArgb(104, 80, 130))) e.Graphics.DrawRectangle(l, 0, 0, Width - 1, Height - 1);
-            TextRenderer.DrawText(e.Graphics, Text, Font, ClientRectangle, Color.FromArgb(168, 148, 190),
-                TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter);
+            if (Text.Length == 0) return;
+            const TextFormatFlags M = TextFormatFlags.NoPadding | TextFormatFlags.NoPrefix | TextFormatFlags.SingleLine;
+            int n = 0; while (n < Text.Length - 1 && !char.IsLetter(Text[n])) n++;
+            string a = Text.Substring(0, n + 1);
+            int w = TextRenderer.MeasureText(e.Graphics, a, Font, Size.Empty, M).Width;
+            TextRenderer.DrawText(e.Graphics, a, Font, new Point(0, 0), Inicial, M);
+            TextRenderer.DrawText(e.Graphics, Text.Substring(n + 1), Font, new Rectangle(w, 0, Width - w, Height), ForeColor, M | TextFormatFlags.EndEllipsis);
+        }
+    }
+
+    // Desplegable con borde y flecha visibles también en pantallas ampliadas.
+    public class Lista : ComboBox
+    {
+        protected override void WndProc(ref Message m)
+        {
+            base.WndProc(ref m);
+            if (m.Msg != 0x000F || Tema.Alto) return;
+            using (var g = Graphics.FromHwnd(Handle))
+            {
+                int w = SystemInformation.VerticalScrollBarWidth + 4; float k = Font.Height / 16F, x = Width - w / 2F, y = Height / 2F;
+                Color c = Enabled ? Tema.Tinta : Tema.TextoApagado;
+                using (var b = new SolidBrush(Tema.Hoja)) g.FillRectangle(b, Width - w, 1, w - 1, Height - 2);
+                g.SmoothingMode = SmoothingMode.AntiAlias;
+                using (var b = new SolidBrush(Focused ? Tema.Sangre : c)) g.FillPolygon(b, new PointF[] { new PointF(x - 5 * k, y - 2.5F * k), new PointF(x + 5 * k, y - 2.5F * k), new PointF(x, y + 3.5F * k) });
+                g.SmoothingMode = SmoothingMode.Default;
+                using (var p = new Pen(Focused ? Tema.Sangre : c, Focused ? 2 : 1)) { p.Alignment = PenAlignment.Inset; g.DrawRectangle(p, 0, 0, Width - 1, Height - 1); }
+            }
+        }
+        protected override void OnGotFocus(EventArgs e) { base.OnGotFocus(e); Invalidate(); }
+        protected override void OnLostFocus(EventArgs e) { base.OnLostFocus(e); Invalidate(); }
+    }
+
+    public class Barra : Control
+    {
+        int valor;
+        public int Value { get { return valor; } set { valor = value; Invalidate(); } }
+        public Barra() { DoubleBuffered = true; TabStop = false; AccessibleRole = AccessibleRole.ProgressBar; AccessibleName = "Progreso"; }
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            using (var f = new SolidBrush(Tema.Hoja)) e.Graphics.FillRectangle(f, ClientRectangle);
+            using (var r = new SolidBrush(Tema.Sangre)) e.Graphics.FillRectangle(r, 0, 0, Width * valor / 100, Height);
+            using (var p = new Pen(Tema.Tinta)) e.Graphics.DrawRectangle(p, 0, 0, Width - 1, Height - 1);
+        }
+    }
+
+    public class Boton : Button
+    {
+        public bool Principal;
+        bool encima, pulsado;
+        protected override void OnMouseEnter(EventArgs e) { encima = true; Invalidate(); base.OnMouseEnter(e); }
+        protected override void OnMouseLeave(EventArgs e) { encima = false; Invalidate(); base.OnMouseLeave(e); }
+        protected override void OnMouseDown(MouseEventArgs e) { pulsado = true; Invalidate(); base.OnMouseDown(e); }
+        protected override void OnMouseUp(MouseEventArgs e) { pulsado = false; Invalidate(); base.OnMouseUp(e); }
+        protected override void OnEnabledChanged(EventArgs e) { encima = pulsado = false; Invalidate(); base.OnEnabledChanged(e); }
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            var g = e.Graphics; float k = Font.Height / (Principal ? 21F : 16F);
+            Color fondo = !Enabled ? Tema.Apagado : Principal ? (pulsado ? Tema.SangreHonda : encima ? Tema.SangreViva : Tema.Sangre)
+                : (pulsado || encima ? Tema.PapelOscuro : Tema.Hoja);
+            Color tinta = !Enabled ? Tema.TextoApagado : Principal ? Tema.Crema : Tema.Tinta;
+            using (var b = new SolidBrush(fondo)) g.FillRectangle(b, ClientRectangle);
+            using (var p = new Pen(Enabled ? Tema.Tinta : Tema.TextoApagado)) g.DrawRectangle(p, 0, 0, Width - 1, Height - 1);
+            if (Principal)
+            {
+                int m = (int)(4 * k);
+                using (var p = new Pen(tinta)) g.DrawRectangle(p, m, m, Width - 1 - 2 * m, Height - 1 - 2 * m);
+                g.SmoothingMode = SmoothingMode.AntiAlias;
+                Tema.Estrella(g, tinta, 22 * k, Height / 2F, 7 * k); Tema.Estrella(g, tinta, Width - 22 * k, Height / 2F, 7 * k);
+                g.SmoothingMode = SmoothingMode.Default;
+            }
+            if (Focused && ShowFocusCues)
+            {
+                int m = (int)(Principal ? 7 * k : 3 * k);
+                using (var p = new Pen(tinta, Math.Max(2, (int)(2 * k)))) g.DrawRectangle(p, m, m, Width - 1 - 2 * m, Height - 1 - 2 * m);
+            }
+            TextRenderer.DrawText(g, Text, Font, ClientRectangle, tinta, TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPrefix);
         }
     }
 
@@ -617,13 +765,13 @@ namespace DLCastellano
         [DllImport("user32.dll")] static extern bool SetProcessDPIAware();
 
         const string Web = "https://github.com/liln0e/diabolik-lovers-vita-es";
-        static readonly Color Rosa = Color.FromArgb(255, 122, 182), Lila = Color.FromArgb(199, 125, 255),
-            Fondo = Color.FromArgb(27, 16, 41), Claro = Color.FromArgb(255, 232, 245), Panel = Color.FromArgb(46, 28, 68);
+        [DllImport("dwmapi.dll")] static extern int DwmSetWindowAttribute(IntPtr h, int cual, ref int valor, int tam);
 
         readonly Parche P;
-        readonly ComboBox lista = new ComboBox();
-        readonly Label estado = new Label(), detalle = new Label();
-        readonly ProgressBar barra = new ProgressBar();
+        readonly Lista lista = new Lista();
+        readonly Titular estado = new Titular();
+        readonly Label detalle = new Label();
+        readonly Barra barra = new Barra();
         readonly Boton instalar, volver, elegir, ayuda;
         Motor motor;
         bool ocupado, sinActivar, pedirOriginal;
@@ -637,39 +785,39 @@ namespace DLCastellano
             P = Parche.Leer(carpeta);
             motor = new Motor(P);
             SuspendLayout();
-            Text = "Diabolik Lovers en castellano"; ClientSize = new Size(620, 430);
+            Text = "Diabolik Lovers en castellano"; ClientSize = new Size(640, 446);
             FormBorderStyle = FormBorderStyle.FixedSingle; MaximizeBox = false;
-            StartPosition = FormStartPosition.CenterScreen; BackColor = Fondo; ForeColor = Claro;
-            Font = new Font("Segoe UI", 10F); DoubleBuffered = true;
+            StartPosition = FormStartPosition.CenterScreen; BackColor = Tema.Papel; ForeColor = Tema.Tinta;
+            Font = new Font("Segoe UI", 10F); DoubleBuffered = true; ResizeRedraw = true; Icon = Tema.Gota();
 
-            Texto(new Label(), "Diabolik Lovers en castellano", 28, 20, 564, 40, new Font("Segoe UI Semibold", 20F), Rosa);
-            Texto(new Label(), P.Juego + "  ·  " + P.Version + "  ·  Vita3K", 30, 62, 560, 24, Font, Lila);
-            Texto(new Label(), "Carpeta del juego", 30, 104, 300, 22, Font, Claro);
-            lista.SetBounds(30, 128, 430, 28); lista.DropDownStyle = ComboBoxStyle.DropDownList;
-            lista.BackColor = Panel; lista.ForeColor = Claro; lista.FlatStyle = FlatStyle.Flat;
+            Texto(new Titular { Inicial = Tema.InicialNoche }, "Diabolik Lovers en castellano", 28, 12, 500, 38, new Font("Georgia", 19F, FontStyle.Bold), Tema.SobreNoche);
+            Texto(new Label(), P.Juego + "  ·  " + P.Version + "  ·  Vita3K", 27, 52, 500, 22, Font, Tema.Tenue);
+            Texto(new Titular(), "Carpeta del juego", 30, 98, 300, 20, new Font("Georgia", 11F, FontStyle.Bold), Tema.Tinta);
+            lista.SetBounds(30, 122, 450, 28); lista.DropDownStyle = ComboBoxStyle.DropDownList;
+            lista.BackColor = Tema.Hoja; lista.ForeColor = Tema.Tinta; lista.FlatStyle = FlatStyle.Flat;
             lista.AccessibleName = "Carpeta del juego"; lista.TabIndex = 2;
             lista.DrawMode = DrawMode.OwnerDrawFixed; lista.ItemHeight = Font.Height + 4;
             lista.DrawItem += delegate(object s, DrawItemEventArgs e)
             {
                 bool marcado = (e.State & DrawItemState.Selected) != 0 && (e.State & DrawItemState.ComboBoxEdit) == 0;
-                using (var b = new SolidBrush(marcado ? Color.FromArgb(90, 50, 120) : Panel)) e.Graphics.FillRectangle(b, e.Bounds);
-                if (e.Index >= 0) TextRenderer.DrawText(e.Graphics, Corta((string)lista.Items[e.Index]), Font, e.Bounds, Claro,
+                using (var b = new SolidBrush(marcado ? Tema.Sangre : Tema.Hoja)) e.Graphics.FillRectangle(b, e.Bounds);
+                if (e.Index >= 0) TextRenderer.DrawText(e.Graphics, Corta((string)lista.Items[e.Index]), Font, e.Bounds, !lista.Enabled ? Tema.TextoApagado : marcado ? Tema.Crema : Tema.Tinta,
                     TextFormatFlags.PathEllipsis | TextFormatFlags.VerticalCenter | TextFormatFlags.Left | TextFormatFlags.NoPrefix);
             };
             lista.SelectedIndexChanged += delegate { Refrescar(); };
             Controls.Add(lista);
-            elegir = Crear("Elegir carpeta…", 470, 126, 120, 31, false, 3);
+            elegir = Crear("Elegir carpeta…", 490, 121, 120, 30, false, 3);
             elegir.Click += delegate { Elegir(); };
-            Texto(estado, "", 30, 176, 560, 30, new Font("Segoe UI Semibold", 13F), Claro);
-            Texto(detalle, "", 30, 208, 560, 74, Font, Claro);
-            barra.SetBounds(30, 288, 560, 14); barra.Visible = false; Controls.Add(barra);
-            instalar = Crear("Instalar en castellano", 30, 318, 330, 50, true, 0);
+            Texto(estado, "", 46, 180, 548, 28, new Font("Georgia", 14F, FontStyle.Bold), Tema.Tinta);
+            Texto(detalle, "", 43, 212, 551, 76, Font, Tema.Tinta);
+            barra.SetBounds(46, 268, 548, 16); barra.Visible = false; Controls.Add(barra); barra.BringToFront();
+            instalar = Crear("Instalar en castellano", 30, 324, 344, 54, true, 0);
             instalar.Click += delegate { if (ocupado) { motor.Cancelado = true; detalle.Text = "Cancelando…"; } else if (!pedirOriginal || ElegirOriginal()) Lanzar(true); };
-            volver = Crear("Volver al japonés", 372, 318, 218, 50, false, 1);
+            volver = Crear("Volver al japonés", 386, 324, 224, 54, false, 1);
             volver.Click += delegate { Lanzar(false); };
-            ayuda = Crear("Ayuda y fallos", 30, 384, 140, 30, false, 4);
+            ayuda = Crear("Ayuda y fallos", 30, 406, 140, 30, false, 4);
             ayuda.Click += delegate { Ayuda(); };
-            Texto(new Label(), "Parche de fans, gratis. Tus partidas no se tocan.", 184, 388, 406, 24, new Font("Segoe UI", 9F), Lila);
+            Texto(new Label(), "Parche de fans, gratis. Tus partidas no se tocan.", 184, 411, 426, 22, Font, Tema.SobreNoche);
             Ocupar(false); instalar.Enabled = volver.Enabled = false;
             estado.Text = "Buscando el juego…";
             // Al final, con todo colocado: así Windows agranda también la ventana en pantallas al 125-300 %.
@@ -697,21 +845,43 @@ namespace DLCastellano
 
         Boton Crear(string t, int x, int y, int w, int h, bool principal, int tab)
         {
-            var b = new Boton(); b.Text = t; b.SetBounds(x, y, w, h); b.FlatStyle = FlatStyle.Flat; b.TabIndex = tab;
-            b.BackColor = principal ? Rosa : Panel; b.ForeColor = principal ? Fondo : Claro;
-            b.FlatAppearance.BorderColor = principal ? Rosa : Lila;
-            if (principal) b.Font = new Font("Segoe UI Semibold", 13F);
-            b.EnabledChanged += delegate { b.BackColor = b.Enabled && principal ? Rosa : Panel; };
+            var b = new Boton(); b.Text = t; b.Principal = principal; b.SetBounds(x, y, w, h); b.FlatStyle = FlatStyle.Flat; b.TabIndex = tab;
+            if (principal) b.Font = new Font("Georgia", 13F, FontStyle.Bold);
             Controls.Add(b); return b;
         }
 
         protected override void OnPaintBackground(PaintEventArgs e)
         {
-            using (var g = new LinearGradientBrush(ClientRectangle, Fondo, Color.FromArgb(74, 28, 84), 60F))
-                e.Graphics.FillRectangle(g, ClientRectangle);
+            var g = e.Graphics; float k = ClientSize.Width / 640F;
+            var antes = g.Save(); g.Clear(Tema.Papel); g.ScaleTransform(k, k);
+            using (var b = new SolidBrush(Tema.Noche)) { g.FillRectangle(b, 0, 0, 641, 84); g.FillRectangle(b, 0, 396, 641, 51); }
+            g.SmoothingMode = SmoothingMode.AntiAlias;
+            if (!Tema.Alto)
+            {
+                Tema.Mancha(g, Color.FromArgb(26, 150, 104, 60), new float[] { 596, 196, 46, 560, 226, 30, 618, 240, 34, 578, 268, 18, 10, 300, 34, 34, 330, 16, 8, 128, 20 });
+                Tema.Mancha(g, Tema.Sangre, new float[] { 598, 42, 25, 577, 30, 13, 620, 60, 17, 588, 66, 12, 566, 50, 6, 552, 38, 3.5F, 612, 20, 9, 634, 34, 8, 574, 76, 4,
+                    606, 80, 7, 607, 90, 4.5F, 607, 98, 3, 626, 82, 5, 560, 66, 2.5F, 541, 47, 2, 590, 11, 3 });
+            }
+            using (var p = new Pen(Tema.Sangre, 3)) g.DrawLine(p, 0, 85.5F, 641, 85.5F);
+            using (var fino = new Pen(Tema.Tinta, 1)) using (var grueso = new Pen(Tema.Tinta, 2.4F))
+            {
+                g.DrawLine(grueso, 34, 168, 606, 168); g.DrawLine(fino, 38, 172.5F, 602, 172.5F);
+                g.DrawLine(fino, 38, 303.5F, 602, 303.5F); g.DrawLine(grueso, 34, 308, 606, 308);
+            }
+            Tema.Voluta(g, 34, 168, 1, 1); Tema.Voluta(g, 606, 168, -1, 1); Tema.Voluta(g, 34, 308, 1, -1); Tema.Voluta(g, 606, 308, -1, -1);
+            g.Restore(antes);
         }
 
-        protected override void OnShown(EventArgs e) { base.OnShown(e); if (!sinActivar) Buscar(); }
+        // Barra de título a juego. Solo existe en Windows 11: en los demás no hace nada.
+        protected override void OnHandleCreated(EventArgs e)
+        {
+            base.OnHandleCreated(e);
+            if (Tema.Alto) return;
+            try { int f = ColorTranslator.ToWin32(Tema.Noche), t = ColorTranslator.ToWin32(Tema.SobreNoche); DwmSetWindowAttribute(Handle, 35, ref f, 4); DwmSetWindowAttribute(Handle, 36, ref t, 4); }
+            catch (Exception) { }
+        }
+
+        protected override void OnShown(EventArgs e) { base.OnShown(e); if (sinActivar) return; TopMost = true; Activate(); TopMost = false; Buscar(); } // Delante de la consola.
 
         void Buscar()
         {
@@ -830,7 +1000,7 @@ namespace DLCastellano
                 if (a.Error == null)
                 {
                     estado.Text = poner ? "¡Listo! Ya está en castellano" : "Hecho: el juego vuelve a estar en japonés";
-                    if (poner) detalle.Text = "Abre Vita3K y juega.\n• Al guardar la partida, ✕ acepta y ○ cancela.\n• Si los fondos salen negros, pon Vulkan y resolución 1× en los ajustes de Vita3K.";
+                    if (poner) detalle.Text = "Abre Vita3K y juega.\n• Al guardar la partida, pasa a «Yes» y pulsa ✕ (○ cancela).\n• Si los fondos salen negros, pon Vulkan y resolución 1× en los ajustes de Vita3K.";
                 }
                 else if (a.Error is OperationCanceledException) { estado.Text = "Cancelado"; detalle.Text = "El juego sigue como estaba."; }
                 else
