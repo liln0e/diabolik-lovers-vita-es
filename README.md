@@ -36,10 +36,10 @@ sistema y texturas con texto, con tildes y eñes, sin frases cortadas.
 
 <p align="center">
   <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip"><b>⬇️ Descargar el instalador para Vita3K (Windows)</b></a><br>
-  <a href="#instalacion">Cómo se usa</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">PS Vita, Android, Linux y macOS</a>
+  <a href="#instalacion">Cómo se usa</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">PS Vita, Android, iPhone, Linux y macOS</a>
 </p>
 
-> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows) y en un Android virtual (no en un móvil real); en Linux, solo aplicarlo, abrir el juego y cargar una partida; en macOS, solo la herramienta que lo aplica. **Sin probar todavía:** PS Vita con rePatch; su guía sigue el método habitual de la herramienta.
+> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows) y en un Android virtual (no en un móvil real); en Linux, solo aplicarlo, abrir el juego y cargar una partida; en macOS, solo la herramienta que lo aplica. **Sin probar todavía:** PS Vita con rePatch, cuya guía sigue el método habitual de la herramienta, y [iPhone](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone), que solo tiene emuladores no oficiales.
 
 <a id="capturas"></a>
 

@@ -21,7 +21,7 @@ The patches contain no game files: you apply them to your own copy.
 
 > 🌍 **The patch is in Spanish, not in English.** This page is here so that anyone can follow the project.
 
-> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows) and on a virtual Android device (not a real phone); on Linux, only applying it, opening the game and loading a save; on macOS, only the tool that applies it. **Not tested yet:** PS Vita with rePatch.
+> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows) and on a virtual Android device (not a real phone); on Linux, only applying it, opening the game and loading a save; on macOS, only the tool that applies it. **Not tested yet:** PS Vita with rePatch, and iPhone, which only has unofficial emulators ([options, in Spanish](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone)).
 
 ## 📸 Screenshots
 

@@ -1,7 +1,7 @@
 # 🚀 Instalación
 
 > 🧪 Guía en preparación: el parche del juego 1 todavía está en pruebas.
-> **Probado hasta ahora:** Vita3K en PC (Windows) y en un Android virtual, no en un móvil real ([detalles](#android)). En Linux, aplicar el parche, abrir el juego y cargar una partida, pero no los diálogos ([detalles](#linux)). En macOS, solo la herramienta del parche ([detalles](#macos)). **Sin probar todavía:** PS Vita con rePatch; su guía sigue el método habitual de la herramienta.
+> **Probado hasta ahora:** Vita3K en PC (Windows) y en un Android virtual, no en un móvil real ([detalles](#android)). En Linux, aplicar el parche, abrir el juego y cargar una partida, pero no los diálogos ([detalles](#linux)). En macOS, solo la herramienta del parche ([detalles](#macos)). **Sin probar todavía:** PS Vita con rePatch, cuya guía sigue el método habitual de la herramienta, y [iPhone](#iphone), que solo tiene emuladores no oficiales.
 
 <a id="instalador-windows"></a>
 
@@ -54,7 +54,7 @@ Resumen:
 1. [Saca tu `GAME.cpk`](#1-saca-tu-gamecpk) (de Vita3K o de la Vita).
 2. [Comprueba que es el correcto](#2-comprueba-que-es-el-correcto).
 3. [Aplica el parche xdelta](#3-aplica-el-parche-xdelta) (en PC o en Android).
-4. Instálalo: [Vita3K (PC y Android)](#4a-instalar-en-vita3k-pc-y-android) o [PS Vita con rePatch](#4b-instalar-en-ps-vita-con-repatch).
+4. Instálalo: [Vita3K (PC y Android)](#4a-instalar-en-vita3k-pc-y-android) o [PS Vita con rePatch](#4b-instalar-en-ps-vita-con-repatch). Para iPhone y iPad hay [opciones sin probar](#iphone).
 
 ## 1. Saca tu GAME.cpk
 
@@ -161,6 +161,34 @@ Un móvil real tiene otro procesador y otra tarjeta gráfica, así que el rendim
 
 Si lo pruebas, cuéntame en un [issue](https://github.com/liln0e/diabolik-lovers-vita-es/issues) qué móvil tienes y si ha funcionado.
 
+<a id="iphone"></a>
+
+**En iPhone y iPad (sin probar).** Vita3K no tiene versión oficial para iOS, pero hay emuladores de PS Vita hechos por
+otras personas. No he probado ninguno, así que no sé si este juego funciona en ellos. Lo que sigue sale de sus páginas,
+consultadas el 24 de diciembre de 2026: los precios y las funciones pueden cambiar.
+
+| Emulador | Precio | Dónde se consigue | Qué hay que saber |
+|---|---|---|---|
+| [Hinoki](https://github.com/oledz-i/Hinoki) | Gratis | Fuera de la App Store | Código abierto y basado en Vita3K. Aplica parches xdelta en el propio móvil. Necesita JIT |
+| [ZETA](https://apps.apple.com/es/app/zeta-emulador-ps2-3ds-wii-psp/id6762959682) | Gratis, con compras dentro | App Store | Varias consolas, entre ellas PS Vita |
+| [Texel](https://apps.apple.com/es/app/texel-emulador-de-juegos/id6837833588) | Gratis, con versión Pro de pago | App Store | Varias consolas, entre ellas PS Vita. iOS 18 o posterior |
+| [RTM-EMU](https://apps.apple.com/es/app/rtm-emu-xb360-vita-ps2-ps4/id6756944097) | Gratis, con suscripción opcional | App Store | Añadió PS Vita en diciembre de 2026 |
+| [Vion](https://apps.apple.com/es/app/vion/id6770823399) | 2,99 € | App Store | Solo PS Vita. En las reseñas de la versión 1.0, muchas personas dicen que los juegos no arrancan; ya va por la 2.0 |
+| [Surume](https://apps.apple.com/es/app/surume-ps4-ps3-ps2-vita-xbox/id6763616488) | 7,99 € | App Store | Varias consolas, entre ellas PS Vita. No necesita JIT |
+
+**Hinoki, paso a paso** (según [su guía](https://oledz-i.github.io/Hinoki/guide.html)). Hace falta un iPhone o iPad con chip A12 o posterior:
+
+1. Instálalo con AltStore o SideStore. Son aplicaciones para instalar otras que no están en la App Store, y normalmente hace falta un ordenador la primera vez.
+2. Activa el JIT, un permiso que deja al emulador traducir el juego mientras se ejecuta. Sin él, los juegos no arrancan. En iOS 17.4 o posterior se activa con [StikDebug](https://github.com/StephenDev0/StikDebug).
+3. Añade el firmware de PS Vita, que se descarga gratis de la web de PlayStation.
+4. En *Settings* → *Patch a game file*, elige tu `GAME.cpk` japonés y el `.xdelta`.
+5. Cambia el `GAME.cpk` del ZIP de tu copia descifrada por el parcheado, con el mismo nombre, e instala ese ZIP con el botón **+**.
+
+**Con una aplicación de la App Store**, aplica antes el parche en un ordenador y añade el juego ya parcheado. Mira en cada una qué formatos admite.
+Antes de pagar, lee las reseñas recientes.
+
+Si pruebas alguna, cuéntame en un [issue](https://github.com/liln0e/diabolik-lovers-vita-es/issues) cuál, en qué iPhone y si ha funcionado.
+
 ## 4b. Instalar en PS Vita con rePatch
 
 > 🧪 Sin probar todavía en una consola real.
@@ -226,8 +254,8 @@ otro nombre, y si no lo encuentra te deja elegirlo. Si no lo guardaste,
 **¿Por qué tengo bloqueados los capítulos 9 y 10, o algún final?** No es un fallo:
 dependen de los puntos que ganas con tus elecciones.
 
-**¿Vale para PSP, iPhone o Switch?** No. Solo para la versión de PS Vita, en la consola
-o en Vita3K. Los parcheadores web tampoco son buena idea: el archivo pesa casi 1 GB.
+**¿Vale para PSP, iPhone o Switch?** Para PSP y Switch, no: es solo para la versión de PS Vita.
+En iPhone hay emuladores de PS Vita no oficiales, [sin probar](#iphone). Los parcheadores web tampoco son buena idea: el archivo pesa casi 1 GB.
 
 **¿Qué teclas uso en el PC?** Las que trae Vita3K:
 
