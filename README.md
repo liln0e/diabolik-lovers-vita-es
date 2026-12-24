@@ -39,7 +39,7 @@ sistema y texturas con texto, con tildes y eñes, sin frases cortadas.
   <a href="#instalacion">Cómo se usa</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">PS Vita, Android, Linux y macOS</a>
 </p>
 
-> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows). **Sin probar todavía:** PS Vita con rePatch y Vita3K en Android; sus guías siguen el método habitual de cada herramienta.
+> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows); en Linux, solo aplicarlo, abrir el juego y cargar una partida. **Sin probar todavía:** PS Vita con rePatch y Vita3K en Android y macOS; sus guías siguen el método habitual de cada herramienta.
 
 <a id="capturas"></a>
 

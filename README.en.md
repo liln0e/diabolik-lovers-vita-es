@@ -21,7 +21,7 @@ The patches contain no game files: you apply them to your own copy.
 
 > 🌍 **The patch is in Spanish, not in English.** This page is here so that anyone can follow the project.
 
-> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows). **Not tested yet:** PS Vita with rePatch, and Vita3K on Android.
+> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows); on Linux, only applying it, opening the game and loading a save. **Not tested yet:** PS Vita with rePatch, and Vita3K on Android and macOS.
 
 ## 📸 Screenshots
 

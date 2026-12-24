@@ -1,7 +1,7 @@
 # 🚀 Instalación
 
 > 🧪 Guía en preparación: el parche del juego 1 todavía está en pruebas.
-> **Probado hasta ahora:** Vita3K en PC (Windows). **Sin probar todavía:** PS Vita con rePatch y Vita3K en Android; sus guías siguen el método habitual de cada herramienta.
+> **Probado hasta ahora:** Vita3K en PC (Windows). En Linux, aplicar el parche, abrir el juego y cargar una partida, pero no los diálogos ([detalles](#linux)). **Sin probar todavía:** PS Vita con rePatch y Vita3K en Android y macOS; sus guías siguen el método habitual de cada herramienta.
 
 <a id="instalador-windows"></a>
 
@@ -119,6 +119,8 @@ una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
 xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease1-GAME.xdelta GAME-es.cpk
 ```
 
+En Linux, `xdelta3` está en los repositorios de tu distribución: `sudo apt install xdelta3` (Ubuntu, Mint, Debian), `sudo dnf install xdelta` (Fedora) o `sudo pacman -S xdelta3` (Arch).
+
 Al acabar, comprueba que el SHA-256 de `GAME-es.cpk` coincide con el que pone en la Release.
 
 ## 4a. Instalar en Vita3K (PC y Android)
@@ -131,6 +133,13 @@ Al acabar, comprueba que el SHA-256 de `GAME-es.cpk` coincide con el que pone en
 4. Abre Vita3K y juega.
 
 Para volver al japonés, copia de nuevo el original.
+
+<a id="linux"></a>
+
+**En Linux, qué he probado.** El parche da el archivo exacto en Ubuntu 24.04 y 26.04, Fedora 45 y Arch.
+Con la AppImage de Vita3K [4437](https://github.com/Vita3K/Vita3K-builds/releases/tag/4437), el juego arranca en castellano
+en los dos Ubuntu y en Fedora, y en Ubuntu también abre el menú y carga partidas. Lo probé en un entorno sin tarjeta
+gráfica real: ahí los diálogos salen en negro, igual que con el juego japonés, así que esa parte sigue sin comprobar.
 
 <a id="android"></a>
 
