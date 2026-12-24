@@ -636,7 +636,7 @@ namespace DLCastellano
         {
             P = Parche.Leer(carpeta);
             motor = new Motor(P);
-            AutoScaleDimensions = new SizeF(96F, 96F); AutoScaleMode = AutoScaleMode.Dpi;
+            SuspendLayout();
             Text = "Diabolik Lovers en castellano"; ClientSize = new Size(620, 430);
             FormBorderStyle = FormBorderStyle.FixedSingle; MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen; BackColor = Fondo; ForeColor = Claro;
@@ -648,12 +648,12 @@ namespace DLCastellano
             lista.SetBounds(30, 128, 430, 28); lista.DropDownStyle = ComboBoxStyle.DropDownList;
             lista.BackColor = Panel; lista.ForeColor = Claro; lista.FlatStyle = FlatStyle.Flat;
             lista.AccessibleName = "Carpeta del juego"; lista.TabIndex = 2;
-            lista.DrawMode = DrawMode.OwnerDrawFixed; lista.ItemHeight = 22;
+            lista.DrawMode = DrawMode.OwnerDrawFixed; lista.ItemHeight = Font.Height + 4;
             lista.DrawItem += delegate(object s, DrawItemEventArgs e)
             {
                 bool marcado = (e.State & DrawItemState.Selected) != 0 && (e.State & DrawItemState.ComboBoxEdit) == 0;
                 using (var b = new SolidBrush(marcado ? Color.FromArgb(90, 50, 120) : Panel)) e.Graphics.FillRectangle(b, e.Bounds);
-                if (e.Index >= 0) TextRenderer.DrawText(e.Graphics, (string)lista.Items[e.Index], Font, e.Bounds, Claro,
+                if (e.Index >= 0) TextRenderer.DrawText(e.Graphics, Corta((string)lista.Items[e.Index]), Font, e.Bounds, Claro,
                     TextFormatFlags.PathEllipsis | TextFormatFlags.VerticalCenter | TextFormatFlags.Left | TextFormatFlags.NoPrefix);
             };
             lista.SelectedIndexChanged += delegate { Refrescar(); };
@@ -672,11 +672,21 @@ namespace DLCastellano
             Texto(new Label(), "Parche de fans, gratis. Tus partidas no se tocan.", 184, 388, 406, 24, new Font("Segoe UI", 9F), Lila);
             Ocupar(false); instalar.Enabled = volver.Enabled = false;
             estado.Text = "Buscando el juego…";
+            // Al final, con todo colocado: así Windows agranda también la ventana en pantallas al 125-300 %.
+            AutoScaleDimensions = new SizeF(96F, 96F); AutoScaleMode = AutoScaleMode.Dpi;
+            ResumeLayout(false); PerformAutoScale();
             FormClosing += delegate(object s, FormClosingEventArgs e)
             {
                 if (!ocupado) return;
                 e.Cancel = true; motor.Cancelado = true; detalle.Text = "Cancelando… Ya puedes cerrar en un momento.";
             };
+        }
+
+        // En la lista basta la carpeta de Vita3K: el final es igual en todas.
+        string Corta(string d)
+        {
+            string fin = Path.Combine("ux0", "app", P.TitleId, "data");
+            return d.EndsWith("\\" + fin, StringComparison.OrdinalIgnoreCase) ? d.Substring(0, d.Length - fin.Length - 1) : d;
         }
 
         void Texto(Label l, string t, int x, int y, int w, int h, Font f, Color c)
@@ -710,7 +720,14 @@ namespace DLCastellano
             w.RunWorkerCompleted += delegate(object s, RunWorkerCompletedEventArgs a)
             {
                 if (a.Error == null) foreach (string d in (List<string>)a.Result) if (!lista.Items.Contains(d)) lista.Items.Add(d);
-                if (lista.Items.Count > 0 && lista.SelectedIndex < 0) lista.SelectedIndex = 0; else Refrescar();
+                if (lista.Items.Count > 0 && lista.SelectedIndex < 0)
+                {
+                    // Si hay varios juegos instalados, primero el que falta por parchear.
+                    int i = 0;
+                    for (int k = lista.Items.Count - 1; k >= 0; k--) if (motor.Mirar((string)lista.Items[k]) != Estado.Castellano) i = k;
+                    lista.SelectedIndex = i;
+                }
+                else Refrescar();
             };
             w.RunWorkerAsync();
         }
@@ -862,8 +879,9 @@ namespace DLCastellano
         }
 
         // Para las pruebas: dibuja la ventana en un PNG sin sacarla en pantalla.
-        public static void Foto(string carpeta, string data, string png)
+        public static void Foto(string carpeta, string data, string png, bool escala)
         {
+            if (escala) SetProcessDPIAware();
             Application.EnableVisualStyles();
             using (var v = new Ventana(carpeta))
             {
