@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liln0e.github.io/diabolik-lovers-vita-es/sitemap.xml

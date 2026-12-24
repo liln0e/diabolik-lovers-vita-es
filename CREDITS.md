@@ -6,11 +6,11 @@
 ## Este parche
 - Traducción al castellano, desde el japonés original:
   - Claude (Anthropic, modelo de IA): texto principal.
-  - **liln0e** · [@liln0e](https://github.com/liln0e): escenas para adultos y revisión.
+  - **[liln0e](https://github.com/liln0e)**: escenas para adultos y revisión.
 - Interfaz y texturas en castellano:
-  - **liln0e**: diseño y edición.
+  - **[liln0e](https://github.com/liln0e)**: diseño y edición.
   - ChatGPT (OpenAI, generador de imágenes) y Claude (Anthropic): ayuda.
-- Dirección del proyecto, extracción de archivos, pruebas y publicación: **liln0e**
+- Dirección del proyecto, extracción de archivos, pruebas y publicación: **[liln0e](https://github.com/liln0e)**
 
 ## Fuentes consultadas (solo como contexto y referencia técnica)
 - Guía de traducciones de **dialovers-translations** (Tumblr, blog inactivo), para los 6 juegos: https://www.tumblr.com/dialovers-translations/622198730628775936/diabolik-lovers-english-translations-masterlist

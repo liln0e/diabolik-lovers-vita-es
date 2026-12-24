@@ -14,12 +14,15 @@
   <a href="https://github.com/liln0e/diabolik-lovers-vita-es#readme">Castellano</a> · <b>English</b> · <a href="https://liln0e.github.io/diabolik-lovers-vita-es/">Website (in Spanish)</a>
 </p>
 
-Fan patches that put the Japanese **Diabolik Lovers** games for PS Vita into
-**Spanish from Spain**. The text is translated **from the Japanese** with the
-help of AI (Claude) and reviewed by me ([credits](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md), in Spanish).
-The patches contain no game files: you apply them to your own copy.
+**Diabolik Lovers Spanish patch**: a fan translation into **Spanish from Spain**
+for **PS Vita** and **Vita3K**. The first game, *Haunted Dark Bridal*, is
+playable now; the other five have not been started.
 
-> 🌍 **The patch is in Spanish, not in English.** This page is here so that anyone can follow the project.
+The text is translated **from the Japanese** with the help of AI (Claude) and
+reviewed by me ([credits](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md), in Spanish). The patch contains no
+game files: you apply it to your own copy.
+
+> 🌍 **The patch is in Spanish, not in English.** This page is for anyone who wants to follow the project.
 
 > 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows) and on a virtual Android device (not a real phone); on Linux, only applying it, opening the game and loading a save; on macOS, only the tool that applies it. **Not tested yet:** PS Vita with rePatch, and iPhone, which only has unofficial emulators ([options, in Spanish](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone)).
 
@@ -28,7 +31,7 @@ The patches contain no game files: you apply them to your own copy.
 <table>
   <tr>
     <td width="50%"><img src="docs/capturas/dialogo-ayato.jpg" alt="Dialogue with Ayato in the living room"></td>
-    <td width="50%"><img src="docs/capturas/capitulo-dark-prologo.jpg" alt="Chapter title "Dark: Prólogo""></td>
+    <td width="50%"><img src="docs/capturas/capitulo-dark-prologo.jpg" alt="Chapter title: Dark: Prólogo"></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/capturas/perfil-kanato.jpg" alt="Kanato's profile"></td>

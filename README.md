@@ -25,21 +25,24 @@
   <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md">Créditos</a>
 </p>
 
-Parches fan en **español castellano** para los juegos japoneses de
-**Diabolik Lovers** en PS Vita, traducidos **desde el japonés** con ayuda de IA
-(Claude) y revisados por mí ([créditos](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md)). Se reparten como
-parches **xdelta**: no llevan ningún archivo del juego, se aplican sobre tu
-propia copia.
+Traducción fan de **Diabolik Lovers** al **español castellano** para **PS Vita**
+y **Vita3K**. El primer juego, *Haunted Dark Bridal*, ya se puede jugar; los
+otros cinco están pendientes.
 
-El objetivo es una traducción completa: diálogos, elecciones, menús, texto del
-sistema y texturas con texto, con tildes y eñes, sin frases cortadas.
+Se traduce **desde el japonés** con ayuda de IA (Claude) y lo reviso yo
+([créditos](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md)). El parche en español es un archivo **xdelta** que se
+aplica sobre tu propia copia: no lleva nada del juego. Quiero traducirlo todo,
+desde los diálogos y las elecciones hasta los menús, el texto del sistema y las
+imágenes con texto, con tildes y eñes y sin frases cortadas.
+
+*Looking for a Diabolik Lovers Spanish patch? [Read this page in English](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/README.en.md).*
 
 <p align="center">
   <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip"><b>⬇️ Descargar el instalador para Vita3K (Windows)</b></a><br>
   <a href="#instalacion">Cómo se usa</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">PS Vita, Android, iPhone, Linux y macOS</a>
 </p>
 
-> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows) y en un Android virtual (no en un móvil real); en Linux, solo aplicarlo, abrir el juego y cargar una partida; en macOS, solo la herramienta que lo aplica. **Sin probar todavía:** PS Vita con rePatch, cuya guía sigue el método habitual de la herramienta, y [iPhone](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone), que solo tiene emuladores no oficiales.
+> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows) y en un Android virtual (no en un móvil real); en Linux, solo aplicarlo, abrir el juego y cargar una partida; en macOS, solo la herramienta que lo aplica. **Sin probar todavía:** PS Vita con rePatch (la guía sigue el método habitual) y [iPhone](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone), que solo tiene emuladores no oficiales.
 
 <a id="capturas"></a>
 
@@ -62,18 +65,16 @@ Son de la pre-release 1 del juego 1, en Vita3K. Las palabras en inglés (Speaker
 
 ## 💜 Por qué hago esto
 
-Los Diabolik Lovers de PS Vita solo salieron en japonés. Hay parches de fans en
-inglés para algunos, pero en castellano no había nada, y quería poder jugarlos
-(y que otras personas pudieran jugarlos) en mi idioma y sin perderme nada.
+Los Diabolik Lovers de PS Vita solo salieron en japonés. Algunos tienen parche
+de fans en inglés, pero en castellano no había nada. Yo quería jugarlos en mi
+idioma, sin perderme nada, y que cualquiera pudiera hacer lo mismo.
 
 Así que me puse a ello: sacar los archivos de la consola, entender cómo guarda
-el juego el texto, traducirlo desde el japonés y volver a montarlo. Quería que
-quedara como si el juego hubiera salido así: no solo los diálogos, también los
-menús, las elecciones y las imágenes con texto, con tildes y eñes, y que cada
-personaje suene como es.
+el juego el texto, traducirlo y volver a montarlo. Quiero que parezca que el
+juego salió así y que cada personaje suene como es.
 
-Es un proyecto que hago en mi tiempo libre, entre la carrera y todo lo demás,
-así que va a su ritmo. Lo pruebo todo en Vita3K y, al final, en mi propia Vita 🦇
+Lo hago en mi tiempo libre, entre la carrera y todo lo demás, así que va a su
+ritmo. De momento lo pruebo en Vita3K; más adelante lo probaré en mi propia Vita 🦇
 
 <a id="juegos"></a>
 
@@ -138,7 +139,7 @@ Estos datos son de la **pre-release 1**, la versión publicada.
 
 Ahora mismo estoy haciendo y probando la interfaz nueva y el launcher; todavía no están publicados. La segunda versión seguirá siendo pre-release porque las escenas para adultos, que traduzco yo, van al final.
 
-Sin fechas: es un proyecto de tiempo libre. No prometo nada más allá del juego 1: el resto llegará si sale bien (｡•̀ᴗ-)✧
+No hay fechas, y más allá del juego 1 no prometo nada: el resto llegará si sale bien (｡•̀ᴗ-)✧
 
 <a id="descargas"></a>
 
@@ -196,11 +197,11 @@ Todos los créditos y las fuentes consultadas están en [CREDITS.md](https://git
 ## 📄 Licencia
 
 La traducción, el instalador, las guías y las imágenes propias del parche están bajo
-[CC BY-NC-SA 4.0](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE): puedes compartirlas y adaptarlas citando la fuente,
+[CC BY-NC-SA 4.0](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE) (texto legal en inglés): puedes compartirlas y adaptarlas citando la fuente,
 sin uso comercial y con la misma licencia. El juego y sus recursos son de sus
 titulares y no entran en esta licencia (texto japonés, gráficos, música y voces); tampoco lo que se ve de él en las capturas.
 
-© 2026 Noelia Castro Rodríguez. El archivo [LICENSE](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE) contiene el texto legal completo de la licencia, en inglés.
+© 2026 Noelia Castro Rodríguez
 
 ## 💜 Agradecimientos
 
@@ -209,13 +210,13 @@ Gracias a mi amigo: sin su apoyo no habría podido hacer este proyecto.
 ## ⚠️ Aviso
 
 Proyecto de fans, sin ánimo de lucro y sin relación con Rejet ni con Idea
-Factory. No incluye ningún archivo del juego: hace falta tu propia copia, y el
-parche se aplica sobre ella.
+Factory. No incluye ningún archivo del juego.
 
-El texto está traducido al castellano a partir del japonés original por Claude
-(IA de Anthropic) y por liln0e (escenas para adultos y revisión). Para saber quién habla y qué ocurre en cada escena se ha
-consultado como contexto la guía de traducciones de dialovers-translations y, en
-el juego 1, el parche inglés de fans.
+Del japonés al castellano traducen Claude (IA de Anthropic) y
+[liln0e](https://github.com/liln0e) (escenas para adultos y revisión). Para
+saber quién habla y qué ocurre en cada escena se han consultado, solo como
+contexto, la guía de traducciones de dialovers-translations y, en el juego 1, el
+parche inglés de fans.
 
 Las personas y proyectos de [CREDITS.md](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md) no han participado en este
 parche ni lo respaldan.

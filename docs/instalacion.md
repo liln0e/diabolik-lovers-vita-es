@@ -1,7 +1,7 @@
 # 🚀 Instalación
 
 > 🧪 Guía en preparación: el parche del juego 1 todavía está en pruebas.
-> **Probado hasta ahora:** Vita3K en PC (Windows) y en un Android virtual, no en un móvil real ([detalles](#android)). En Linux, aplicar el parche, abrir el juego y cargar una partida, pero no los diálogos ([detalles](#linux)). En macOS, solo la herramienta del parche ([detalles](#macos)). **Sin probar todavía:** PS Vita con rePatch, cuya guía sigue el método habitual de la herramienta, y [iPhone](#iphone), que solo tiene emuladores no oficiales.
+> **Probado hasta ahora:** Vita3K en PC (Windows) y en un Android virtual, no en un móvil real ([detalles](#android)). En Linux, aplicar el parche, abrir el juego y cargar una partida, pero no los diálogos ([detalles](#linux)). En macOS, solo la herramienta del parche ([detalles](#macos)). **Sin probar todavía:** PS Vita con rePatch (la guía sigue el método habitual) y [iPhone](#iphone), que solo tiene emuladores no oficiales.
 
 <a id="instalador-windows"></a>
 
@@ -254,8 +254,10 @@ otro nombre, y si no lo encuentra te deja elegirlo. Si no lo guardaste,
 **¿Por qué tengo bloqueados los capítulos 9 y 10, o algún final?** No es un fallo:
 dependen de los puntos que ganas con tus elecciones.
 
-**¿Vale para PSP, iPhone o Switch?** Para PSP y Switch, no: es solo para la versión de PS Vita.
-En iPhone hay emuladores de PS Vita no oficiales, [sin probar](#iphone). Los parcheadores web tampoco son buena idea: el archivo pesa casi 1 GB.
+**¿Vale para PSP o iPhone?** Para PSP, no: el parche es solo para la versión de PS Vita.
+En iPhone hay emuladores de PS Vita no oficiales, [sin probar](#iphone).
+
+**¿Puedo usar un parcheador web?** Mejor no: el archivo pesa casi 1 GB.
 
 **¿Qué teclas uso en el PC?** Las que trae Vita3K:
 
