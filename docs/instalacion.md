@@ -1,7 +1,7 @@
 # 🚀 Instalación
 
 > 🧪 Guía en preparación: el parche del juego 1 todavía está en pruebas.
-> **Probado hasta ahora:** Vita3K en PC (Windows). En Linux, aplicar el parche, abrir el juego y cargar una partida, pero no los diálogos ([detalles](#linux)). **Sin probar todavía:** PS Vita con rePatch y Vita3K en Android y macOS; sus guías siguen el método habitual de cada herramienta.
+> **Probado hasta ahora:** Vita3K en PC (Windows) y en un Android virtual, no en un móvil real ([detalles](#android)). En Linux, aplicar el parche, abrir el juego y cargar una partida, pero no los diálogos ([detalles](#linux)). En macOS, solo la herramienta del parche ([detalles](#macos)). **Sin probar todavía:** PS Vita con rePatch; su guía sigue el método habitual de la herramienta.
 
 <a id="instalador-windows"></a>
 
@@ -111,7 +111,7 @@ una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
 
 1. Copia el `GAME.cpk` y el `.xdelta` al móvil.
 2. En UniPatcher, elige el `.xdelta` como parche y el `GAME.cpk` como archivo original.
-3. Aplica el parche y guarda el resultado.
+3. Aplica el parche y guarda el resultado. Necesita algo más de 1 GB libre.
 
 **Línea de comandos: [xdelta3](https://github.com/jmacd/xdelta)**
 
@@ -119,7 +119,7 @@ una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
 xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease1-GAME.xdelta GAME-es.cpk
 ```
 
-En Linux, `xdelta3` está en los repositorios de tu distribución: `sudo apt install xdelta3` (Ubuntu, Mint, Debian), `sudo dnf install xdelta` (Fedora) o `sudo pacman -S xdelta3` (Arch).
+En Linux, `xdelta3` está en los repositorios de tu distribución: `sudo apt install xdelta3` (Ubuntu, Mint, Debian), `sudo dnf install xdelta` (Fedora) o `sudo pacman -S xdelta3` (Arch). En macOS, con [Homebrew](https://brew.sh): `brew install xdelta`.
 
 Al acabar, comprueba que el SHA-256 de `GAME-es.cpk` coincide con el que pone en la Release.
 
@@ -141,14 +141,23 @@ Con la AppImage de Vita3K [4437](https://github.com/Vita3K/Vita3K-builds/release
 en los dos Ubuntu y en Fedora, y en Ubuntu también abre el menú y carga partidas. Lo probé en un entorno sin tarjeta
 gráfica real: ahí los diálogos salen en negro, igual que con el juego japonés, así que esa parte sigue sin comprobar.
 
+<a id="macos"></a>
+
+**En macOS, qué he probado.** En un Mac con chip de Apple (macOS 26), `xdelta3` aplica bien un parche del mismo tamaño,
+hecho con datos de prueba, y Vita3K 4437 se ejecuta. No he abierto el juego en un Mac ni he probado los Mac con Intel.
+
 <a id="android"></a>
 
-**En Android (sin probar por mí).** El archivo y la carpeta son los mismos, pero
-desde Android 11 el sistema no deja entrar en las carpetas de otras aplicaciones
-con un explorador normal. Otras personas lo han resuelto así:
+**En Android.** El archivo y la carpeta son los mismos, pero desde Android 11 el
+sistema no deja copiar archivos en las carpetas de otras aplicaciones con un
+explorador normal. Hay dos formas de hacerlo:
 
-- con un explorador que sí llegue a esa carpeta, como Material Files, o con ayuda de Shizuku;
-- o cambiando el `GAME.cpk` dentro del ZIP del juego antes de instalarlo en Vita3K. Solo vale si el ZIP es de una copia descifrada.
+- **Con un ZIP (probado).** Si tienes el juego en un ZIP de una copia descifrada, cambia el `GAME.cpk` de dentro por el parcheado, con el mismo nombre. Después, en Vita3K: **+** → *Archive (ZIP/VPK)* → *Select archive file*. La primera vez pide permiso para acceder a los archivos.
+- **Con otro explorador (sin probar por mí).** Otras personas lo han conseguido con uno que sí llega a esa carpeta, como Material Files, o con ayuda de Shizuku.
+
+**Qué he probado.** Un Android 14 virtual en el PC, con Vita3K [4437](https://github.com/Vita3K/Vita3K-builds/releases/tag/4437):
+UniPatcher da el archivo exacto y el juego funciona en castellano, con menús, primeros diálogos, guardado y carga.
+Un móvil real tiene otro procesador y otra tarjeta gráfica, así que el rendimiento y los gráficos pueden cambiar.
 
 Si lo pruebas, cuéntame en un [issue](https://github.com/liln0e/diabolik-lovers-vita-es/issues) qué móvil tienes y si ha funcionado.
 

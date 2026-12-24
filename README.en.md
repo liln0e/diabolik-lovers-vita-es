@@ -21,7 +21,7 @@ The patches contain no game files: you apply them to your own copy.
 
 > 🌍 **The patch is in Spanish, not in English.** This page is here so that anyone can follow the project.
 
-> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows); on Linux, only applying it, opening the game and loading a save. **Not tested yet:** PS Vita with rePatch, and Vita3K on Android and macOS.
+> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows) and on a virtual Android device (not a real phone); on Linux, only applying it, opening the game and loading a save; on macOS, only the tool that applies it. **Not tested yet:** PS Vita with rePatch.
 
 ## 📸 Screenshots
 
@@ -98,7 +98,7 @@ If you already use another patch, the installer looks for your original Japanese
 
 1. Apply the `.xdelta` from [Releases](https://github.com/liln0e/diabolik-lovers-vita-es/releases) to your decrypted `GAME.cpk` with Delta Patcher, UniPatcher or xdelta3.
 2. Close Vita3K and keep a copy of the original `ux0/app/PCSG00272/data/GAME.cpk`.
-3. Put the result in its place, with the name `GAME.cpk`. On Android 11 or later, the system blocks that folder for normal file managers. I have not tested Android yet.
+3. Put the result in its place, with the name `GAME.cpk`. On Android 11 or later, the system does not let normal file managers copy into that folder. What worked for me: put the patched `GAME.cpk` inside the ZIP of your decrypted game and install that ZIP from Vita3K (**+** → *Archive (ZIP/VPK)*).
 
 **PS Vita with [rePatch reLoaded](https://github.com/SonicMastr/rePatch-reLoaded/releases)**
 
