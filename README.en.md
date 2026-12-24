@@ -1,0 +1,129 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Diabolik Lovers: Spanish fan patch for PS Vita" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PS_Vita-rePatch-9d4edd" alt="PS Vita with rePatch">
+  <img src="https://img.shields.io/badge/Vita3K-PC_and_Android-c77dff" alt="Vita3K on PC and Android">
+  <img src="https://img.shields.io/badge/language-Spanish_(Spain)-ff7ab6" alt="Spanish from Spain">
+  <img src="https://img.shields.io/badge/game_1-text_96.8%25_%C2%B7_UI_84%25-ff7ab6" alt="Game 1: text 96.8%, UI 84%">
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-7a2a6e" alt="CC BY-NC-SA 4.0 license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es#readme">Castellano</a> · <b>English</b> · <a href="https://liln0e.github.io/diabolik-lovers-vita-es/">Website (in Spanish)</a>
+</p>
+
+Fan patches that put the Japanese **Diabolik Lovers** games for PS Vita into
+**Spanish from Spain**. The text is translated **from the Japanese** with the
+help of AI (Claude) and reviewed by me ([credits](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md), in Spanish).
+The patches contain no game files: you apply them to your own copy.
+
+> 🌍 **The patch is in Spanish, not in English.** This page is here so that anyone can follow the project.
+
+> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows). **Not tested yet:** PS Vita with rePatch, and Vita3K on Android.
+
+## 📸 Screenshots
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/capturas/dialogo-ayato.jpg" alt="Dialogue with Ayato in the living room"></td>
+    <td width="50%"><img src="docs/capturas/capitulo-dark-prologo.jpg" alt="Chapter title "Dark: Prólogo""></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/capturas/perfil-kanato.jpg" alt="Kanato's profile"></td>
+    <td width="50%"><img src="docs/capturas/galeria.jpg" alt="Gallery"></td>
+  </tr>
+</table>
+
+From pre-release 1 of game 1, running in Vita3K.
+
+## 🎮 Games
+
+| # | Game | Title ID | Status |
+|---|---|---|---|
+| 1 | Diabolik Lovers Limited V Edition | `PCSG00272` | 🧪 Pre-release: text 96.8%, UI 84% |
+| 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Not started |
+| 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Not started |
+| 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Not started |
+| 5 | Diabolik Lovers LUNATIC PARADE | `PCSG00826` | 💤 Not started |
+| 6 | Diabolik Lovers LOST EDEN | `PCSG00910` | 💤 Not started |
+
+### 📊 Game 1 progress
+
+| Part | Translated | Messages |
+|---|---|---|
+| Prologue | `██████████` 100% | 533 / 533 |
+| Ayato | `██████████` 100% | 4,616 / 4,616 |
+| Kanato | `██████████` 100% | 4,098 / 4,098 |
+| Laito | `████████░░` 89.0% | 3,674 / 4,126 |
+| Shuu | `██████████` 100% | 4,375 / 4,375 |
+| Reiji | `██████████` 100% | 3,495 / 3,495 |
+| Subaru | `█████████░` 91.2% | 3,878 / 4,248 |
+| Choices | `██████████` 100% | 396 / 396 |
+
+- **Text:** 25,065 of 25,887 messages. The 822 missing ones are adult scenes in the Laito and Subaru routes, which stay in Japanese for now.
+- **UI:** 27 of the 32 images with text. The other 5 stay as in the Japanese game while I redo them.
+
+## 🗺️ Roadmap
+
+| Phase | What is left | Status |
+|---|---|---|
+| 1 · Game 1 pre-release | Prologue, 6 routes, choices, menus and 27 images | ✅ Released |
+| 2 · Adult scenes | 822 messages: 452 for Laito and 370 for Subaru | ✍️ In progress |
+| 3 · UI | The 5 images still in Japanese, plus some accents and labels | 🎨 In progress |
+| 4 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
+| 5 · Game 2 | MORE,BLOOD Limited V Edition | 💤 Later |
+
+There are no dates: I work on this in my free time.
+
+## 🚀 Installation
+
+You need your own copy of the Japanese game, version 01.00.
+
+**Vita3K on Windows**
+
+1. Download [DL1-castellano-instalador-Vita3K.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip) and extract all of it.
+2. Close Vita3K and double-click `INSTALAR.cmd`.
+3. Click **Instalar en castellano** (install in Spanish). To undo it, click **Volver al japonés** (back to Japanese).
+
+The installer finds the game, checks its SHA-256 and keeps your original next to
+the new file. Windows may warn you because the installer is not signed. It has
+no `.exe`, and you can [read its code](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/instalador).
+
+**Vita3K on Android, Linux or macOS**
+
+1. Apply the `.xdelta` from [Releases](https://github.com/liln0e/diabolik-lovers-vita-es/releases) to your decrypted `GAME.cpk` with Delta Patcher, UniPatcher or xdelta3.
+2. Close Vita3K and keep a copy of the original `ux0/app/PCSG00272/data/GAME.cpk`.
+3. Put the result in its place, with the name `GAME.cpk`.
+
+**PS Vita with [rePatch reDux0](https://github.com/dots-tb/rePatch-reDux0)**
+
+Apply the `.xdelta` in the same way, then copy the result to
+`ux0:rePatch/PCSG00272/data/GAME.cpk`. The game in `ux0:app` is not modified.
+
+| File | SHA-256 |
+|---|---|
+| Original `GAME.cpk` (982,757,424 bytes) | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
+| Result of pre-release 1 | `E10691888054B0C65781C8F1E8540CE68E428375A2B165C96AAD2FB1E51BEAE7` |
+
+## 🧩 Something wrong?
+
+Check the [known issues](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/PROBLEMAS_CONOCIDOS.md) (in Spanish), or open an
+[issue](https://github.com/liln0e/diabolik-lovers-vita-es/issues) with the route, the chapter and a screenshot. English is fine.
+
+## 📄 License and notice
+
+The translation, the installer, the guides and my own images are under
+[CC BY-NC-SA 4.0](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE). The game and its assets belong to their owners and
+are not covered by it, including what the screenshots show of them.
+
+This is a non-profit fan project, not related to Rejet or Idea Factory. If you
+hold rights to something here and want it corrected or removed, open an
+[issue](https://github.com/liln0e/diabolik-lovers-vita-es/issues) and I will look into it.
+
+© 2026 Noelia Castro Rodríguez
+
+<p align="center">
+  <img src="assets/footer.svg" alt="" width="100%">
+</p>

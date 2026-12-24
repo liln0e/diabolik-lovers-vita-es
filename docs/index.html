@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diabolik Lovers en español castellano · Parche para PS Vita y Vita3K</title>
+<meta name="description" content="Parche fan en español castellano de Diabolik Lovers Limited V Edition para PS Vita y Vita3K. Instalador de un clic, capturas y progreso por personaje.">
+<link rel="canonical" href="https://liln0e.github.io/diabolik-lovers-vita-es/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Diabolik Lovers en español castellano">
+<meta property="og:description" content="Parche fan para PS Vita y Vita3K, traducido desde el japonés.">
+<meta property="og:url" content="https://liln0e.github.io/diabolik-lovers-vita-es/">
+<meta property="og:image" content="https://liln0e.github.io/diabolik-lovers-vita-es/capturas/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1b1029">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🦇%3C/text%3E%3C/svg%3E">
+<style>
+:root{color-scheme:dark;--fondo:#1b1029;--panel:#2a1a40;--linea:#54357a;--texto:#efe6ff;--suave:#cdb8ef;--lila:#c77dff;--rosa:#ff7ab6}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--fondo);color:var(--texto);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+.ancho{max-width:1000px;margin:auto;padding:0 20px}
+header{background:linear-gradient(135deg,#1b1029,#3b1a5c 55%,#7a2a6e)}
+.portada{display:grid;grid-template-columns:1fr 1.1fr;gap:36px;align-items:center;padding-top:52px;padding-bottom:56px}
+h1{font-size:clamp(2.1rem,5.5vw,3.3rem);line-height:1.1;margin:0 0 14px;background:linear-gradient(90deg,var(--lila),var(--rosa));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:1.6rem;margin:56px 0 8px;color:var(--rosa)}
+p{margin:0 0 14px}
+a{color:#e0b3ff}
+a:hover{color:#fff}
+a:focus-visible{outline:3px solid #ffd1ea;outline-offset:3px;border-radius:6px}
+.boton{display:inline-block;background:var(--rosa);color:#1b1029;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:12px;margin:8px 0 10px}
+.boton:hover{background:#ffa3cd;color:#1b1029}
+.nota,small{color:var(--suave);font-size:.88rem}
+img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--linea)}
+ul.rutas{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.rutas li{background:var(--panel);border:1px solid var(--linea);border-radius:12px;padding:14px 16px}
+.rutas small{display:block}
+.linea{display:flex;justify-content:space-between}
+progress{appearance:none;-webkit-appearance:none;width:100%;height:10px;border:0;border-radius:5px;overflow:hidden;background:#160c22;margin:6px 0;display:block}
+progress::-webkit-progress-bar{background:#160c22}
+progress::-webkit-progress-value{background:var(--lila)}
+progress::-moz-progress-bar{background:var(--lila)}
+.falta progress::-webkit-progress-value{background:var(--rosa)}
+.falta progress::-moz-progress-bar{background:var(--rosa)}
+.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:20px}
+figure{margin:0}
+figcaption{color:var(--suave);font-size:.88rem;margin-top:6px}
+ol.fases{padding-left:1.3em}
+.fases li{margin-bottom:10px}
+.fases li::marker{color:var(--rosa);font-weight:700}
+.instalar{margin-bottom:18px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+footer{margin-top:64px;border-top:1px solid var(--linea);padding:26px 0 40px;color:var(--suave);font-size:.92rem}
+@media(max-width:760px){.portada,.instalar{grid-template-columns:1fr}.portada{padding-top:34px;padding-bottom:38px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="ancho portada">
+    <div>
+      <h1>Diabolik Lovers en castellano</h1>
+      <p>Parche fan para PS Vita y Vita3K, traducido desde el japonés con ayuda de IA y revisado a mano. El primer juego, <b>Limited V Edition</b>, ya se puede jugar con el 96,8 % del texto y el 84 % de la interfaz.</p>
+      <a class="boton" href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip">Descargar para Vita3K (Windows)</a>
+      <p class="nota">Hace falta tu propia copia del juego japonés. ¿Otro sistema? <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">Guía para PS Vita, Android, Linux y macOS</a>.</p>
+    </div>
+    <img src="capturas/dialogo-ayato.jpg" width="722" height="408" alt="Ayato en el salón: «...Calla. Me da igual dónde. He dicho que el gran Ayato quiere beber...»">
+  </div>
+</header>
+<main class="ancho">
+  <section id="progreso">
+    <h2>Progreso por personaje</h2>
+    <p>Van 25.065 de 25.887 mensajes. Un mensaje es cada bloque de texto que sale en pantalla.</p>
+    <ul class="rutas">
+        <li>
+          <div class="linea"><b>Prólogo</b><span>100 %</span></div>
+          <progress max="533" value="533" aria-label="Prólogo: 100 %"></progress>
+          <small>533 de 533 mensajes</small>
+        </li>
+        <li>
+          <div class="linea"><b>Ayato</b><span>100 %</span></div>
+          <progress max="4616" value="4616" aria-label="Ayato: 100 %"></progress>
+          <small>4.616 de 4.616 mensajes</small>
+        </li>
+        <li>
+          <div class="linea"><b>Kanato</b><span>100 %</span></div>
+          <progress max="4098" value="4098" aria-label="Kanato: 100 %"></progress>
+          <small>4.098 de 4.098 mensajes</small>
+        </li>
+        <li class="falta">
+          <div class="linea"><b>Laito</b><span>89,0 %</span></div>
+          <progress max="4126" value="3674" aria-label="Laito: 89,0 %"></progress>
+          <small>3.674 de 4.126 mensajes</small><small>Faltan 452 mensajes de escenas para adultos</small>
+        </li>
+        <li>
+          <div class="linea"><b>Shuu</b><span>100 %</span></div>
+          <progress max="4375" value="4375" aria-label="Shuu: 100 %"></progress>
+          <small>4.375 de 4.375 mensajes</small>
+        </li>
+        <li>
+          <div class="linea"><b>Reiji</b><span>100 %</span></div>
+          <progress max="3495" value="3495" aria-label="Reiji: 100 %"></progress>
+          <small>3.495 de 3.495 mensajes</small>
+        </li>
+        <li class="falta">
+          <div class="linea"><b>Subaru</b><span>91,2 %</span></div>
+          <progress max="4248" value="3878" aria-label="Subaru: 91,2 %"></progress>
+          <small>3.878 de 4.248 mensajes</small><small>Faltan 370 mensajes de escenas para adultos</small>
+        </li>
+        <li>
+          <div class="linea"><b>Elecciones</b><span>100 %</span></div>
+          <progress max="396" value="396" aria-label="Elecciones: 100 %"></progress>
+          <small>396 de 396 mensajes</small>
+        </li>
+    </ul>
+    <p class="nota" style="margin-top:16px">Interfaz: 27 de las 32 imágenes con texto. Las otras 5 siguen como en el juego japonés mientras las rehago. Actualizado el 24 de diciembre de 2026.</p>
+  </section>
+  <section id="capturas">
+    <h2>Capturas</h2>
+    <div class="fotos">
+      <figure><img loading="lazy" src="capturas/recibidor-ayato.jpg" width="868" height="491" alt="Ayato en el recibidor de la mansión, con el texto en castellano"><figcaption>Los diálogos, con tildes y eñes</figcaption></figure>
+      <figure><img loading="lazy" src="capturas/capitulo-dark-prologo.jpg" width="868" height="491" alt="Título del capítulo Dark: Prólogo, con Ayato"><figcaption>Los títulos de capítulo</figcaption></figure>
+      <figure><img loading="lazy" src="capturas/perfil-kanato.jpg" width="868" height="490" alt="Perfil de Kanato con su edad, comida favorita y aficiones en castellano"><figcaption>Los perfiles</figcaption></figure>
+      <figure><img loading="lazy" src="capturas/galeria.jpg" width="868" height="491" alt="Galería del juego en castellano"><figcaption>La galería</figcaption></figure>
+      <figure><img loading="lazy" src="capturas/opciones-volumen.jpg" width="722" height="408" alt="Opciones de volumen en castellano"><figcaption>Las opciones</figcaption></figure>
+    </div>
+  </section>
+  <section id="instalar">
+    <h2>Instalarlo en Vita3K</h2>
+    <div class="instalar">
+      <ol>
+        <li>Descarga el ZIP y extráelo entero.</li>
+        <li>Cierra Vita3K y abre <code>INSTALAR.cmd</code>.</li>
+        <li>Pulsa «Instalar en castellano».</li>
+      </ol>
+      <img loading="lazy" src="capturas/instalador.png" width="620" height="430" alt="Ventana del instalador con los botones Instalar en castellano y Volver al japonés">
+    </div>
+    <p>El instalador guarda tu juego original y te deja volver al japonés con un botón. Si Windows avisa al abrirlo, <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#aviso-windows">aquí explico por qué</a>.</p>
+    <p class="nota">Probado en Vita3K para Windows. En PS Vita y en Android todavía no está probado.</p>
+  </section>
+  <section id="hoja-de-ruta">
+    <h2>Qué falta</h2>
+    <ol class="fases">
+      <li><b>Pre-release del juego 1.</b> Publicada.</li>
+      <li><b>Escenas para adultos.</b> 822 mensajes de Laito y Subaru, en marcha.</li>
+      <li><b>Interfaz.</b> Las 5 imágenes que faltan y algunos retoques, en marcha.</li>
+      <li><b>Prueba en una PS Vita real.</b> Pendiente.</li>
+      <li><b>Juego 2, MORE,BLOOD.</b> Después, sin fecha.</li>
+    </ol>
+  </section>
+</main>
+<footer>
+  <div class="ancho">
+    <p><a href="https://github.com/liln0e/diabolik-lovers-vita-es">Repositorio en GitHub</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/README.en.md" hreflang="en" lang="en">English</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/issues">Avisar de un fallo</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/PROBLEMAS_CONOCIDOS.md">Problemas conocidos</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md">Créditos</a></p>
+    <p>Proyecto de fans de liln0e (@liln0e), sin ánimo de lucro y sin relación con Rejet ni con Idea Factory. No incluye archivos del juego. El juego y las imágenes que se ven de él son de sus titulares.</p>
+  </div>
+</footer>
+</body>
+</html>
