@@ -42,7 +42,7 @@ From pre-release 1 of game 1, running in Vita3K.
 
 | # | Game | Title ID | Status |
 |---|---|---|---|
-| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release: text 96.8%, UI 84% |
+| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 1: text 96.8%, UI 84% |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Not started |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Not started |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Not started |
@@ -50,6 +50,8 @@ From pre-release 1 of game 1, running in Vita3K.
 | 6 | Diabolik Lovers LOST EDEN | `PCSG00910` | 💤 Not started |
 
 ### 📊 Game 1 progress
+
+These figures are for **pre-release 1**, the published version.
 
 | Part | Translated | Messages |
 |---|---|---|
@@ -69,11 +71,16 @@ From pre-release 1 of game 1, running in Vita3K.
 
 | Phase | What is left | Status |
 |---|---|---|
-| 1 · Game 1 pre-release | Prologue, 6 routes, choices, menus and 27 images | ✅ Released |
-| 2 · Adult scenes | 822 messages: 452 for Laito and 370 for Subaru | ✍️ In progress |
-| 3 · UI | The 5 images still in Japanese, plus some accents and labels | 🎨 In progress |
-| 4 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
-| 5 · Game 2 | MORE,BLOOD Limited V Edition | 💤 Later |
+| 1 · Game 1 pre-release 1 | Prologue, 6 routes, choices, menus and 27 images (text 96.8%, UI 84%) | ✅ Released |
+| 2 · New UI | The whole UI redone from scratch, with accents and ñ | 🎨 In progress |
+| 3 · Launcher | A single program for all 6 games: Windows, Linux and macOS, plus a web version for Android | 🛠️ In progress |
+| 4 · Pre-release 2 | When the new UI and every feature are 100% working in the game | ⏳ Next |
+| 5 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Last |
+| 6 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
+| 7 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
+| 8 · Game 2 | MORE,BLOOD Limited V Edition | 💤 Later |
+
+Right now I am building and testing the new UI and the launcher; neither is released yet. The second version will still be a pre-release because the adult scenes, which I translate myself, come last.
 
 There are no dates: I work on this in my free time.
 

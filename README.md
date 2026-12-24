@@ -81,7 +81,7 @@ así que va a su ritmo. Lo pruebo todo en Vita3K y, al final, en mi propia Vita 
 
 | # | Juego | Title ID | Estado |
 |---|---|---|---|
-| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Texto 96,8 % · UI 84 % · pre-release ([detalles](#progreso-juego-1)) |
+| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 1: texto 96,8 % · UI 84 % ([detalles](#progreso-juego-1)) |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Pendiente |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Pendiente |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Pendiente |
@@ -91,6 +91,8 @@ así que va a su ritmo. Lo pruebo todo en Vita3K y, al final, en mi propia Vita 
 <a id="progreso-juego-1"></a>
 
 ### 📊 Progreso del juego 1
+
+Estos datos son de la **pre-release 1**, la versión publicada.
 
 **Texto: 96,8 %** (25.065 de 25.887 mensajes)
 
@@ -125,11 +127,16 @@ así que va a su ritmo. Lo pruebo todo en Vita3K y, al final, en mi propia Vita 
 
 | Fase | Qué falta | Estado |
 |---|---|---|
-| 1 · Pre-release del juego 1 | Prólogo, 6 rutas, elecciones, menús y 27 imágenes | ✅ Publicada |
-| 2 · Escenas para adultos | 822 mensajes: 452 de Laito y 370 de Subaru | ✍️ En marcha |
-| 3 · Interfaz | Las 5 imágenes que siguen en japonés, las tildes de la barra de ayuda y «Grado S» y «Grado M» en Estado | 🎨 En marcha |
-| 4 · Prueba en PS Vita | rePatch, tildes, rendimiento y partidas en una consola real | ⏳ Pendiente |
-| 5 · Juego 2 | MORE,BLOOD Limited V Edition | 💤 Después |
+| 1 · Pre-release 1 del juego 1 | Prólogo, 6 rutas, elecciones, menús y 27 imágenes (texto 96,8 %, UI 84 %) | ✅ Publicada |
+| 2 · Interfaz nueva | Toda la interfaz rehecha desde cero, con tildes y eñes | 🎨 En marcha |
+| 3 · Launcher | Un solo programa para los 6 juegos: Windows, Linux y macOS, y una web para Android | 🛠️ En marcha |
+| 4 · Pre-release 2 | Cuando la interfaz nueva y todas las funciones estén al 100 % en el juego | ⏳ Siguiente |
+| 5 · Escenas para adultos | 822 mensajes (452 de Laito y 370 de Subaru), lo último antes de la versión oficial | ✍️ Al final |
+| 6 · Prueba en PS Vita | rePatch, tildes, rendimiento y partidas en una consola real | ⏳ Pendiente |
+| 7 · Primera versión oficial | Juego 1 al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
+| 8 · Juego 2 | MORE,BLOOD Limited V Edition | 💤 Después |
+
+Ahora mismo estoy haciendo y probando la interfaz nueva y el launcher; todavía no están publicados. La segunda versión seguirá siendo pre-release porque las escenas para adultos, que traduzco yo, van al final.
 
 Sin fechas: es un proyecto de tiempo libre. No prometo nada más allá del juego 1: el resto llegará si sale bien (｡•̀ᴗ-)✧
 
