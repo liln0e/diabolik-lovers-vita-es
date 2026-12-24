@@ -7,7 +7,7 @@
       "id": "PCSG00272",
       "nombre": "Haunted Dark Bridal",
       "subtitulo": "Limited V Edition",
-      "version": "Pre-release 1",
+      "version": "Pre-release 2",
       "archivos": [
         {
           "nombre": "GAME.cpk",
@@ -16,15 +16,21 @@
             "sha256": "5b1158fdfb70c3a5d99ec1b77a44b235c021f031da86432d72b6a9bee43c009f"
           },
           "resultado": {
-            "bytes": 1063659568,
-            "sha256": "e10691888054b0c65781c8f1e8540ce68e428375a2b165c96aad2fb1e51beae7"
+            "bytes": 1095921712,
+            "sha256": "289b6e90da7a3bcc0361710f2db23632e58847f7c740fc71d909e13e910b2519"
           },
           "parche": {
-            "nombre": "DL1-castellano-prerelease1-launcher.xdelta",
-            "bytes": 18403501,
-            "sha256": "db5577787e2afdf6dbf344f47902911de1ec0310b5e150758fc29e3b8706e9ca",
-            "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-prerelease1-launcher.xdelta"
-          }
+            "nombre": "DL1-castellano-prerelease2-launcher.xdelta",
+            "bytes": 22947348,
+            "sha256": "742bf1193d3d9a2ce3b15c4995516005e5a2c0a2e42d9b94f59e87c549bb1f5f",
+            "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL1-castellano-prerelease2-launcher.xdelta"
+          },
+          "anteriores": [
+            {
+              "bytes": 1063659568,
+              "sha256": "e10691888054b0c65781c8f1e8540ce68e428375a2b165c96aad2fb1e51beae7"
+            }
+          ]
         }
       ]
     },

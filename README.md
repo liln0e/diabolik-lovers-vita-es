@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Vita3K-PC_y_Android-c77dff" alt="Vita3K en PC y Android">
   <img src="https://img.shields.io/badge/idioma-espa%C3%B1ol_castellano-ff7ab6" alt="Español castellano">
   <img src="https://img.shields.io/badge/formato-xdelta-c77dff" alt="Parches xdelta">
-  <img src="https://img.shields.io/badge/juego_1-texto_96,8%25_%C2%B7_UI_84%25-ff7ab6" alt="Juego 1: texto 96,8 %, UI 84 %">
+  <img src="https://img.shields.io/badge/juego_1-texto_96,8%25_%C2%B7_UI_100%25-ff7ab6" alt="Juego 1: texto 96,8 %, UI 100 %">
   <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE"><img src="https://img.shields.io/badge/licencia-CC_BY--NC--SA_4.0-7a2a6e" alt="Licencia CC BY-NC-SA 4.0"></a>
 </p>
 
@@ -38,8 +38,8 @@ imágenes con texto, con tildes y eñes y sin frases cortadas.
 *Looking for a Diabolik Lovers Spanish patch? [Read this page in English](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/README.en.md).*
 
 <p align="center">
-  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Windows.exe"><b>⬇️ Descargar el launcher para Windows</b></a><br>
-  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-macOS.zip">macOS</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Linux">Linux</a> · <a href="https://liln0e.github.io/diabolik-lovers-vita-es/launcher/">Android (web)</a><br>
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Windows.exe"><b>⬇️ Descargar el launcher para Windows</b></a><br>
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-macOS.zip">macOS</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Linux">Linux</a> · <a href="https://liln0e.github.io/diabolik-lovers-vita-es/launcher/">Android (web)</a><br>
   <a href="#instalacion">Cómo se usa</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">PS Vita, Android, iPhone, Linux y macOS</a>
 </p>
 
@@ -51,16 +51,16 @@ imágenes con texto, con tildes y eñes y sin frases cortadas.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/capturas/dialogo-ayato.jpg" alt="Diálogo con Ayato en el salón"></td>
-    <td width="50%"><img src="docs/capturas/capitulo-dark-prologo.jpg" alt="Título del capítulo «Dark: Prólogo»"></td>
+    <td width="50%"><img src="docs/capturas/dialogo-ayato.jpg" alt="Diálogo con Ayato en el museo de cera"></td>
+    <td width="50%"><img src="docs/capturas/elegir-capitulo.jpg" alt="Pantalla «Elige capítulo» de Ayato"></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/capturas/perfil-kanato.jpg" alt="Perfil de Kanato"></td>
-    <td width="50%"><img src="docs/capturas/galeria.jpg" alt="Galería"></td>
+    <td width="50%"><img src="docs/capturas/opciones.jpg" alt="Opciones del juego"></td>
   </tr>
 </table>
 
-Son de la pre-release 1 del juego 1, en Vita3K. Las palabras en inglés (Speaker, Place…) ya vienen así en el juego japonés.
+Son de la pre-release 2 del juego 1, en Vita3K.
 
 <a id="por-que-hago-esto"></a>
 
@@ -83,7 +83,7 @@ ritmo. De momento lo pruebo en Vita3K; más adelante lo probaré en mi propia Vi
 
 | # | Juego | Title ID | Estado |
 |---|---|---|---|
-| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 1: texto 96,8 % · UI 84 % ([detalles](#progreso-juego-1)) |
+| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 2: texto 96,8 % · UI 100 % ([detalles](#progreso-juego-1)) |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Pendiente |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Pendiente |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Pendiente |
@@ -94,7 +94,7 @@ ritmo. De momento lo pruebo en Vita3K; más adelante lo probaré en mi propia Vi
 
 ### 📊 Progreso del juego 1
 
-Estos datos son de la **pre-release 1**, la versión publicada.
+Estos datos son de la **pre-release 2**, la versión publicada.
 
 **Texto: 96,8 %** (25.065 de 25.887 mensajes)
 
@@ -113,14 +113,16 @@ Estos datos son de la **pre-release 1**, la versión publicada.
 | Subaru | `█████████░` 91,2 % | 3.878 de 4.248 |
 | Elecciones | `██████████` 100 % | 396 de 396 |
 
-**Interfaz: 84 %** (27 de las 32 imágenes con texto)
+**Interfaz: 100 %** (las 32 imágenes que tenían texto japonés)
 
-- Las 27 son propias y están en castellano: pantalla del nombre, títulos de capítulo, Historial, Estado, Opciones, galería, música, vídeos, Heaven, perfiles, aviso legal y avisos de «After desbloqueado».
-- Las otras 5 se quedan, por ahora, como en el juego japonés: el logo, el menú del sistema, los valores de Opciones, los nombres de Elige personaje y la pantalla de Elige capítulo. Las mías no cabían o se leían mal, y las estoy rehaciendo.
+- Están hechas de nuevo, con tildes y eñes: menús, Opciones, Elige personaje, Elige capítulo, títulos de capítulo, Estado, Historial, Extras, perfiles y avisos.
+- También están en castellano 10 imágenes y 3 animaciones que venían en inglés, como el menú del título, Lugar, Habla o los botones de Sí y No.
+- Puedes escribir tu nombre con minúsculas, tildes y eñe. El apellido admite 10 letras.
 
 **Lo que no cuenta** (ni suma ni resta):
 
-- Las palabras que ya están en inglés en el juego japonés original (Speaker, Place, YES/NO, Save, Load…). Son parte del diseño del juego y se quedan así.
+- El logo, que se queda como en el juego japonés.
+- Los nombres Dark, Maniac, Ecstasy, Heaven y After Story, y palabras como SKIP, AUTO, Opening y Ending.
 - Los títulos de las canciones: se quedan con su nombre oficial, que es como se conocen.
 
 <a id="hoja-de-ruta"></a>
@@ -129,16 +131,16 @@ Estos datos son de la **pre-release 1**, la versión publicada.
 
 | Fase | Qué falta | Estado |
 |---|---|---|
-| 1 · Pre-release 1 del juego 1 | Prólogo, 6 rutas, elecciones, menús y 27 imágenes (texto 96,8 %, UI 84 %) | ✅ Publicada |
-| 2 · Interfaz nueva | Toda la interfaz rehecha desde cero, con tildes y eñes | 🎨 En marcha |
+| 1 · Pre-release 1 del juego 1 | Prólogo, 6 rutas, elecciones y menús | ✅ Publicada |
+| 2 · Interfaz nueva | Toda la interfaz rehecha desde cero, con tildes y eñes | ✅ Publicada |
 | 3 · Launcher | Un solo programa para los 6 juegos: Windows, Linux y macOS, y una web para Android | ✅ Publicado |
-| 4 · Pre-release 2 | Cuando la interfaz nueva y todas las funciones estén al 100 % en el juego | ⏳ Siguiente |
-| 5 · Escenas para adultos | 822 mensajes (452 de Laito y 370 de Subaru), lo último antes de la versión oficial | ✍️ Al final |
+| 4 · Pre-release 2 | La interfaz al 100 %, comprobada en el juego | ✅ Publicada |
+| 5 · Escenas para adultos | 822 mensajes (452 de Laito y 370 de Subaru), lo último antes de la versión oficial | ✍️ Siguiente |
 | 6 · Prueba en PS Vita | rePatch, tildes, rendimiento y partidas en una consola real | ⏳ Pendiente |
 | 7 · Primera versión oficial | Juego 1 al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
 | 8 · Juego 2 | MORE,BLOOD Limited V Edition | 💤 Después |
 
-Ahora mismo estoy haciendo y probando la interfaz nueva; todavía no está publicada. La segunda versión seguirá siendo pre-release porque las escenas para adultos, que traduzco yo, van al final.
+La segunda versión sigue siendo pre-release porque faltan las escenas para adultos, que traduzco yo.
 
 No hay fechas, y más allá del juego 1 no prometo nada: el resto llegará si sale bien.
 
@@ -164,7 +166,7 @@ Puedes usar el launcher o hacerlo a mano; el resultado es el mismo.
 
 **Con el launcher (Vita3K)**
 
-1. Descárgalo para [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-macOS.zip) o [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Linux). En Android se usa la [versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/).
+1. Descárgalo para [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-macOS.zip) o [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Linux). En Android se usa la [versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/).
 2. Cierra Vita3K y abre el launcher. Si Windows o macOS te avisan, [aquí explico cómo seguir](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#avisos).
 3. Pulsa **Instalar**.
 

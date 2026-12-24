@@ -2,6 +2,16 @@
 
 ## Juego 1 · Haunted Dark Bridal (Limited V Edition)
 
+### Pre-release 2 (24-12-2026)
+- Interfaz nueva, hecha desde cero y al 100 %: menús, Opciones, Elige personaje, Elige capítulo, títulos de capítulo, Estado, Resultado, Historial, Extras, perfiles y avisos.
+- También en castellano lo que venía en inglés: menú del título, Lugar, Habla, Elección, Sí y No.
+- Teclado del nombre en castellano: minúsculas, tildes y eñe, y apellido de hasta 10 letras. El nombre ya no sale con huecos («Y U I»).
+- Repaso de la ortografía y la puntuación en todo el texto, con más de 5.000 mensajes corregidos. Los puntos suspensivos van siempre igual: «... Calla.».
+- Ya no salen barras «/» entre las palabras en 7 escenas con texto a pantalla completa.
+- El texto sigue al 96,8 %: faltan los 822 mensajes de escenas para adultos.
+- Con el launcher, pulsa «Actualizar». A mano, aplica el parche sobre el `GAME.cpk` japonés, no sobre el de la pre-release 1. Tus partidas siguen valiendo.
+- Probada en Vita3K, en un Android virtual. Falta probarla en una PS Vita y en un móvil reales.
+
 ### Launcher para los seis juegos (24-12-2026)
 - Un solo programa para Windows, Linux y macOS, y una versión web para Android. Instala el parche y vuelve al japonés con un botón.
 - De momento lleva el juego 1. Los demás aparecerán en el mismo launcher.

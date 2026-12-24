@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/PS_Vita-rePatch-9d4edd" alt="PS Vita with rePatch">
   <img src="https://img.shields.io/badge/Vita3K-PC_and_Android-c77dff" alt="Vita3K on PC and Android">
   <img src="https://img.shields.io/badge/language-Spanish_(Spain)-ff7ab6" alt="Spanish from Spain">
-  <img src="https://img.shields.io/badge/game_1-text_96.8%25_%C2%B7_UI_84%25-ff7ab6" alt="Game 1: text 96.8%, UI 84%">
+  <img src="https://img.shields.io/badge/game_1-text_96.8%25_%C2%B7_UI_100%25-ff7ab6" alt="Game 1: text 96.8%, UI 100%">
   <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-7a2a6e" alt="CC BY-NC-SA 4.0 license"></a>
 </p>
 
@@ -30,22 +30,22 @@ game files: you apply it to your own copy.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/capturas/dialogo-ayato.jpg" alt="Dialogue with Ayato in the living room"></td>
-    <td width="50%"><img src="docs/capturas/capitulo-dark-prologo.jpg" alt="Chapter title: Dark: Prólogo"></td>
+    <td width="50%"><img src="docs/capturas/dialogo-ayato.jpg" alt="Dialogue with Ayato in the wax museum"></td>
+    <td width="50%"><img src="docs/capturas/elegir-capitulo.jpg" alt="Chapter select screen for Ayato"></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/capturas/perfil-kanato.jpg" alt="Kanato's profile"></td>
-    <td width="50%"><img src="docs/capturas/galeria.jpg" alt="Gallery"></td>
+    <td width="50%"><img src="docs/capturas/opciones.jpg" alt="Options menu"></td>
   </tr>
 </table>
 
-From pre-release 1 of game 1, running in Vita3K.
+From pre-release 2 of game 1, running in Vita3K.
 
 ## 🎮 Games
 
 | # | Game | Title ID | Status |
 |---|---|---|---|
-| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 1: text 96.8%, UI 84% |
+| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 2: text 96.8%, UI 100% |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Not started |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Not started |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Not started |
@@ -54,7 +54,7 @@ From pre-release 1 of game 1, running in Vita3K.
 
 ### 📊 Game 1 progress
 
-These figures are for **pre-release 1**, the published version.
+These figures are for **pre-release 2**, the published version.
 
 | Part | Translated | Messages |
 |---|---|---|
@@ -68,22 +68,22 @@ These figures are for **pre-release 1**, the published version.
 | Choices | `██████████` 100% | 396 / 396 |
 
 - **Text:** 25,065 of 25,887 messages. The 822 missing ones are adult scenes in the Laito and Subaru routes, which stay in Japanese for now.
-- **UI:** 27 of the 32 images with text. The other 5 stay as in the Japanese game while I redo them.
+- **UI:** 100%. All 32 images with Japanese text are redone in Spanish, plus 10 images and 3 animations that were in English. The logo, the song titles and names such as Dark, Maniac, Ecstasy and Heaven stay as they are. You can type your own name with lower case, accents and ñ, and the surname fits 10 letters.
 
 ## 🗺️ Roadmap
 
 | Phase | What is left | Status |
 |---|---|---|
-| 1 · Game 1 pre-release 1 | Prologue, 6 routes, choices, menus and 27 images (text 96.8%, UI 84%) | ✅ Released |
-| 2 · New UI | The whole UI redone from scratch, with accents and ñ | 🎨 In progress |
+| 1 · Game 1 pre-release 1 | Prologue, 6 routes, choices and menus | ✅ Released |
+| 2 · New UI | The whole UI redone from scratch, with accents and ñ | ✅ Released |
 | 3 · Launcher | A single program for all 6 games: Windows, Linux and macOS, plus a web version for Android | ✅ Released |
-| 4 · Pre-release 2 | When the new UI and every feature are 100% working in the game | ⏳ Next |
-| 5 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Last |
+| 4 · Pre-release 2 | The UI at 100%, checked in the game | ✅ Released |
+| 5 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Next |
 | 6 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
 | 7 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
 | 8 · Game 2 | MORE,BLOOD Limited V Edition | 💤 Later |
 
-Right now I am building and testing the new UI; it is not released yet. The second version will still be a pre-release because the adult scenes, which I translate myself, come last.
+The second version is still a pre-release because the adult scenes, which I translate myself, are missing.
 
 There are no dates: I work on this in my free time.
 
@@ -95,7 +95,7 @@ You can use the launcher or do it by hand; the result is the same.
 
 **With the launcher (Vita3K)**
 
-1. Download it for [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-macOS.zip) or [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Linux). On Android, use the [web version](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) with the ZIP of your decrypted game.
+1. Download it for [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-macOS.zip) or [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Linux). On Android, use the [web version](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) with the ZIP of your decrypted game.
 2. Close Vita3K and open the launcher.
 3. Click **Instalar** (install). To undo it, click **Volver al japonés** (back to Japanese).
 
@@ -122,7 +122,7 @@ Apply the `.xdelta` in the same way, then copy the result to
 | File | SHA-256 |
 |---|---|
 | Original `GAME.cpk` (982,757,424 bytes) | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
-| Result of pre-release 1 | `E10691888054B0C65781C8F1E8540CE68E428375A2B165C96AAD2FB1E51BEAE7` |
+| Result of pre-release 2 | `289B6E90DA7A3BCC0361710F2DB23632E58847F7C740FC71D909E13E910B2519` |
 
 ## 🧩 Something wrong?
 
