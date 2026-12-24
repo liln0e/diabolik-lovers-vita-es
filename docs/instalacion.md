@@ -87,7 +87,8 @@ Si tienes activado el Control inteligente de aplicaciones, Windows no deja abrir
 
 - **Con el juego de verdad:** la versión web en un Android 14 virtual. El juego que crea es el correcto, byte a byte, y Vita3K lo instala.
 - **Con archivos de prueba:** la app en Windows, Ubuntu y macOS. Instala, vuelve al japonés y se recupera de los errores.
-- **Sin probar:** un móvil real, Mac con Intel y la ventana de administrador de Windows.
+- **En una carpeta protegida de Windows:** pide permiso de administrador, instala y vuelve al japonés con los archivos exactos. Si no le das permiso, avisa y no cambia nada.
+- **Sin probar:** un móvil real y Mac con Intel.
 
 El instalador anterior, solo para Windows, funciona sin conexión y [sigue disponible](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip).
 
