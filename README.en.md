@@ -91,7 +91,7 @@ There are no dates: I work on this in my free time.
 
 You need your own copy of the Japanese game, version 01.00.
 
-You can use the launcher or do it by hand. The result is the same.
+You can use the launcher or do it by hand; the result is the same.
 
 **With the launcher (Vita3K)**
 
@@ -99,8 +99,9 @@ You can use the launcher or do it by hand. The result is the same.
 2. Close Vita3K and open the launcher.
 3. Click **Instalar** (install). To undo it, click **Volver al japonés** (back to Japanese).
 
-It finds the game, checks its SHA-256 and keeps your original next to the new
-file. It is not signed, so the system will warn you. On Windows, click **More
+The launcher finds your game, checks that the copy is the right one (SHA-256) and
+keeps the original next to the new file. For now it only installs the first game.
+It is not digitally signed, so Windows and macOS will show a warning. On Windows, click **More
 info** and then **Run anyway**. On macOS, go to **System Settings** → **Privacy &
 Security** and click **Open Anyway**. You can [read its code](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/launcher) (MIT licence).
 

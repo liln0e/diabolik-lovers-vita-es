@@ -18,8 +18,8 @@ Hay dos formas de instalarlo. El resultado es el mismo, así que elige la que pr
 
 ## Con el launcher
 
-Un solo programa para los seis juegos. De momento solo está traducido el primero;
-cuando salgan los demás, aparecerán en el mismo launcher.
+Es un solo programa para los seis juegos. De momento instala el primero, el único
+traducido; si salen los demás, se añadirán ahí mismo.
 
 | Sistema | Descarga | Cómo se abre |
 |---|---|---|
@@ -28,8 +28,8 @@ cuando salgan los demás, aparecerán en el mismo launcher.
 | Linux | [DL-castellano-Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Linux) ([ARM](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL-castellano-Linux-arm64)) | `chmod +x DL-castellano-Linux && ./DL-castellano-Linux` |
 | Android | [Versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) | Se abre en Chrome, [sin instalar nada](#launcher-android) |
 
-1. Instala antes en Vita3K el firmware, las fuentes y tu juego japonés, y cierra Vita3K.
-2. Abre el launcher. Busca tus juegos solo; si no los encuentra, pulsa **Elegir carpeta…**.
+1. En Vita3K, instala el firmware, las fuentes y tu juego japonés. Después, ciérralo.
+2. Abre el launcher. Busca los juegos por su cuenta; si no encuentra el tuyo, pulsa **Elegir carpeta…**.
 3. Pulsa **Instalar**. Cuando ponga «¡Listo, en castellano!», abre Vita3K y juega.
 
 Necesitas conexión para descargar el parche y 1,2 GB libres en el disco del juego.
@@ -55,15 +55,15 @@ quieres poder volver al japonés.
 3. Espera sin cambiar de aplicación. Al acabar se descarga otro ZIP, ya en castellano.
 4. En Vita3K, pulsa **+** → *Archive (ZIP/VPK)* → *Select archive file* y elígelo. Si ya tenías el juego instalado, copia antes [tus partidas](#partidas).
 
-Nada se sube a internet: el ZIP se crea en tu móvil. Deja libres unos 6 GB, además de lo que ocupe tu ZIP.
+Tu juego no se sube a internet: todo se hace en el móvil. Deja libres unos 6 GB, además de lo que ocupe tu ZIP.
 La web también funciona en el ordenador, pero la app es más cómoda.
 
 <a id="avisos"></a>
 
 ### Avisos al abrirlo
 
-El launcher no tiene firma digital, que es de pago, y Windows y macOS desconfían de
-lo que se descarga sin firma. El código está [en este repositorio](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/launcher) y
+El launcher no lleva firma digital, porque es de pago, y sin ella Windows y macOS
+avisan al abrirlo. El código está [en este repositorio](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/launcher) y
 las huellas SHA-256 de cada archivo, en la [página de la descarga](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl1-prerelease1-r2).
 
 <a id="aviso-windows"></a>
@@ -85,11 +85,11 @@ Si tienes activado el Control inteligente de aplicaciones, Windows no deja abrir
 
 ### Qué he probado
 
-- **Con el juego de verdad:** la versión web en un Android 14 virtual. El ZIP sale exacto y Vita3K lo instala.
+- **Con el juego de verdad:** la versión web en un Android 14 virtual. El juego que crea es el correcto, byte a byte, y Vita3K lo instala.
 - **Con archivos de prueba:** la app en Windows, Ubuntu y macOS. Instala, vuelve al japonés y se recupera de los errores.
 - **Sin probar:** un móvil real, Mac con Intel y la ventana de administrador de Windows.
 
-Si prefieres el instalador anterior, solo para Windows y sin conexión, sigue en la [misma descarga](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip).
+El instalador anterior, solo para Windows, funciona sin conexión y [sigue disponible](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip).
 
 ---
 
@@ -266,8 +266,9 @@ Para volver al japonés, borra `ux0:rePatch/PCSG00272/data/GAME.cpk`.
 
 ## 🖤 Pantalla negra o no arranca
 
-Lo primero es saber si el juego funciona **en japonés**. Pulsa
-**Volver al japonés** en el launcher; a mano, vuelve a poner tu `GAME.cpk` original.
+Lo primero es saber si el juego funciona **en japonés**. Si usaste
+el launcher, pulsa **Volver al japonés**; si lo hiciste a mano, vuelve a poner tu
+`GAME.cpk` original.
 
 **Si en japonés funciona**, el problema está en el archivo del parche:
 
@@ -310,7 +311,8 @@ dependen de los puntos que ganas con tus elecciones.
 **¿Vale para PSP o iPhone?** Para PSP, no: el parche es solo para la versión de PS Vita.
 En iPhone hay emuladores de PS Vita no oficiales, [sin probar](#iphone).
 
-**¿Puedo usar un parcheador web?** Mejor no: el archivo pesa casi 1 GB.
+**¿Puedo usar un parcheador web?** Para este parche, usa la versión web del launcher.
+Otros parcheadores pueden fallar, porque el archivo pesa casi 1 GB.
 
 **¿Qué teclas uso en el PC?** Las que trae Vita3K:
 

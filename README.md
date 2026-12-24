@@ -160,7 +160,7 @@ copia es la correcta antes de parchear.
 
 Hace falta tu propia copia del juego japonés.
 
-Puedes hacerlo con el launcher o a mano; el resultado es el mismo.
+Puedes usar el launcher o hacerlo a mano; el resultado es el mismo.
 
 **Con el launcher (Vita3K)**
 
@@ -172,14 +172,14 @@ Puedes hacerlo con el launcher o a mano; el resultado es el mismo.
   <img src="docs/capturas/launcher.png" alt="Ventana del launcher con los seis juegos y el botón Instalar en el primero" width="620">
 </p>
 
-Encuentra el juego solo, comprueba que tu copia es la correcta, guarda el
-original al lado y te deja volver al japonés con un botón. Sirve para los seis
-juegos: cuando salga otra traducción, aparecerá en el mismo launcher.
+El launcher busca tu juego, comprueba que la copia es la correcta y guarda el
+original al lado. Si quieres volver al japonés, tienes un botón. De momento
+instala el primer juego; si salen los demás, se añadirán ahí mismo.
 
 **A mano (Vita3K y PS Vita)**
 
-Aplicas el parche xdelta a tu `GAME.cpk` y lo cambias tú. Está
-[explicado paso a paso](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#a-mano).
+Aplicas el parche xdelta a tu `GAME.cpk` y cambias el archivo tú. Aquí tienes
+[los pasos](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#a-mano).
 
 **¿Pantalla negra, no guarda o vienes del parche inglés?** Mira la
 [ayuda](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#pantalla-negra) y las [preguntas frecuentes](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#preguntas).
