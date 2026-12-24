@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        ¡Gracias por avisar! (｡•̀ᴗ-)✧ Cuantos más detalles, antes lo encuentro.
+        ¡Gracias por avisar! Cuantos más detalles, antes lo encuentro.
         ¿Pantalla negra o no guarda? Mira antes la [ayuda](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#pantalla-negra).
         No pegues enlaces para descargar juegos ni archivos del juego.
   - type: dropdown

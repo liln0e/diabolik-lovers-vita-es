@@ -140,7 +140,7 @@ Estos datos son de la **pre-release 1**, la versión publicada.
 
 Ahora mismo estoy haciendo y probando la interfaz nueva; todavía no está publicada. La segunda versión seguirá siendo pre-release porque las escenas para adultos, que traduzco yo, van al final.
 
-No hay fechas, y más allá del juego 1 no prometo nada: el resto llegará si sale bien (｡•̀ᴗ-)✧
+No hay fechas, y más allá del juego 1 no prometo nada: el resto llegará si sale bien.
 
 <a id="descargas"></a>
 
