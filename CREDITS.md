@@ -8,8 +8,8 @@
   - Claude (Anthropic, modelo de IA): texto principal.
   - **[liln0e](https://github.com/liln0e)**: escenas para adultos y revisión.
 - Interfaz y texturas en castellano:
-  - **[liln0e](https://github.com/liln0e)**: diseño y edición.
-  - ChatGPT (OpenAI, generador de imágenes) y Claude (Anthropic): ayuda.
+  - Claude (Anthropic, modelo de IA): diseño, imágenes y animaciones.
+  - **[liln0e](https://github.com/liln0e)**: dirección y revisión.
 - Dirección del proyecto, extracción de archivos, pruebas y publicación: **[liln0e](https://github.com/liln0e)**
 
 ## Fuentes consultadas (solo como contexto y referencia técnica)
