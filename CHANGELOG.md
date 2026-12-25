@@ -2,6 +2,13 @@
 
 ## Juego 3 · Vandead Carnival
 
+### Pre-release 2 (25-12-2026)
+- Repaso de los diálogos: 17 frases cambiadas tras la revisión de liln0e.
+- La fuente ya tiene «è», «à» y «û»: los nombres franceses salen con sus tildes («crème brûlée», «Glace à l'Eau», «Riz à l'Impératrice»).
+- Quejidos según la escena, en vez de «Ugh».
+- El porcentaje de texto no cambia, y la interfaz es la misma. Tus partidas siguen valiendo.
+- Con el launcher, pulsa «Actualizar». A mano, aplica el parche sobre el `GAME.cpk` japonés, no sobre el de la pre-release 1.
+
 ### Pre-release 1 (25-12-2026)
 - Texto al 79,1 %: prólogo, las diez rutas con sus historias secundarias, gran final, las dos historias de regalo, las 84 elecciones, menús y textos del sistema.
 - De momento siguen en japonés 3.622 mensajes: los 2.356 del modo Sleeping Vampire y 1.266 de escenas sexuales, o de mordiscos y besos con esa carga.
@@ -10,6 +17,13 @@
 - Probado en Vita3K para Windows, por muestras: título, menús, extras, elegir historia y personaje, títulos de capítulo, el principio y algún trozo de las diez rutas, las dos historias de regalo y cinco de los diez minijuegos. Sin probar: el gran final, los otros cinco minijuegos, una PS Vita, un móvil y el juego entero de principio a fin.
 
 ## Juego 2 · More, Blood (Limited V Edition)
+
+### Pre-release 2 (25-12-2026)
+- Repaso de los diálogos: 106 frases cambiadas tras la revisión de liln0e.
+- Los quejidos ya no son siempre «Ugh» o «Hah»: ahora cambian según la escena («Uf», «Ay», «Agh», «Grr»).
+- Frases que sonaban raras, como «fotos de pegatina» (ahora, «de fotomatón») o «seguir pataleando» («dar guerra»), y el mote de Reiji, «Gafotas Repeinado», siempre igual.
+- El porcentaje de texto no cambia, y la interfaz es la misma. Tus partidas siguen valiendo.
+- Con el launcher, pulsa «Actualizar». A mano, aplica el parche sobre el `GAME.cpk` japonés, no sobre el de la pre-release 1.
 
 ### Pre-release 1 (25-12-2026)
 - Texto al 79,7 %: prólogo, las diez rutas con sus finales, 470 de las 606 elecciones, menús y textos del sistema.

@@ -8,8 +8,8 @@ La guía vale para los tres juegos traducidos. Solo cambia el código de la carp
 | Juego | Código | Parche para hacerlo a mano |
 |---|---|---|
 | 1 · Haunted Dark Bridal | `PCSG00272` | [Pre-release 3](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl1-prerelease3) |
-| 2 · More, Blood | `PCSG00476` | [Pre-release 1](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl2-prerelease1) |
-| 3 · Vandead Carnival | `PCSG00472` | [Pre-release 1](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl3-prerelease1) |
+| 2 · More, Blood | `PCSG00476` | [Pre-release 2](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl2-prerelease2) |
+| 3 · Vandead Carnival | `PCSG00472` | [Pre-release 2](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl3-prerelease2) |
 
 En los ejemplos sale `PCSG00272`. Si es el juego 2, pon `PCSG00476`, y si es el 3, `PCSG00472`.
 
@@ -58,9 +58,9 @@ primeros; si salen los demás, se añadirán ahí mismo.
 
 | Sistema | Descarga | Cómo se abre |
 |---|---|---|
-| Windows 10 y 11 | [DL-castellano-Windows.exe](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Windows.exe) | Doble clic. Si sale un aviso, [mira aquí](#aviso-windows) |
-| macOS 13 o posterior | [DL-castellano-macOS.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-macOS.zip) | Doble clic en el ZIP y en la app. La primera vez hay que [darle permiso](#aviso-macos) |
-| Linux | [DL-castellano-Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Linux) ([ARM](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Linux-arm64)) | `chmod +x DL-castellano-Linux && ./DL-castellano-Linux` |
+| Windows 10 y 11 | [DL-castellano-Windows.exe](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-Windows.exe) | Doble clic. Si sale un aviso, [mira aquí](#aviso-windows) |
+| macOS 13 o posterior | [DL-castellano-macOS.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-macOS.zip) | Doble clic en el ZIP y en la app. La primera vez hay que [darle permiso](#aviso-macos) |
+| Linux | [DL-castellano-Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-Linux) ([ARM](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-Linux-arm64)) | `chmod +x DL-castellano-Linux && ./DL-castellano-Linux` |
 | Android | [Versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) | Se abre en Chrome, [sin instalar nada](#launcher-android) |
 
 1. En Vita3K, instala el firmware, las fuentes y tu juego japonés ([cómo se hace desde cero](#vita3k-desde-cero)). Después, ciérralo.
@@ -99,7 +99,7 @@ La web también funciona en el ordenador, pero la app es más cómoda.
 
 El launcher no lleva firma digital, porque es de pago, y sin ella Windows y macOS
 avisan al abrirlo. El código está [en este repositorio](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/launcher) y
-las huellas SHA-256 de cada archivo, en la [página de la descarga](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl3-prerelease1).
+las huellas SHA-256 de cada archivo, en la [página de la descarga](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl3-prerelease2).
 
 <a id="aviso-windows"></a>
 
@@ -189,8 +189,8 @@ Después de parchear, el `GAME-es.cpk` debe dar:
 | Juego | SHA-256 del resultado |
 |---|---|
 | 1, pre-release 3 | `FB08E2F1AC453701766796989C91D7F9FE949CC5DE5E16F505A722DD94E47A22` |
-| 2, pre-release 1 | `363B7E2AE38B86E14B097533FCD73A6B932BBCAA1B7D10C93014BB0064113B56` |
-| 3, pre-release 1 | `9F13088EC41C243ED2D0A7C0AB79A1EFFB46539B02F8F5525D5D53529495F28B` |
+| 2, pre-release 2 | `73B92A36BF3F5E681F8C123CBA7907655DF9185DE6772A9E09FC61D0239694E0` |
+| 3, pre-release 2 | `D5797D12C0647FD7C2410FE6FEB79DF5E57880CB78ECFEDB887989050CA1828B` |
 
 En Windows, desde PowerShell, en la carpeta del archivo:
 
@@ -227,7 +227,7 @@ una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
 xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease3-GAME.xdelta GAME-es.cpk
 ```
 
-Para el juego 2, el parche es `DL2-castellano-prerelease1-GAME.xdelta`; para el 3, `DL3-castellano-prerelease1-GAME.xdelta`.
+Para el juego 2, el parche es `DL2-castellano-prerelease2-GAME.xdelta`; para el 3, `DL3-castellano-prerelease2-GAME.xdelta`.
 
 En Linux, `xdelta3` está en los repositorios de tu distribución: `sudo apt install xdelta3` (Ubuntu, Mint, Debian), `sudo dnf install xdelta` (Fedora), `sudo pacman -S xdelta3` (Arch, Manjaro) o `sudo zypper install xdelta3` (openSUSE). En macOS, con [Homebrew](https://brew.sh): `brew install xdelta`.
 
