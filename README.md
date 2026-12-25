@@ -114,7 +114,7 @@ Estos datos son de la **pre-release 3**, la versión publicada.
 **Texto: 96,8 %** (25.065 de 25.887 mensajes)
 
 - Traducidos: el prólogo, las 6 rutas, las 396 elecciones, los menús y los textos del sistema.
-- Faltan 822 mensajes de escenas para adultos (452 de la ruta de Laito y 370 de la de Subaru). Esas líneas las traduzco yo y, mientras tanto, salen en japonés.
+- Faltan 822 mensajes de escenas para adultos (452 de la ruta de Laito y 370 de la de Subaru). De momento salen en japonés: [las traduciré al final](#escenas-adultos).
 - Se cuenta por mensajes (cada bloque de texto que sale en pantalla), no por palabras.
 
 | Parte | Traducido | Mensajes |
@@ -149,7 +149,7 @@ Estos datos son de la **pre-release 1**.
 **Texto: 79,7 %** (39.527 de 49.598 mensajes)
 
 - Traducidos: el prólogo, las diez rutas con sus finales, 470 de las 606 elecciones, los menús y los textos del sistema.
-- **Se quedan en japonés, a propósito:** 10.071 mensajes y 136 elecciones de escenas sexuales, o de mordiscos y besos con esa carga. No es un fallo ni algo pendiente. En la ruta de Laito son más de un tercio.
+- **De momento, en japonés:** 10.071 mensajes y 136 elecciones de escenas sexuales, o de mordiscos y besos con esa carga. No es un fallo: [las traduciré al final](#escenas-adultos). En la ruta de Laito son más de un tercio.
 
 | Parte | Traducido | Mensajes |
 |---|---|---|
@@ -174,14 +174,19 @@ Estos datos son de la **pre-release 1**.
 
 | Fase | Qué falta | Estado |
 |---|---|---|
-| 1 · Escenas para adultos | 822 mensajes (452 de Laito y 370 de Subaru), lo último antes de la versión oficial | ✍️ Siguiente |
-| 2 · Prueba en PS Vita | rePatch, tildes, rendimiento y partidas en una consola real | ⏳ Pendiente |
-| 3 · Primera versión oficial | Juego 1 al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
-| 4 · Juego 2 | MORE,BLOOD Limited V Edition, pre-release 1: prólogo, diez rutas e interfaz. Falta jugarlo entero y probarlo en una PS Vita | 🧪 Publicada |
+| 1 · Juegos 1 y 2 | Jugar entero el 2 y probar los dos en una PS Vita real: rePatch, tildes, rendimiento y partidas | 🧪 Pre-releases publicadas |
+| 2 · Juego 3 | VANDEAD CARNIVAL: terminar el texto y la interfaz, y sacar el parche | ✍️ En marcha |
+| 3 · Juegos 4, 5 y 6 | DARK FATE, LUNATIC PARADE y LOST EDEN | 💤 Pendiente |
+| 4 · Escenas para adultos | Las de los seis juegos, todas juntas | ⏳ Al final |
+| 5 · Versiones oficiales | Cada juego al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
 
-La versión del juego 1 sigue siendo pre-release porque faltan las escenas para adultos, que traduzco yo.
+<a id="escenas-adultos"></a>
 
-No hay fechas, y más allá de los dos primeros juegos no prometo nada: el resto llegará si sale bien.
+**¿Y las escenas para adultos?** De momento salen en japonés, pero no se van a quedar así. Las
+traduciré al final, las de los seis juegos juntas, cuando el resto esté hecho. Hasta
+entonces, las versiones que publique serán pre-releases.
+
+No hay fechas: lo hago en mi tiempo libre y el resto de los juegos llegará si sale bien.
 
 <a id="descargas"></a>
 

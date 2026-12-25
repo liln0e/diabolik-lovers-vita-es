@@ -69,7 +69,7 @@ These figures are for **pre-release 3**, the published version.
 | Subaru | `█████████░` 91.2% | 3,878 / 4,248 |
 | Choices | `██████████` 100% | 396 / 396 |
 
-- **Text:** 25,065 of 25,887 messages. The 822 missing ones are adult scenes in the Laito and Subaru routes, which stay in Japanese for now.
+- **Text:** 25,065 of 25,887 messages. The 822 missing ones are adult scenes in the Laito and Subaru routes. They are in Japanese for now: [I'll translate them at the end](#adult-scenes).
 - **UI:** 100%. All 32 images with Japanese text are redone in Spanish, plus 10 images and 3 animations that were in English. The logo, the song titles and names such as Dark, Maniac, Ecstasy and Heaven stay as they are. You can type your own name with lower case, accents and ñ, and the surname fits 10 letters.
 
 ### 📊 Game 2 progress
@@ -92,21 +92,26 @@ These figures are for **pre-release 1**.
 | Choices | `███████░░░` 77.6% | 470 / 606 |
 
 - **Text:** 39,527 of 49,598 messages (79.7%).
-- **Left in Japanese on purpose:** 10,071 messages and 136 choices from sexual scenes, or bites and kisses with that tone. This is not a bug or something to finish later.
+- **In Japanese for now:** 10,071 messages and 136 choices from sexual scenes, or bites and kisses with that tone. This is not a bug: [I'll translate them at the end](#adult-scenes).
 - **UI:** 62 images and 3 animations redone in Spanish. The logo, the song and video titles and names such as Dark, Maniac, Ecstasy and Heaven stay as they are.
 
 ## 🗺️ Roadmap
 
 | Phase | What is left | Status |
 |---|---|---|
-| 1 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Next |
-| 2 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
-| 3 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
-| 4 · Game 2 | MORE,BLOOD Limited V Edition, pre-release 1: prologue, ten routes and UI. Still to do: a full playthrough and a real PS Vita | 🧪 Released |
+| 1 · Games 1 and 2 | A full playthrough of game 2, and both on a real PS Vita: rePatch, accents, performance and saves | 🧪 Pre-releases out |
+| 2 · Game 3 | VANDEAD CARNIVAL: finish the text and the UI, and release the patch | ✍️ In progress |
+| 3 · Games 4, 5 and 6 | DARK FATE, LUNATIC PARADE and LOST EDEN | 💤 Not started |
+| 4 · Adult scenes | Those of all six games, together | ⏳ At the end |
+| 5 · Official releases | Each game at 100%: text, UI and scenes | 🎯 Goal |
 
-Game 1 is still a pre-release because the adult scenes, which I translate myself, are missing.
+<a id="adult-scenes"></a>
 
-There are no dates: I work on this in my free time.
+**What about the adult scenes?** They are in Japanese for now, but not for good. I'll
+translate them at the end, for all six games together, once everything else is done. Until
+then, everything I publish will be a pre-release.
+
+There are no dates: I work on this in my free time, and the other games will come if it goes well.
 
 ## 🚀 Installation
 

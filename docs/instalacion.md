@@ -369,7 +369,7 @@ el launcher, pulsa **Volver al japonés**; si lo hiciste a mano, vuelve a poner 
 
 **¿Qué juegos están traducidos?** *Haunted Dark Bridal (Limited V Edition)*, con el código `PCSG00272`, y *More, Blood (Limited V Edition)*, con el `PCSG00476`.
 
-**En el juego 2 hay escenas en japonés, ¿es un fallo?** No. Las escenas sexuales, y los mordiscos y besos con esa carga, se quedan en japonés a propósito.
+**Hay escenas en japonés, ¿es un fallo?** No. Son las escenas para adultos y, en el juego 2, también los mordiscos y besos con esa carga. De momento salen en japonés: las traduciré al final, las de los seis juegos juntas.
 
 **Ya tengo el parche inglés, ¿puedo poner este?** Sí, pero no encima: hace falta el
 `GAME.cpk` japonés. El launcher lo busca en la carpeta del juego, aunque tenga

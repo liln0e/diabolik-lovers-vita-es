@@ -13,7 +13,7 @@ Origen: **juego** (pasa también en el japonés original) · **Vita3K** · **par
 
 | # | Problema | Origen | Estado |
 |---|---|---|---|
-| 1 | 822 mensajes de escenas para adultos (rutas de Laito y Subaru) siguen en japonés | parche | en traducción |
+| 1 | 822 mensajes de escenas para adultos (rutas de Laito y Subaru) siguen en japonés | parche | de momento, así: las traduciré al final, junto con las de los otros juegos |
 | 2 | En el hueco de guardado, «Prologo» y «Epilogo» van sin tilde | juego | sin arreglo: esa pantalla es de la consola y el juego no puede pasarle letras con tilde |
 | 3 | En la confirmación del nombre, apellido y nombre salen juntos («KomoriYui») | juego | sin arreglo (pasa igual en japonés); en el resto del juego salen bien |
 | 4 | Al ver una ilustración en la Galería, la barra de ayuda se desplaza sola | juego | se queda así: son muchos botones y tampoco cabe en japonés. No se pierde texto, va pasando |
