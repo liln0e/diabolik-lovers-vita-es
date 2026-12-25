@@ -241,7 +241,7 @@ Todos los créditos y las fuentes consultadas están en [CREDITS.md](https://git
 
 ## 📄 Licencia
 
-La traducción, los parches, el instalador, las guías y las imágenes propias del parche están bajo
+La traducción, los parches, las guías y las imágenes propias del parche están bajo
 [CC BY-NC-SA 4.0](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE) (texto legal en inglés): puedes compartirlas y adaptarlas citando la fuente,
 sin uso comercial y con la misma licencia. El juego y sus recursos son de sus
 titulares y no entran en esta licencia (texto japonés, gráficos, música y voces); tampoco lo que se ve de él en las capturas.

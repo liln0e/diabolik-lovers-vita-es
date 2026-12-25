@@ -158,7 +158,7 @@ Check the [known issues](https://github.com/liln0e/diabolik-lovers-vita-es/blob/
 
 ## 📄 License and notice
 
-The translation, the installer, the guides and my own images are under
+The translation, the patches, the guides and my own images are under
 [CC BY-NC-SA 4.0](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE). The game and its assets belong to their owners and
 are not covered by it, including what the screenshots show of them.
 
