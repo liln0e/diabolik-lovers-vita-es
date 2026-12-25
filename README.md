@@ -84,7 +84,7 @@ ritmo. De momento lo pruebo en Vita3K; más adelante lo probaré en mi propia Vi
 | # | Juego | Title ID | Estado |
 |---|---|---|---|
 | 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 3: texto 96,8 % · UI 100 % ([detalles](#progreso-juego-1)) |
-| 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Pendiente |
+| 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | ✍️ Empezado: texto 0,9 % (467 de 49.598 mensajes). Sin parche todavía |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Pendiente |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Pendiente |
 | 5 | Diabolik Lovers LUNATIC PARADE | `PCSG00826` | 💤 Pendiente |
@@ -138,7 +138,7 @@ Estos datos son de la **pre-release 3**, la versión publicada.
 | 5 · Escenas para adultos | 822 mensajes (452 de Laito y 370 de Subaru), lo último antes de la versión oficial | ✍️ Siguiente |
 | 6 · Prueba en PS Vita | rePatch, tildes, rendimiento y partidas en una consola real | ⏳ Pendiente |
 | 7 · Primera versión oficial | Juego 1 al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
-| 8 · Juego 2 | MORE,BLOOD Limited V Edition | 💤 Después |
+| 8 · Juego 2 | MORE,BLOOD Limited V Edition: tildes, teclado del nombre y principio del prólogo, vistos en Vita3K | ✍️ Empezado |
 
 La segunda versión sigue siendo pre-release porque faltan las escenas para adultos, que traduzco yo.
 
