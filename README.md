@@ -85,7 +85,7 @@ ritmo. De momento lo pruebo en Vita3K; más adelante lo probaré en mi propia Vi
 |---|---|---|---|
 | 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 3: texto 96,8 % · UI 100 % ([detalles](#progreso-juego-1)) |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | ✍️ Empezado: texto 79,7 % (39.527 de 49.598 mensajes: prólogo y las diez rutas), interfaz dibujada. Sin parche todavía |
-| 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | ✍️ Empezado: texto 1,1 % (194 de 17.305 mensajes: prólogo), con tildes, teclado del nombre y textos de sistema. Sin parche todavía |
+| 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | ✍️ Empezado: texto 15,1 % (2.616 de 17.305 mensajes: prólogo y rutas de Ayato y Kanato), con tildes, teclado del nombre y textos de sistema. Sin parche todavía |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Pendiente |
 | 5 | Diabolik Lovers LUNATIC PARADE | `PCSG00826` | 💤 Pendiente |
 | 6 | Diabolik Lovers LOST EDEN | `PCSG00910` | 💤 Pendiente |
