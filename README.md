@@ -138,7 +138,7 @@ Estos datos son de la **pre-release 3**, la versión publicada.
 | 5 · Escenas para adultos | 822 mensajes (452 de Laito y 370 de Subaru), lo último antes de la versión oficial | ✍️ Siguiente |
 | 6 · Prueba en PS Vita | rePatch, tildes, rendimiento y partidas en una consola real | ⏳ Pendiente |
 | 7 · Primera versión oficial | Juego 1 al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
-| 8 · Juego 2 | MORE,BLOOD Limited V Edition: prólogo, rutas de Ayato, Ruki, Kou, Yuma y Azusa, tildes, teclado del nombre e interfaz. Visto en Vita3K por muestras; las rutas de Kou, Yuma y Azusa, aún no | ✍️ Empezado |
+| 8 · Juego 2 | MORE,BLOOD Limited V Edition: prólogo, rutas de Ayato, Kanato, Shuu, Ruki, Kou, Yuma y Azusa, tildes, teclado del nombre e interfaz. Visto en Vita3K por muestras; las rutas de Kanato, Shuu y Azusa, aún no | ✍️ Empezado |
 
 La segunda versión sigue siendo pre-release porque faltan las escenas para adultos, que traduzco yo.
 

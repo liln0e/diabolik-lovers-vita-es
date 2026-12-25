@@ -81,7 +81,7 @@ These figures are for **pre-release 3**, the published version.
 | 5 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Next |
 | 6 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
 | 7 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
-| 8 · Game 2 | MORE,BLOOD Limited V Edition: prologue, Ayato, Ruki, Kou, Yuma and Azusa routes, accents, name keyboard and interface. Spot-checked in Vita3K; the Kou, Yuma and Azusa routes, not yet | ✍️ Started |
+| 8 · Game 2 | MORE,BLOOD Limited V Edition: prologue, Ayato, Kanato, Shuu, Ruki, Kou, Yuma and Azusa routes, accents, name keyboard and interface. Spot-checked in Vita3K; the Kanato, Shuu and Azusa routes, not yet | ✍️ Started |
 
 The second version is still a pre-release because the adult scenes, which I translate myself, are missing.
 
