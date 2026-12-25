@@ -46,7 +46,7 @@ From game 1 with the patch applied, running in Vita3K.
 | # | Game | Title ID | Status |
 |---|---|---|---|
 | 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 3: text 96.8%, UI 100% |
-| 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | ✍️ Started: text 0.9% (467 of 49,598 messages). No patch yet |
+| 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | ✍️ Started: text 1.7% (840 of 49,598 messages), interface drawn. No patch yet |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Not started |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Not started |
 | 5 | Diabolik Lovers LUNATIC PARADE | `PCSG00826` | 💤 Not started |
@@ -81,7 +81,7 @@ These figures are for **pre-release 3**, the published version.
 | 5 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Next |
 | 6 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
 | 7 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
-| 8 · Game 2 | MORE,BLOOD Limited V Edition: accents, name keyboard and the start of the prologue, seen in Vita3K | ✍️ Started |
+| 8 · Game 2 | MORE,BLOOD Limited V Edition: prologue, accents, name keyboard and interface. Seen in Vita3K, except screens that need an advanced save | ✍️ Started |
 
 The second version is still a pre-release because the adult scenes, which I translate myself, are missing.
 
