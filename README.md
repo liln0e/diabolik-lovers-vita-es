@@ -9,6 +9,7 @@
   <img src="https://img.shields.io/badge/formato-xdelta-c77dff" alt="Parches xdelta">
   <img src="https://img.shields.io/badge/juego_1-texto_96,8%25_%C2%B7_UI_100%25-ff7ab6" alt="Juego 1: texto 96,8 %, UI 100 %">
   <img src="https://img.shields.io/badge/juego_2-texto_79,7%25-c77dff" alt="Juego 2: texto 79,7 %">
+  <img src="https://img.shields.io/badge/juego_3-texto_79,1%25-ff7ab6" alt="Juego 3: texto 79,1 %">
   <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE"><img src="https://img.shields.io/badge/licencia-CC_BY--NC--SA_4.0-7a2a6e" alt="Licencia CC BY-NC-SA 4.0"></a>
 </p>
 
@@ -27,9 +28,9 @@
 </p>
 
 Traducción fan de **Diabolik Lovers** al **español castellano** para **PS Vita**
-y **Vita3K**. Los dos primeros juegos, *Haunted Dark Bridal* y
-*More, Blood*, ya se pueden jugar; el tercero está a
-medias y los otros tres, pendientes.
+y **Vita3K**. Los tres primeros juegos, *Haunted Dark Bridal*,
+*More, Blood* y *Vandead Carnival*, ya se pueden jugar; los
+otros tres están pendientes.
 
 Se traduce **desde el japonés** con ayuda de IA (Claude) y lo reviso yo
 ([créditos](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md)). El parche en español es un archivo **xdelta** que se
@@ -40,12 +41,12 @@ imágenes con texto, con tildes y eñes y sin frases cortadas.
 *Looking for a Diabolik Lovers Spanish patch? [Read this page in English](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/README.en.md).*
 
 <p align="center">
-  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-Windows.exe"><b>⬇️ Descargar el launcher para Windows</b></a><br>
-  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-macOS.zip">macOS</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-Linux">Linux</a> · <a href="https://liln0e.github.io/diabolik-lovers-vita-es/launcher/">Android (web)</a><br>
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Windows.exe"><b>⬇️ Descargar el launcher para Windows</b></a><br>
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-macOS.zip">macOS</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Linux">Linux</a> · <a href="https://liln0e.github.io/diabolik-lovers-vita-es/launcher/">Android (web)</a><br>
   <a href="#instalacion">Cómo se usa</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">PS Vita, Android, iPhone, Linux y macOS</a>
 </p>
 
-> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows) y en un Android virtual (no en un móvil real); en Linux, en 15 distribuciones, en máquinas virtuales con gráfica simulada, hasta los primeros diálogos; en macOS, el launcher y el parche, pero no el juego. El juego 2, de momento, solo en Vita3K para Windows y por muestras. **Sin probar todavía:** PS Vita con rePatch (la guía sigue el método habitual) y [iPhone](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone), que solo tiene emuladores no oficiales.
+> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows) y en un Android virtual (no en un móvil real); en Linux, en 15 distribuciones, en máquinas virtuales con gráfica simulada, hasta los primeros diálogos; en macOS, el launcher y el parche, pero no el juego. Los juegos 2 y 3, de momento, solo en Vita3K para Windows y por muestras. **Sin probar todavía:** PS Vita con rePatch (la guía sigue el método habitual) y [iPhone](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone), que solo tiene emuladores no oficiales.
 
 <a id="capturas"></a>
 
@@ -75,7 +76,20 @@ imágenes con texto, con tildes y eñes y sin frases cortadas.
   </tr>
 </table>
 
-Las cuatro primeras son del juego 1 y las otras cuatro, del 2. Todas con el parche puesto, en Vita3K.
+**Juego 3, Vandead Carnival**
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/capturas/j3-titulo.jpg" alt="Título de Vandead Carnival con su menú: Historia, Cargar, Opciones y Extras"></td>
+    <td width="50%"><img src="docs/capturas/j3-elegir-historia.jpg" alt="Pantalla «Elige historia»"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/capturas/j3-dialogo.jpg" alt="Ayato habla con Yui en la avenida del castillo: «¡Pues claro! ¿No ves que les he ganado la partida a todos esos?»"></td>
+    <td width="50%"><img src="docs/capturas/j3-extras.jpg" alt="Menú de extras: Minijuegos, Galería, Música, Vídeos y Perfiles"></td>
+  </tr>
+</table>
+
+Las cuatro primeras son del juego 1; las demás llevan su título encima. Todas con el parche puesto, en Vita3K.
 
 <a id="por-que-hago-esto"></a>
 
@@ -100,7 +114,7 @@ ritmo. De momento lo pruebo en Vita3K; más adelante lo probaré en mi propia Vi
 |---|---|---|---|
 | 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 3: texto 96,8 % · UI 100 % ([detalles](#progreso-juego-1)) |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 🧪 Pre-release 1: texto 79,7 % · interfaz hecha ([detalles](#progreso-juego-2)) |
-| 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | ✍️ Empezado: texto 79,1 % (13.683 de 17.305 mensajes: prólogo, las diez rutas, el gran final y las dos historias de regalo), con tildes, teclado del nombre, textos de sistema, y menús e imágenes en castellano. Sin parche todavía |
+| 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 🧪 Pre-release 1: texto 79,1 % · interfaz hecha ([detalles](#progreso-juego-3)) |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Pendiente |
 | 5 | Diabolik Lovers LUNATIC PARADE | `PCSG00826` | 💤 Pendiente |
 | 6 | Diabolik Lovers LOST EDEN | `PCSG00910` | 💤 Pendiente |
@@ -168,17 +182,48 @@ Estos datos son de la **pre-release 1**.
 
 **Interfaz:** 62 imágenes y 3 animaciones hechas de nuevo, y el teclado del nombre en castellano, con tildes y eñe. El logo, los títulos de las canciones y de los vídeos, y los nombres Dark, Maniac, Ecstasy, Heaven y After Story se quedan como están.
 
+<a id="progreso-juego-3"></a>
+
+### 📊 Progreso del juego 3
+
+Estos datos son de la **pre-release 1**.
+
+**Texto: 79,1 %** (13.683 de 17.305 mensajes)
+
+- Traducidos: el prólogo, las diez rutas con sus historias secundarias, el gran final, las dos historias de regalo, las 84 elecciones, los menús y los textos del sistema.
+- **De momento, en japonés:** 3.622 mensajes. 2.356 son el modo Sleeping Vampire, que está entero en japonés, y los otros 1.266, escenas sexuales, o mordiscos y besos con esa carga. No es un fallo: [aquí lo explico](#escenas-adultos).
+
+| Parte | Traducido | Mensajes |
+|---|---|---|
+| Prólogo y gran final | `█████████░` 99,4 % | 339 de 341 |
+| Ayato | `█████████░` 90,5 % | 1.280 de 1.415 |
+| Kanato | `█████████░` 90,6 % | 1.142 de 1.260 |
+| Laito | `████████░░` 80,5 % | 936 de 1.163 |
+| Shuu | `█████████░` 93,3 % | 1.251 de 1.341 |
+| Reiji | `█████████░` 95,2 % | 1.225 de 1.287 |
+| Subaru | `█████████░` 93,7 % | 1.331 de 1.420 |
+| Ruki | `█████████░` 93,4 % | 1.180 de 1.264 |
+| Kou | `█████████░` 93,5 % | 1.205 de 1.289 |
+| Yuma | `█████████░` 90,4 % | 1.187 de 1.313 |
+| Azusa | `████████░░` 88,8 % | 1.206 de 1.358 |
+| Historias de regalo | `█████████░` 93,5 % | 1.401 de 1.498 |
+| Sleeping Vampire | `░░░░░░░░░░` 0 % | 0 de 2.356 |
+| Elecciones | `██████████` 100 % | 84 de 84 |
+
+La cifra de cada personaje junta su ruta y sus historias secundarias.
+
+**Interfaz:** 72 imágenes y 4 animaciones en castellano, con los tutoriales y los rótulos de los diez minijuegos, y el teclado del nombre con tildes y eñe. El logo, los títulos de las canciones, los nombres VANDEAD CARNIVAL y Sleeping Vampire, y SKIP y AUTO se quedan como están.
+
 <a id="hoja-de-ruta"></a>
 
 ## 🗺️ Hoja de ruta
 
 | Fase | Qué falta | Estado |
 |---|---|---|
-| 1 · Juegos 1 y 2 | Jugar entero el 2 y probar los dos en una PS Vita real: rePatch, tildes, rendimiento y partidas | 🧪 Pre-releases publicadas |
-| 2 · Juego 3 | VANDEAD CARNIVAL: terminar el texto y la interfaz, y sacar el parche | ✍️ En marcha |
-| 3 · Juegos 4, 5 y 6 | DARK FATE, LUNATIC PARADE y LOST EDEN | 💤 Pendiente |
-| 4 · Escenas para adultos | Las de los seis juegos, todas juntas | ⏳ Al final |
-| 5 · Versiones oficiales | Cada juego al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
+| 1 · Juegos 1, 2 y 3 | Jugar enteros el 2 y el 3 y probar los tres en una PS Vita real: rePatch, tildes, rendimiento y partidas | 🧪 Pre-releases publicadas |
+| 2 · Juegos 4, 5 y 6 | DARK FATE, LUNATIC PARADE y LOST EDEN | 💤 Pendiente |
+| 3 · Escenas para adultos | Las de los seis juegos, todas juntas | ⏳ Al final |
+| 4 · Versiones oficiales | Cada juego al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
 
 <a id="escenas-adultos"></a>
 
@@ -200,6 +245,7 @@ copia es la correcta antes de parchear.
 |---|---|---|
 | 1 | `GAME.cpk` (versión 01.00, 982.757.424 B) | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
 | 2 | `GAME.cpk` (versión 01.00, 1.246.496.696 B) | `3032ADA0F2E38EC05F35CE0CED8E077F8C75D632E926FB4306E023221B85EEC7` |
+| 3 | `GAME.cpk` (versión 01.00, 1.275.848.512 B) | `E40819DF170EF584BFE31987212FAA368AA7534F47565BFE851DAF4D703BFDB2` |
 
 <a id="instalacion"></a>
 
@@ -211,7 +257,7 @@ Puedes usar el launcher o hacerlo a mano; el resultado es el mismo.
 
 **Con el launcher (Vita3K)**
 
-1. Descárgalo para [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-macOS.zip) o [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-Linux). En Android se usa la [versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/).
+1. Descárgalo para [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-macOS.zip) o [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Linux). En Android se usa la [versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/).
 2. Cierra Vita3K y abre el launcher. Si Windows o macOS te avisan, [aquí explico cómo seguir](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#avisos).
 3. Pulsa **Instalar**.
 
@@ -221,7 +267,7 @@ Puedes usar el launcher o hacerlo a mano; el resultado es el mismo.
 
 El launcher busca tu juego, comprueba que la copia es la correcta y guarda el
 original al lado. Si quieres volver al japonés, tienes un botón. De momento
-instala los dos primeros juegos; si salen los demás, se añadirán ahí mismo.
+instala los tres primeros juegos; si salen los demás, se añadirán ahí mismo.
 
 **A mano (Vita3K y PS Vita)**
 

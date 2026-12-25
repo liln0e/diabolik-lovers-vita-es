@@ -1,16 +1,17 @@
 # 🚀 Instalación
 
-> 🧪 Guía en preparación: los parches de los juegos 1 y 2 todavía están en pruebas.
+> 🧪 Guía en preparación: los parches de los juegos 1, 2 y 3 todavía están en pruebas.
 > **Probado hasta ahora:** Vita3K en PC (Windows) y en un Android virtual, no en un móvil real ([detalles](#android)). En Linux, en máquinas virtuales, hasta los primeros diálogos ([detalles](#linux)). En macOS, el launcher y el parche, pero no el juego ([detalles](#macos)). **Sin probar todavía:** PS Vita con rePatch (la guía sigue el método habitual) y [iPhone](#iphone), que solo tiene emuladores no oficiales.
 
-La guía vale para los dos juegos traducidos. Solo cambia el código de la carpeta:
+La guía vale para los tres juegos traducidos. Solo cambia el código de la carpeta:
 
 | Juego | Código | Parche para hacerlo a mano |
 |---|---|---|
 | 1 · Haunted Dark Bridal | `PCSG00272` | [Pre-release 3](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl1-prerelease3) |
 | 2 · More, Blood | `PCSG00476` | [Pre-release 1](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl2-prerelease1) |
+| 3 · Vandead Carnival | `PCSG00472` | [Pre-release 1](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl3-prerelease1) |
 
-En los ejemplos sale `PCSG00272`. Si es el juego 2, pon `PCSG00476`.
+En los ejemplos sale `PCSG00272`. Si es el juego 2, pon `PCSG00476`, y si es el 3, `PCSG00472`.
 
 Hay dos formas de instalarlo. El resultado es el mismo, así que elige la que prefieras:
 
@@ -52,27 +53,27 @@ Si ya juegas al original en Vita3K, pasa directamente al [launcher](#launcher).
 
 ## Con el launcher
 
-Es un solo programa para los seis juegos. De momento instala los dos
+Es un solo programa para los seis juegos. De momento instala los tres
 primeros; si salen los demás, se añadirán ahí mismo.
 
 | Sistema | Descarga | Cómo se abre |
 |---|---|---|
-| Windows 10 y 11 | [DL-castellano-Windows.exe](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-Windows.exe) | Doble clic. Si sale un aviso, [mira aquí](#aviso-windows) |
-| macOS 13 o posterior | [DL-castellano-macOS.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-macOS.zip) | Doble clic en el ZIP y en la app. La primera vez hay que [darle permiso](#aviso-macos) |
-| Linux | [DL-castellano-Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-Linux) ([ARM](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-Linux-arm64)) | `chmod +x DL-castellano-Linux && ./DL-castellano-Linux` |
+| Windows 10 y 11 | [DL-castellano-Windows.exe](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Windows.exe) | Doble clic. Si sale un aviso, [mira aquí](#aviso-windows) |
+| macOS 13 o posterior | [DL-castellano-macOS.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-macOS.zip) | Doble clic en el ZIP y en la app. La primera vez hay que [darle permiso](#aviso-macos) |
+| Linux | [DL-castellano-Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Linux) ([ARM](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL-castellano-Linux-arm64)) | `chmod +x DL-castellano-Linux && ./DL-castellano-Linux` |
 | Android | [Versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) | Se abre en Chrome, [sin instalar nada](#launcher-android) |
 
 1. En Vita3K, instala el firmware, las fuentes y tu juego japonés ([cómo se hace desde cero](#vita3k-desde-cero)). Después, ciérralo.
 2. Abre el launcher. Busca los juegos por su cuenta; si no encuentra el tuyo, pulsa **Elegir carpeta…**.
 3. Pulsa **Instalar**. Cuando ponga «¡Listo, en castellano!», abre Vita3K y juega.
 
-Necesitas conexión para descargar el parche y espacio libre en el disco del juego: 1,2 GB para el juego 1 y 1,5 GB para el 2.
+Necesitas conexión para descargar el parche y espacio libre en el disco del juego: 1,2 GB para el juego 1 y 1,5 GB para el 2 o el 3.
 El original se guarda al lado, con el nombre `GAME.cpk.japones`: no lo borres si
 quieres poder volver al japonés.
 
 | Si pasa esto | Haz esto |
 |---|---|
-| «No lo encuentro» | Pulsa **Elegir carpeta…** y elige la carpeta de Vita3K, o la del juego (`PCSG00272` o `PCSG00476`) |
+| «No lo encuentro» | Pulsa **Elegir carpeta…** y elige la carpeta de Vita3K, o la del juego (`PCSG00272`, `PCSG00476` o `PCSG00472`) |
 | «No es el japonés original» | Lleva otro parche, como el inglés. Si guardaste el japonés, pulsa **Elegir el original**. Si no, [copia tus partidas](#partidas) y reinstala el juego japonés |
 | «Vita3K está abierto» | Ciérralo del todo, también en la bandeja del sistema, y pulsa otra vez |
 | «Hace falta un permiso» | Vita3K está en una carpeta protegida, como «Archivos de programa». Pulsa **Dar permiso y seguir** y acepta el aviso de Windows |
@@ -98,7 +99,7 @@ La web también funciona en el ordenador, pero la app es más cómoda.
 
 El launcher no lleva firma digital, porque es de pago, y sin ella Windows y macOS
 avisan al abrirlo. El código está [en este repositorio](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/launcher) y
-las huellas SHA-256 de cada archivo, en la [página de la descarga](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl2-prerelease1).
+las huellas SHA-256 de cada archivo, en la [página de la descarga](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl3-prerelease1).
 
 <a id="aviso-windows"></a>
 
@@ -124,7 +125,7 @@ Si tienes activado el Control inteligente de aplicaciones, Windows no deja abrir
 
 - **Con el juego de verdad:** la versión web en un Android 14 virtual. El juego que crea es el correcto, byte a byte, y Vita3K lo instala.
 - **Pasar de una versión a la siguiente:** la app en Windows y la versión web en Chrome. Actualizan y vuelven al japonés con los archivos exactos.
-- **El juego 2:** la app en Windows y la versión web en Chrome, con el juego de verdad. Los archivos salen exactos.
+- **Los juegos 2 y 3:** la app en Windows y la versión web en Chrome, con el juego de verdad. Los archivos salen exactos.
 - **Con archivos de prueba:** la app en Windows, Ubuntu y macOS (Apple e Intel). Instala, vuelve al japonés y se recupera de los errores.
 - **En una carpeta protegida de Windows:** pide permiso de administrador, instala y vuelve al japonés con los archivos exactos. Si no le das permiso, avisa y no cambia nada.
 - **En Linux, con el juego de verdad:** la app en [estas distribuciones](#linux). Instala y vuelve al japonés con los archivos exactos.
@@ -181,6 +182,7 @@ descifrado con [VitaShell](https://github.com/TheOfficialFloW/VitaShell):
 |---|---|---|---|
 | 1 · Haunted Dark Bridal (Limited V Edition) (`PCSG00272`) | 01.00 | 982.757.424 B | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
 | 2 · More, Blood (Limited V Edition) (`PCSG00476`) | 01.00 | 1.246.496.696 B | `3032ADA0F2E38EC05F35CE0CED8E077F8C75D632E926FB4306E023221B85EEC7` |
+| 3 · Vandead Carnival (`PCSG00472`) | 01.00 | 1.275.848.512 B | `E40819DF170EF584BFE31987212FAA368AA7534F47565BFE851DAF4D703BFDB2` |
 
 Después de parchear, el `GAME-es.cpk` debe dar:
 
@@ -188,6 +190,7 @@ Después de parchear, el `GAME-es.cpk` debe dar:
 |---|---|
 | 1, pre-release 3 | `FB08E2F1AC453701766796989C91D7F9FE949CC5DE5E16F505A722DD94E47A22` |
 | 2, pre-release 1 | `363B7E2AE38B86E14B097533FCD73A6B932BBCAA1B7D10C93014BB0064113B56` |
+| 3, pre-release 1 | `9F13088EC41C243ED2D0A7C0AB79A1EFFB46539B02F8F5525D5D53529495F28B` |
 
 En Windows, desde PowerShell, en la carpeta del archivo:
 
@@ -216,7 +219,7 @@ una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
 
 1. Copia el `GAME.cpk` y el `.xdelta` al móvil.
 2. En UniPatcher, elige el `.xdelta` como parche y el `GAME.cpk` como archivo original.
-3. Aplica el parche y guarda el resultado. Necesita algo más de 1 GB libre (1,5 GB en el juego 2).
+3. Aplica el parche y guarda el resultado. Necesita algo más de 1 GB libre (1,5 GB en los juegos 2 y 3).
 
 **Línea de comandos: [xdelta3](https://github.com/jmacd/xdelta)**
 
@@ -224,7 +227,7 @@ una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
 xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease3-GAME.xdelta GAME-es.cpk
 ```
 
-Para el juego 2, el parche es `DL2-castellano-prerelease1-GAME.xdelta`.
+Para el juego 2, el parche es `DL2-castellano-prerelease1-GAME.xdelta`; para el 3, `DL3-castellano-prerelease1-GAME.xdelta`.
 
 En Linux, `xdelta3` está en los repositorios de tu distribución: `sudo apt install xdelta3` (Ubuntu, Mint, Debian), `sudo dnf install xdelta` (Fedora), `sudo pacman -S xdelta3` (Arch, Manjaro) o `sudo zypper install xdelta3` (openSUSE). En macOS, con [Homebrew](https://brew.sh): `brew install xdelta`.
 
@@ -341,7 +344,7 @@ el launcher, pulsa **Volver al japonés**; si lo hiciste a mano, vuelve a poner 
 
 **Si en japonés funciona**, el problema está en el archivo del parche:
 
-1. Comprueba el código de tu juego: `PCSG00272` es el 1 y `PCSG00476`, el 2. Cada juego necesita su propio parche.
+1. Comprueba el código de tu juego: `PCSG00272` es el 1; `PCSG00476`, el 2, y `PCSG00472`, el 3. Cada juego necesita su propio parche.
 2. Mira que en la carpeta `data` haya un solo `GAME.cpk` y que su SHA-256 sea [el del resultado](#2-comprueba-que-es-el-correcto).
 3. Instálalo otra vez, mejor con el [launcher](#launcher).
 
@@ -367,16 +370,16 @@ el launcher, pulsa **Volver al japonés**; si lo hiciste a mano, vuelve a poner 
 
 ## ❓ Preguntas frecuentes
 
-**¿Qué juegos están traducidos?** *Haunted Dark Bridal (Limited V Edition)*, con el código `PCSG00272`, y *More, Blood (Limited V Edition)*, con el `PCSG00476`.
+**¿Qué juegos están traducidos?** *Haunted Dark Bridal (Limited V Edition)*, con el código `PCSG00272`; *More, Blood (Limited V Edition)*, con el `PCSG00476`, y *Vandead Carnival*, con el `PCSG00472`.
 
-**Hay escenas en japonés, ¿es un fallo?** No. Son las escenas para adultos y, en el juego 2, también los mordiscos y besos con esa carga. De momento salen en japonés: las traduciré al final, las de los seis juegos juntas.
+**Hay escenas en japonés, ¿es un fallo?** No. Son las escenas para adultos y, en los juegos 2 y 3, también los mordiscos y besos con esa carga. De momento salen en japonés: las traduciré al final, las de los seis juegos juntas. En el juego 3 también está en japonés todo el modo Sleeping Vampire.
 
 **Ya tengo el parche inglés, ¿puedo poner este?** Sí, pero no encima: hace falta el
 `GAME.cpk` japonés. El launcher lo busca en la carpeta del juego, aunque tenga
 otro nombre, y si no lo encuentra te deja elegirlo. Si no lo guardaste,
 [copia tus partidas](#partidas) y reinstala el juego japonés.
 
-**¿Por qué tengo bloqueados los capítulos 9 y 10, o algún final?** No es un fallo:
+**En los juegos 1 y 2, ¿por qué tengo bloqueados los capítulos 9 y 10, o algún final?** No es un fallo:
 dependen de los puntos que ganas con tus elecciones.
 
 **¿Vale para PSP o iPhone?** Para PSP, no: el parche es solo para la versión de PS Vita.

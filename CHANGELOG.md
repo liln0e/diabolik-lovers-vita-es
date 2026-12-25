@@ -1,5 +1,14 @@
 # 📝 Cambios
 
+## Juego 3 · Vandead Carnival
+
+### Pre-release 1 (25-12-2026)
+- Texto al 79,1 %: prólogo, las diez rutas con sus historias secundarias, gran final, las dos historias de regalo, las 84 elecciones, menús y textos del sistema.
+- De momento siguen en japonés 3.622 mensajes: los 2.356 del modo Sleeping Vampire y 1.266 de escenas sexuales, o de mordiscos y besos con esa carga.
+- Interfaz en castellano: 72 imágenes y 4 animaciones, con los tutoriales y los rótulos de los diez minijuegos. Puedes escribir tu nombre con minúsculas, tildes y eñe.
+- Se instala con el mismo launcher que los juegos 1 y 2, o a mano.
+- Probado en Vita3K para Windows, por muestras: título, menús, extras, elegir historia y personaje, títulos de capítulo, el principio y algún trozo de las diez rutas, las dos historias de regalo y cinco de los diez minijuegos. Sin probar: el gran final, los otros cinco minijuegos, una PS Vita, un móvil y el juego entero de principio a fin.
+
 ## Juego 2 · More, Blood (Limited V Edition)
 
 ### Pre-release 1 (25-12-2026)

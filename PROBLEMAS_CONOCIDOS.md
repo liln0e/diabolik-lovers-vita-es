@@ -20,6 +20,15 @@ Origen: **juego** (pasa también en el japonés original) · **Vita3K** · **par
 | 5 | Al empezar otra partida, el hueco del nombre trae una «Y» que no se puede borrar | parche | sin arreglo. Solo pasa si ya habías jugado con una versión antigua del parche y el nombre «Yui», porque se quedó guardado en tus datos. Puedes seguir con «Yui» |
 | 6 | Quedan como en el original el logo, los títulos de las canciones, y Dark, Maniac, Ecstasy, Heaven, After Story, SKIP, AUTO, Opening y Ending | juego | se quedan así |
 
+## Juego 3 · Vandead Carnival (pre-release 1)
+
+| # | Problema | Origen | Estado |
+|---|---|---|---|
+| 1 | El modo Sleeping Vampire (2.356 mensajes) sale entero en japonés | parche | de momento, así |
+| 2 | Otros 1.266 mensajes salen en japonés: son escenas sexuales, o mordiscos y besos con esa carga | parche | de momento, así |
+| 3 | Quedan como en el original el logo, los títulos de las canciones, y SKIP y AUTO | juego | se quedan así |
+| 4 | Al guardar, «Prologo» y «Capitulo» van sin tilde | juego | sin arreglo: esa pantalla es de la consola y el juego no puede pasarle letras con tilde |
+
 ## Vita3K
 
 | Problema | Juego | Estado |

@@ -69,7 +69,27 @@
       "numero": 3,
       "plataforma": "vita3k",
       "id": "PCSG00472",
-      "nombre": "Vandead Carnival"
+      "nombre": "Vandead Carnival",
+      "version": "Pre-release 1",
+      "archivos": [
+        {
+          "nombre": "GAME.cpk",
+          "original": {
+            "bytes": 1275848512,
+            "sha256": "e40819df170ef584bfe31987212faa368aa7534f47565bfe851daf4d703bfdb2"
+          },
+          "resultado": {
+            "bytes": 1469460288,
+            "sha256": "9f13088ec41c243ed2d0a7c0ab79a1effb46539b02f8f5525d5d53529495f28b"
+          },
+          "parche": {
+            "nombre": "DL3-castellano-prerelease1-launcher.xdelta",
+            "bytes": 39706466,
+            "sha256": "12eea8526fbb945aa6d6c6e7561f30ac97408ffe97d5c4a2a843613509c06476",
+            "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL3-castellano-prerelease1-launcher.xdelta"
+          }
+        }
+      ]
     },
     {
       "numero": 4,
