@@ -49,7 +49,7 @@ From game 1 with the patch applied, running in Vita3K.
 |---|---|---|---|
 | 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 3: text 96.8%, UI 100% |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 🧪 Pre-release 1: text 79.7%, UI done |
-| 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | ✍️ Started: text 56.3% (9,744 of 17,305 messages: prologue and the routes of the six Sakamaki, Ruki and Kou), with accented letters, name keyboard and system texts. No patch yet |
+| 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | ✍️ Started: text 70.1% (12,137 of 17,305 messages: prologue and all ten routes), with accented letters, name keyboard and system texts. No patch yet |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Not started |
 | 5 | Diabolik Lovers LUNATIC PARADE | `PCSG00826` | 💤 Not started |
 | 6 | Diabolik Lovers LOST EDEN | `PCSG00910` | 💤 Not started |
