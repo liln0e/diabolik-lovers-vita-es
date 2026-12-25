@@ -43,7 +43,27 @@
       "plataforma": "vita3k",
       "id": "PCSG00476",
       "nombre": "More, Blood",
-      "subtitulo": "Limited V Edition"
+      "subtitulo": "Limited V Edition",
+      "version": "Pre-release 1",
+      "archivos": [
+        {
+          "nombre": "GAME.cpk",
+          "original": {
+            "bytes": 1246496696,
+            "sha256": "3032ada0f2e38ec05f35ce0ced8e077f8c75d632e926fb4306e023221b85eec7"
+          },
+          "resultado": {
+            "bytes": 1411682232,
+            "sha256": "363b7e2ae38b86e14b097533fcd73a6b932bbcaa1b7d10c93014bb0064113b56"
+          },
+          "parche": {
+            "nombre": "DL2-castellano-prerelease1-launcher.xdelta",
+            "bytes": 30472215,
+            "sha256": "d30c5ed1d0160393868bbffd2e22cdb1214a596b5c2dd569559bd73c555c5bf6",
+            "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL2-castellano-prerelease1-launcher.xdelta"
+          }
+        }
+      ]
     },
     {
       "numero": 3,

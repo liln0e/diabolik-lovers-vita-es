@@ -1,5 +1,14 @@
 # 📝 Cambios
 
+## Juego 2 · More, Blood (Limited V Edition)
+
+### Pre-release 1 (25-12-2026)
+- Texto al 79,7 %: prólogo, las diez rutas con sus finales, 470 de las 606 elecciones, menús y textos del sistema.
+- Se quedan en japonés, a propósito, 10.071 mensajes y 136 elecciones de escenas sexuales, o de mordiscos y besos con esa carga.
+- Interfaz en castellano: 62 imágenes y 3 animaciones, con tildes y eñes. Puedes escribir tu nombre con minúsculas, tildes y eñe.
+- Se instala con el mismo launcher que el juego 1, o a mano.
+- Probado en Vita3K para Windows, por muestras: título, menús, prólogo y elecciones, y el principio, algún capítulo y un final de varias rutas, Kanato, Shuu y Azusa entre ellas. Sin probar: una PS Vita, un móvil y el juego entero de principio a fin.
+
 ## Juego 1 · Haunted Dark Bridal (Limited V Edition)
 
 ### Pre-release 3 (25-12-2026)

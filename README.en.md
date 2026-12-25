@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/badge/Vita3K-PC_and_Android-c77dff" alt="Vita3K on PC and Android">
   <img src="https://img.shields.io/badge/language-Spanish_(Spain)-ff7ab6" alt="Spanish from Spain">
   <img src="https://img.shields.io/badge/game_1-text_96.8%25_%C2%B7_UI_100%25-ff7ab6" alt="Game 1: text 96.8%, UI 100%">
+  <img src="https://img.shields.io/badge/game_2-text_79.7%25-c77dff" alt="Game 2: text 79.7%">
   <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-CC_BY--NC--SA_4.0-7a2a6e" alt="CC BY-NC-SA 4.0 license"></a>
 </p>
 
@@ -15,8 +16,9 @@
 </p>
 
 **Diabolik Lovers Spanish patch**: a fan translation into **Spanish from Spain**
-for **PS Vita** and **Vita3K**. The first game, *Haunted Dark Bridal*, is
-playable now; the other five have not been started.
+for **PS Vita** and **Vita3K**. The first two games, *Haunted Dark Bridal*
+and *More, Blood*, are playable now; the third is in progress and
+the other three have not been started.
 
 The text is translated **from the Japanese** with the help of AI (Claude) and
 reviewed by me ([credits](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/CREDITS.md), in Spanish). The patch contains no
@@ -24,7 +26,7 @@ game files: you apply it to your own copy.
 
 > 🌍 **The patch is in Spanish, not in English.** This page is for anyone who wants to follow the project.
 
-> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows) and on a virtual Android device (not a real phone); on Linux, only applying it, opening the game and loading a save; on macOS, only the tool that applies it. **Not tested yet:** PS Vita with rePatch, and iPhone, which only has unofficial emulators ([options, in Spanish](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone)).
+> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows) and on a virtual Android device (not a real phone); on Linux, only applying it, opening the game and loading a save; on macOS, only the tool that applies it. Game 2, so far, only in Vita3K for Windows and only parts of it. **Not tested yet:** PS Vita with rePatch, and iPhone, which only has unofficial emulators ([options, in Spanish](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone)).
 
 ## 📸 Screenshots
 
@@ -46,7 +48,7 @@ From game 1 with the patch applied, running in Vita3K.
 | # | Game | Title ID | Status |
 |---|---|---|---|
 | 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 3: text 96.8%, UI 100% |
-| 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | ✍️ Started: text 79.7% (39,527 of 49,598 messages: prologue and all ten routes; the rest stays in Japanese on purpose), interface drawn. No patch yet |
+| 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 🧪 Pre-release 1: text 79.7%, UI done |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | ✍️ Started: text 42.5% (7,359 of 17,305 messages: prologue and the six Sakamaki routes), with accented letters, name keyboard and system texts. No patch yet |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Not started |
 | 5 | Diabolik Lovers LUNATIC PARADE | `PCSG00826` | 💤 Not started |
@@ -70,6 +72,29 @@ These figures are for **pre-release 3**, the published version.
 - **Text:** 25,065 of 25,887 messages. The 822 missing ones are adult scenes in the Laito and Subaru routes, which stay in Japanese for now.
 - **UI:** 100%. All 32 images with Japanese text are redone in Spanish, plus 10 images and 3 animations that were in English. The logo, the song titles and names such as Dark, Maniac, Ecstasy and Heaven stay as they are. You can type your own name with lower case, accents and ñ, and the surname fits 10 letters.
 
+### 📊 Game 2 progress
+
+These figures are for **pre-release 1**.
+
+| Part | Translated | Messages |
+|---|---|---|
+| Prologue | `████████░░` 84.5% | 840 / 994 |
+| Ayato | `███████░░░` 72.1% | 3,576 / 4,962 |
+| Kanato | `████████░░` 82.2% | 3,711 / 4,517 |
+| Laito | `██████░░░░` 61.3% | 3,259 / 5,314 |
+| Shuu | `████████░░` 85.1% | 4,162 / 4,891 |
+| Reiji | `████████░░` 89.5% | 4,457 / 4,979 |
+| Subaru | `████████░░` 87.7% | 4,386 / 5,001 |
+| Ruki | `███████░░░` 79.4% | 3,643 / 4,587 |
+| Kou | `███████░░░` 77.0% | 3,625 / 4,706 |
+| Yuma | `███████░░░` 77.4% | 3,825 / 4,940 |
+| Azusa | `████████░░` 85.9% | 4,043 / 4,707 |
+| Choices | `███████░░░` 77.6% | 470 / 606 |
+
+- **Text:** 39,527 of 49,598 messages (79.7%).
+- **Left in Japanese on purpose:** 10,071 messages and 136 choices from sexual scenes, or bites and kisses with that tone. This is not a bug or something to finish later.
+- **UI:** 62 images and 3 animations redone in Spanish. The logo, the song and video titles and names such as Dark, Maniac, Ecstasy and Heaven stay as they are.
+
 ## 🗺️ Roadmap
 
 | Phase | What is left | Status |
@@ -81,9 +106,9 @@ These figures are for **pre-release 3**, the published version.
 | 5 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Next |
 | 6 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
 | 7 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
-| 8 · Game 2 | MORE,BLOOD Limited V Edition: prologue, all ten routes, accents, name keyboard and interface. Spot-checked in Vita3K; the Kanato, Shuu and Azusa routes, not yet | ✍️ Started |
+| 8 · Game 2 | MORE,BLOOD Limited V Edition, pre-release 1: prologue, ten routes and UI. Still to do: a full playthrough and a real PS Vita | 🧪 Released |
 
-The second version is still a pre-release because the adult scenes, which I translate myself, are missing.
+Game 1 is still a pre-release because the adult scenes, which I translate myself, are missing.
 
 There are no dates: I work on this in my free time.
 
@@ -95,12 +120,12 @@ You can use the launcher or do it by hand; the result is the same.
 
 **With the launcher (Vita3K)**
 
-1. Download it for [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-macOS.zip) or [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-Linux). On Android, use the [web version](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) with the ZIP of your decrypted game.
+1. Download it for [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-macOS.zip) or [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease1/DL-castellano-Linux). On Android, use the [web version](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) with the ZIP of your decrypted game.
 2. Close Vita3K and open the launcher.
 3. Click **Instalar** (install). To undo it, click **Volver al japonés** (back to Japanese).
 
 The launcher finds your game, checks that the copy is the right one (SHA-256) and
-keeps the original next to the new file. For now it only installs the first game.
+keeps the original next to the new file. For now it installs the first two games.
 It is not digitally signed, so Windows and macOS will show a warning. On Windows, click **More
 info** and then **Run anyway**. On macOS, go to **System Settings** → **Privacy &
 Security** and click **Open Anyway**. You can [read its code](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/launcher) (MIT licence).
@@ -111,18 +136,20 @@ If you already use another patch, the launcher looks for your original Japanese
 **By hand, on any system**
 
 1. Apply the `.xdelta` from [Releases](https://github.com/liln0e/diabolik-lovers-vita-es/releases) to your decrypted `GAME.cpk` with Delta Patcher, UniPatcher or xdelta3.
-2. Close Vita3K and keep a copy of the original `ux0/app/PCSG00272/data/GAME.cpk`.
+2. Close Vita3K and keep a copy of the original `ux0/app/PCSG00272/data/GAME.cpk` (game 2: `PCSG00476`).
 3. Put the result in its place, with the name `GAME.cpk`. On Android 11 or later, the system does not let normal file managers copy into that folder. What worked for me: put the patched `GAME.cpk` inside the ZIP of your decrypted game and install that ZIP from Vita3K (**+** → *Archive (ZIP/VPK)*).
 
 **PS Vita with [rePatch reLoaded](https://github.com/SonicMastr/rePatch-reLoaded/releases)**
 
 Apply the `.xdelta` in the same way, then copy the result to
-`ux0:rePatch/PCSG00272/data/GAME.cpk`. The game in `ux0:app` is not modified.
+`ux0:rePatch/PCSG00272/data/GAME.cpk` (game 2: `PCSG00476`). The game in `ux0:app` is not modified.
 
 | File | SHA-256 |
 |---|---|
-| Original `GAME.cpk` (982,757,424 bytes) | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
-| Result of pre-release 3 | `FB08E2F1AC453701766796989C91D7F9FE949CC5DE5E16F505A722DD94E47A22` |
+| Game 1, original `GAME.cpk` (982,757,424 bytes) | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
+| Game 1, result of pre-release 3 | `FB08E2F1AC453701766796989C91D7F9FE949CC5DE5E16F505A722DD94E47A22` |
+| Game 2, original `GAME.cpk` (1,246,496,696 bytes) | `3032ADA0F2E38EC05F35CE0CED8E077F8C75D632E926FB4306E023221B85EEC7` |
+| Game 2, result of pre-release 1 | `363B7E2AE38B86E14B097533FCD73A6B932BBCAA1B7D10C93014BB0064113B56` |
 
 ## 🧩 Something wrong?
 

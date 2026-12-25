@@ -28,6 +28,16 @@ Origen: **juego** (pasa también en el japonés original) · **Vita3K** · **par
 | 15 | En Elige capítulo, la barra de ayuda de abajo no cabía y se iba desplazando, así que parecía cortada | parche | corregido en la pre-release 3 |
 | 16 | Al ver una ilustración en la Galería, la barra de ayuda se desplaza sola | juego | se queda así: son muchos botones y tampoco cabe en japonés. No se pierde texto, va pasando |
 
+## Juego 2 · More, Blood (Limited V Edition) (pre-release 1)
+
+| # | Problema | Origen | Estado |
+|---|---|---|---|
+| 1 | 10.071 mensajes y 136 elecciones salen en japonés: son escenas sexuales, o mordiscos y besos con esa carga | parche | se quedan así, a propósito |
+| 2 | Quedan como en el original el logo, los títulos de las canciones y de los vídeos, y Dark, Maniac, Ecstasy, Heaven, After Story, SKIP y AUTO | juego | se quedan así |
+| 3 | Dos veces, al pasar el prólogo en salto rápido, faltó alguna letra en mensajes que siguen en japonés | sin diagnosticar | no se ha podido repetir ni se ha visto con texto en castellano |
+| 4 | Sin ver en pantalla: las fichas de perfil abiertas, Resultado, el aviso de After Story, el Epílogo y casi todos los títulos de los finales | parche | por comprobar; si algo sale mal, abre un issue |
+| 5 | Nadie lo ha jugado entero todavía, ni en una PS Vita de verdad | parche | por comprobar |
+
 ## Vita3K
 
 | Problema | Juego | Estado |
