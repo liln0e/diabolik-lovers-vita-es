@@ -1,7 +1,7 @@
 # 🚀 Instalación
 
 > 🧪 Guía en preparación: el parche del juego 1 todavía está en pruebas.
-> **Probado hasta ahora:** Vita3K en PC (Windows) y en un Android virtual, no en un móvil real ([detalles](#android)). En Linux, aplicar el parche, abrir el juego y cargar una partida, pero no los diálogos ([detalles](#linux)). En macOS, solo la herramienta del parche ([detalles](#macos)). **Sin probar todavía:** PS Vita con rePatch (la guía sigue el método habitual) y [iPhone](#iphone), que solo tiene emuladores no oficiales.
+> **Probado hasta ahora:** Vita3K en PC (Windows) y en un Android virtual, no en un móvil real ([detalles](#android)). En Linux, en máquinas virtuales, hasta los primeros diálogos ([detalles](#linux)). En macOS, el launcher y el parche, pero no el juego ([detalles](#macos)). **Sin probar todavía:** PS Vita con rePatch (la guía sigue el método habitual) y [iPhone](#iphone), que solo tiene emuladores no oficiales.
 
 Hay dos formas de instalarlo. El resultado es el mismo, así que elige la que prefieras:
 
@@ -12,6 +12,31 @@ Hay dos formas de instalarlo. El resultado es el mismo, así que elige la que pr
 | **Volver al japonés** | Otro botón (en Android, instalar tu ZIP original) | Poner el archivo que guardaste |
 
 **Ayuda rápida:** [avisos de Windows y macOS](#avisos) · [pantalla negra](#pantalla-negra) · [partidas y versión de Vita3K](#partidas) · [preguntas frecuentes](#preguntas)
+
+<a id="vita3k-desde-cero"></a>
+
+## Preparar Vita3K desde cero
+
+Si ya juegas al original en Vita3K, pasa directamente al [launcher](#launcher).
+
+1. **Solo en Windows:** instala [Visual C++ 2015-2022 (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe), de Microsoft. En un Windows 11 recién instalado no viene, y sin él Vita3K no se abre: sale «no se encontró MSVCP140.dll».
+2. Descarga Vita3K [4437](https://github.com/Vita3K/Vita3K-builds/releases/tag/4437), la versión con la que he probado el parche:
+
+   | Sistema | Archivo | Cómo se abre |
+   |---|---|---|
+   | Windows | `vita3k-4437-…-windows-x86_64.7z` | Ábrelo, pulsa **Extraer todo** (puede estar en el menú **…**) y haz doble clic en `Vita3K`. Si sale «Windows protegió su PC», pulsa **Más información** → **Ejecutar de todas formas** |
+   | Linux | `Vita3K-x86_64.AppImage` | `chmod +x Vita3K-x86_64.AppImage && ./Vita3K-x86_64.AppImage`. Si pregunta si puede buscar actualizaciones, di que no para seguir en la 4437 |
+   | macOS | `…-macos-arm64.dmg` (Apple) o `…-macos-intel.dmg` (Intel) | Abre el `.dmg` y copia la app a Aplicaciones |
+
+3. Instala el firmware de Sony, que son **tres** archivos `.PUP`. En la bienvenida de Vita3K hay un botón para descargar cada uno. Después, en **File → Install Firmware (.PUP)**, instálalos en este orden, esperando cada vez a que salga «Firmware installed successfully!»:
+
+   1. **Pre-Install Firmware**
+   2. **Firmware**
+   3. **Firmware Font Package** (las fuentes)
+
+   El primero y el último se llaman igual, `PSP2UPDAT.PUP`: cámbiales el nombre al guardarlos para no confundirlos. Edge puede avisar de que no se descargan «de manera segura», porque vienen por una dirección sin cifrar. Antes de conservarlos, comprueba que la dirección sea de `playstation.net`.
+4. Instala tu copia del juego: **File → Install Package (.pkg)** si es un `.pkg` (selecciona a la vez el `.pkg` y su `work.bin`, con Ctrl), o **File → Install Archive** si es un `.zip`, `.vpk` o `.vci`.
+5. Abre el juego una vez en japonés para comprobar que funciona, y cierra Vita3K.
 
 <a id="launcher"></a>
 <a id="instalador-windows"></a>
@@ -28,7 +53,7 @@ traducido; si salen los demás, se añadirán ahí mismo.
 | Linux | [DL-castellano-Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Linux) ([ARM](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Linux-arm64)) | `chmod +x DL-castellano-Linux && ./DL-castellano-Linux` |
 | Android | [Versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) | Se abre en Chrome, [sin instalar nada](#launcher-android) |
 
-1. En Vita3K, instala el firmware, las fuentes y tu juego japonés. Después, ciérralo.
+1. En Vita3K, instala el firmware, las fuentes y tu juego japonés ([cómo se hace desde cero](#vita3k-desde-cero)). Después, ciérralo.
 2. Abre el launcher. Busca los juegos por su cuenta; si no encuentra el tuyo, pulsa **Elegir carpeta…**.
 3. Pulsa **Instalar**. Cuando ponga «¡Listo, en castellano!», abre Vita3K y juega.
 
@@ -68,7 +93,10 @@ las huellas SHA-256 de cada archivo, en la [página de la descarga](https://gith
 
 <a id="aviso-windows"></a>
 
-**Windows.** Según tu configuración, sale uno de estos dos:
+**Windows, al descargarlo con Edge.** Puede retenerlo con el mensaje «DL-castellano-Windows.exe no se descarga habitualmente».
+En la lista de descargas, pon el ratón encima y pulsa **…** → **Conservar**. Después, en la flecha del botón **Eliminar**, elige **Mantener de todos modos**.
+
+**Windows, al abrirlo.** Según tu configuración, puede salir uno de estos dos:
 
 - «Windows protegió su PC»: pulsa **Más información** y después **Ejecutar de todas formas**. Ese botón no aparece hasta que pulsas el primero.
 - «No se pudo comprobar el editor»: pulsa **Ejecutar**.
@@ -87,9 +115,10 @@ Si tienes activado el Control inteligente de aplicaciones, Windows no deja abrir
 
 - **Con el juego de verdad:** la versión web en un Android 14 virtual. El juego que crea es el correcto, byte a byte, y Vita3K lo instala.
 - **Pasar de la pre-release 1 a la 2:** la app en Windows y la versión web en Chrome. Actualizan y vuelven al japonés con los archivos exactos.
-- **Con archivos de prueba:** la app en Windows, Ubuntu y macOS. Instala, vuelve al japonés y se recupera de los errores.
+- **Con archivos de prueba:** la app en Windows, Ubuntu y macOS (Apple e Intel). Instala, vuelve al japonés y se recupera de los errores.
 - **En una carpeta protegida de Windows:** pide permiso de administrador, instala y vuelve al japonés con los archivos exactos. Si no le das permiso, avisa y no cambia nada.
-- **Sin probar:** la PS Vita real, un móvil real y Mac con Intel.
+- **En Linux, con el juego de verdad:** la app en [estas distribuciones](#linux). Instala y vuelve al japonés con los archivos exactos.
+- **Sin probar:** la PS Vita real, un móvil real y el juego en un Mac.
 
 El instalador anterior, solo para Windows, se quedó en la pre-release 1 y no se actualiza. [Sigue disponible](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip).
 
@@ -119,6 +148,13 @@ está dentro de la carpeta de datos de Vita3K, en:
 ```
 ux0/app/PCSG00272/data/GAME.cpk
 ```
+
+La carpeta de datos está aquí, si no la has cambiado:
+
+- **Windows:** `%APPDATA%\Vita3K\Vita3K`. Pega esa dirección en la barra del Explorador y pulsa Intro.
+- **Linux:** `~/.local/share/Vita3K/Vita3K`
+
+En otros sistemas, o si no aparece, búscala en Vita3K, en la línea «VitaFS path» del registro (*Log*) que sale abajo al abrirlo.
 
 Cópialo a otra carpeta para trabajar con él (y guarda el original).
 
@@ -174,7 +210,10 @@ una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
 xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease2-GAME.xdelta GAME-es.cpk
 ```
 
-En Linux, `xdelta3` está en los repositorios de tu distribución: `sudo apt install xdelta3` (Ubuntu, Mint, Debian), `sudo dnf install xdelta` (Fedora) o `sudo pacman -S xdelta3` (Arch). En macOS, con [Homebrew](https://brew.sh): `brew install xdelta`.
+En Linux, `xdelta3` está en los repositorios de tu distribución: `sudo apt install xdelta3` (Ubuntu, Mint, Debian), `sudo dnf install xdelta` (Fedora), `sudo pacman -S xdelta3` (Arch, Manjaro) o `sudo zypper install xdelta3` (openSUSE). En macOS, con [Homebrew](https://brew.sh): `brew install xdelta`.
+
+Si sale un error con «secondary compressor», tu `xdelta3` no lleva LZMA, que es la compresión del parche. Me ha pasado en Gentoo y en Puppy.
+Usa el [launcher](#launcher), que no necesita `xdelta3`, o instala una versión con LZMA. En Gentoo: `sudo USE=lzma emerge dev-util/xdelta`.
 
 Al acabar, comprueba que el SHA-256 de `GAME-es.cpk` coincide con el que pone en la Release.
 
@@ -191,15 +230,27 @@ Para volver al japonés, copia de nuevo el original.
 
 <a id="linux"></a>
 
-**En Linux, qué he probado.** El parche da el archivo exacto en Ubuntu 24.04 y 26.04, Fedora 45 y Arch.
-Con la AppImage de Vita3K [4437](https://github.com/Vita3K/Vita3K-builds/releases/tag/4437), el juego arranca en castellano
-en los dos Ubuntu y en Fedora, y en Ubuntu también abre el menú y carga partidas. Lo probé en un entorno sin tarjeta
-gráfica real: ahí los diálogos salen en negro, igual que con el juego japonés, así que esa parte sigue sin comprobar.
+**En Linux, qué he probado.** En máquinas virtuales, con la AppImage de Vita3K [4437](https://github.com/Vita3K/Vita3K-builds/releases/tag/4437).
+En todas estas distribuciones, el launcher instala el parche y vuelve al japonés, `xdelta3` da el archivo exacto y el juego
+funciona en castellano, con el menú, la pantalla del nombre y los primeros diálogos:
+
+- **Debian y familia:** Debian 13.8, Ubuntu 26.04.1, Linux Mint 27, Zorin OS 18.2 y antiX 26.1.
+- **Fedora, Red Hat y familia:** Fedora 45, Bazzite 45, AlmaLinux 10.3 y Rocky Linux 10.3.
+- **Arch y familia:** Arch, Manjaro 26.1 y EndeavourOS.
+- **openSUSE** Tumbleweed.
+- **Otras:** Puppy (BookwormPup64 10.0.12), instalando el `xdelta3` de Debian, y Alpine 3.25.1, con un escritorio instalado aparte.
+
+En **Gentoo** funcionan el launcher y el parche, pero no he podido abrir el juego en la máquina virtual.
+
+La gráfica era simulada, así que no sé cómo irá de velocidad en un ordenador real. No hace falta instalar `libfuse2`.
+Si la AppImage se cierra con un error de FUSE, como me pasó en Alpine, extráela con `./Vita3K-x86_64.AppImage --appimage-extract` y abre `squashfs-root/AppRun`.
+No abras Vita3K como administrador (`sudo`): avisa de que puede dar problemas de permisos.
 
 <a id="macos"></a>
 
-**En macOS, qué he probado.** En un Mac con chip de Apple (macOS 26), `xdelta3` aplica bien un parche del mismo tamaño,
-hecho con datos de prueba, y Vita3K 4437 se ejecuta. No he abierto el juego en un Mac ni he probado los Mac con Intel.
+**En macOS, qué he probado.** En dos Mac, uno con chip de Apple (macOS 26) y otro con Intel (macOS 15), el launcher y `xdelta3`
+aplican bien un parche hecho con datos de prueba. Vita3K 4437 se abre en el de Apple. En el de Intel se cerró al arrancar,
+pero era un equipo remoto y no sé si pasa en un Mac normal. No he abierto el juego en ninguno.
 
 <a id="android"></a>
 

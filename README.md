@@ -43,7 +43,7 @@ imágenes con texto, con tildes y eñes y sin frases cortadas.
   <a href="#instalacion">Cómo se usa</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">PS Vita, Android, iPhone, Linux y macOS</a>
 </p>
 
-> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows) y en un Android virtual (no en un móvil real); en Linux, solo aplicarlo, abrir el juego y cargar una partida; en macOS, solo la herramienta que lo aplica. **Sin probar todavía:** PS Vita con rePatch (la guía sigue el método habitual) y [iPhone](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone), que solo tiene emuladores no oficiales.
+> 🧪 **Probado hasta ahora:** el parche, en Vita3K para PC (Windows) y en un Android virtual (no en un móvil real); en Linux, en 15 distribuciones en máquinas virtuales, hasta los primeros diálogos; en macOS, el launcher y el parche, pero no el juego. **Sin probar todavía:** PS Vita con rePatch (la guía sigue el método habitual) y [iPhone](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone), que solo tiene emuladores no oficiales.
 
 <a id="capturas"></a>
 
