@@ -34,6 +34,7 @@ Si ya juegas al original en Vita3K, pasa directamente al [launcher](#launcher).
    | Sistema | Archivo | Cómo se abre |
    |---|---|---|
    | Windows | `vita3k-4437-…-windows-x86_64.7z` | Ábrelo, pulsa **Extraer todo** (puede estar en el menú **…**) y haz doble clic en `Vita3K`. Si sale «Windows protegió su PC», pulsa **Más información** → **Ejecutar de todas formas** |
+   | Windows 11 con ARM (Snapdragon) | `vita3k-4437-…-windows-arm64.7z` | Igual que en Windows, pero [sin probar con el juego](#windows-arm) |
    | Linux | `Vita3K-x86_64.AppImage` | `chmod +x Vita3K-x86_64.AppImage && ./Vita3K-x86_64.AppImage`. Si pregunta si puede buscar actualizaciones, di que no para seguir en la 4437 |
    | macOS | `…-macos-arm64.dmg` (Apple) o `…-macos-intel.dmg` (Intel) | Abre el `.dmg` y copia la app a Aplicaciones |
 
@@ -127,6 +128,7 @@ Si tienes activado el Control inteligente de aplicaciones, Windows no deja abrir
 - **Con archivos de prueba:** la app en Windows, Ubuntu y macOS (Apple e Intel). Instala, vuelve al japonés y se recupera de los errores.
 - **En una carpeta protegida de Windows:** pide permiso de administrador, instala y vuelve al japonés con los archivos exactos. Si no le das permiso, avisa y no cambia nada.
 - **En Linux, con el juego de verdad:** la app en [estas distribuciones](#linux). Instala y vuelve al japonés con los archivos exactos.
+- <a id="windows-arm"></a>**En Windows 11 con ARM:** el launcher para Windows, con archivos de prueba. Instala y vuelve al japonés sin problemas. Vita3K tiene versión para ARM, pero no he abierto ahí el juego.
 - **Sin probar:** la PS Vita real, un móvil real y el juego en un Mac.
 
 ---
