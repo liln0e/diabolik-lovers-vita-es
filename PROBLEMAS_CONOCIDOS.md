@@ -5,7 +5,7 @@ el capítulo, si juegas en Vita o en Vita3K (y su versión) y una captura.
 
 Origen: **juego** (pasa también en el japonés original) · **Vita3K** · **parche** · **sin diagnosticar**.
 
-## Juego 1 · Haunted Dark Bridal (Limited V Edition) (pre-release 2)
+## Juego 1 · Haunted Dark Bridal (Limited V Edition) (pre-release 3)
 
 > 💡 **Para escribir tu nombre:** cada pulsación pone dos letras. «María» es Ma + rí + a.
 
@@ -25,6 +25,8 @@ Origen: **juego** (pasa también en el japonés original) · **Vita3K** · **par
 | 12 | En Estado, «Grado S» y «Grado M» se leían con dificultad | parche | corregido en la pre-release 2 |
 | 13 | En 7 escenas con texto a pantalla completa se colaban barras «/» entre las palabras | parche | corregido en la pre-release 2 |
 | 14 | Si jugaste a la pre-release 1 con el nombre «Yui», al empezar otra partida queda una «Y» que no se puede borrar | parche | sin arreglo: ese nombre ya está guardado en tus datos. Puedes seguir con «Yui». En una instalación nueva no pasa |
+| 15 | En Elige capítulo, la barra de ayuda de abajo no cabía y se iba desplazando, así que parecía cortada | parche | corregido en la pre-release 3 |
+| 16 | Al ver una ilustración en la Galería, la barra de ayuda se desplaza sola | juego | se queda así: son muchos botones y tampoco cabe en japonés. No se pierde texto, va pasando |
 
 ## Vita3K
 

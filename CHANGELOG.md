@@ -2,6 +2,12 @@
 
 ## Juego 1 · Haunted Dark Bridal (Limited V Edition)
 
+### Pre-release 3 (25-12-2026)
+- En Elige capítulo, la barra de ayuda de abajo cabe entera y se queda quieta. Antes era más ancha que la pantalla, se iba desplazando y parecía cortada. «Menú del sistema» ahora es «Menú».
+- Lo demás es igual que en la pre-release 2.
+- Con el launcher, pulsa «Actualizar». A mano, aplica el parche sobre el `GAME.cpk` japonés. Tus partidas siguen valiendo.
+- Probada en Vita3K, en un Android virtual. Falta probarla en una PS Vita y en un móvil reales.
+
 ### Pre-release 2 (24-12-2026)
 - Interfaz nueva, hecha desde cero y al 100 %: menús, Opciones, Elige personaje, Elige capítulo, títulos de capítulo, Estado, Resultado, Historial, Extras, perfiles y avisos.
 - También en castellano lo que venía en inglés: menú del título, Lugar, Habla, Elección, Sí y No.

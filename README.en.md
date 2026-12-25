@@ -39,13 +39,13 @@ game files: you apply it to your own copy.
   </tr>
 </table>
 
-From pre-release 2 of game 1, running in Vita3K.
+From game 1 with the patch applied, running in Vita3K.
 
 ## 🎮 Games
 
 | # | Game | Title ID | Status |
 |---|---|---|---|
-| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 2: text 96.8%, UI 100% |
+| 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 3: text 96.8%, UI 100% |
 | 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 💤 Not started |
 | 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 💤 Not started |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Not started |
@@ -54,7 +54,7 @@ From pre-release 2 of game 1, running in Vita3K.
 
 ### 📊 Game 1 progress
 
-These figures are for **pre-release 2**, the published version.
+These figures are for **pre-release 3**, the published version.
 
 | Part | Translated | Messages |
 |---|---|---|
@@ -77,7 +77,7 @@ These figures are for **pre-release 2**, the published version.
 | 1 · Game 1 pre-release 1 | Prologue, 6 routes, choices and menus | ✅ Released |
 | 2 · New UI | The whole UI redone from scratch, with accents and ñ | ✅ Released |
 | 3 · Launcher | A single program for all 6 games: Windows, Linux and macOS, plus a web version for Android | ✅ Released |
-| 4 · Pre-release 2 | The UI at 100%, checked in the game | ✅ Released |
+| 4 · Pre-releases 2 and 3 | The UI at 100%, checked in the game | ✅ Released |
 | 5 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Next |
 | 6 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
 | 7 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
@@ -95,7 +95,7 @@ You can use the launcher or do it by hand; the result is the same.
 
 **With the launcher (Vita3K)**
 
-1. Download it for [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-macOS.zip) or [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Linux). On Android, use the [web version](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) with the ZIP of your decrypted game.
+1. Download it for [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-macOS.zip) or [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-Linux). On Android, use the [web version](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) with the ZIP of your decrypted game.
 2. Close Vita3K and open the launcher.
 3. Click **Instalar** (install). To undo it, click **Volver al japonés** (back to Japanese).
 
@@ -122,7 +122,7 @@ Apply the `.xdelta` in the same way, then copy the result to
 | File | SHA-256 |
 |---|---|
 | Original `GAME.cpk` (982,757,424 bytes) | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
-| Result of pre-release 2 | `289B6E90DA7A3BCC0361710F2DB23632E58847F7C740FC71D909E13E910B2519` |
+| Result of pre-release 3 | `FB08E2F1AC453701766796989C91D7F9FE949CC5DE5E16F505A722DD94E47A22` |
 
 ## 🧩 Something wrong?
 

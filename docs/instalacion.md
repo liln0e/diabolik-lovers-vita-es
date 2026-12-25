@@ -48,9 +48,9 @@ traducido; si salen los demás, se añadirán ahí mismo.
 
 | Sistema | Descarga | Cómo se abre |
 |---|---|---|
-| Windows 10 y 11 | [DL-castellano-Windows.exe](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Windows.exe) | Doble clic. Si sale un aviso, [mira aquí](#aviso-windows) |
-| macOS 13 o posterior | [DL-castellano-macOS.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-macOS.zip) | Doble clic en el ZIP y en la app. La primera vez hay que [darle permiso](#aviso-macos) |
-| Linux | [DL-castellano-Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Linux) ([ARM](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease2/DL-castellano-Linux-arm64)) | `chmod +x DL-castellano-Linux && ./DL-castellano-Linux` |
+| Windows 10 y 11 | [DL-castellano-Windows.exe](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-Windows.exe) | Doble clic. Si sale un aviso, [mira aquí](#aviso-windows) |
+| macOS 13 o posterior | [DL-castellano-macOS.zip](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-macOS.zip) | Doble clic en el ZIP y en la app. La primera vez hay que [darle permiso](#aviso-macos) |
+| Linux | [DL-castellano-Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-Linux) ([ARM](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease3/DL-castellano-Linux-arm64)) | `chmod +x DL-castellano-Linux && ./DL-castellano-Linux` |
 | Android | [Versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/) | Se abre en Chrome, [sin instalar nada](#launcher-android) |
 
 1. En Vita3K, instala el firmware, las fuentes y tu juego japonés ([cómo se hace desde cero](#vita3k-desde-cero)). Después, ciérralo.
@@ -89,7 +89,7 @@ La web también funciona en el ordenador, pero la app es más cómoda.
 
 El launcher no lleva firma digital, porque es de pago, y sin ella Windows y macOS
 avisan al abrirlo. El código está [en este repositorio](https://github.com/liln0e/diabolik-lovers-vita-es/tree/main/launcher) y
-las huellas SHA-256 de cada archivo, en la [página de la descarga](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl1-prerelease2).
+las huellas SHA-256 de cada archivo, en la [página de la descarga](https://github.com/liln0e/diabolik-lovers-vita-es/releases/tag/dl1-prerelease3).
 
 <a id="aviso-windows"></a>
 
@@ -172,8 +172,8 @@ descifrado con [VitaShell](https://github.com/TheOfficialFloW/VitaShell):
 |---|---|---|---|
 | 1 · Haunted Dark Bridal (Limited V Edition) (`PCSG00272`) | 01.00 | 982.757.424 B | `5B1158FDFB70C3A5D99EC1B77A44B235C021F031DA86432D72B6A9BEE43C009F` |
 
-Después de parchear, el `GAME-es.cpk` de la pre-release 2 debe dar
-`289B6E90DA7A3BCC0361710F2DB23632E58847F7C740FC71D909E13E910B2519`.
+Después de parchear, el `GAME-es.cpk` de la pre-release 3 debe dar
+`FB08E2F1AC453701766796989C91D7F9FE949CC5DE5E16F505A722DD94E47A22`.
 
 En Windows, desde PowerShell, en la carpeta del archivo:
 
@@ -207,7 +207,7 @@ una de estas opciones. En todas, el **original** es tu `GAME.cpk` japonés, el
 **Línea de comandos: [xdelta3](https://github.com/jmacd/xdelta)**
 
 ```
-xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease2-GAME.xdelta GAME-es.cpk
+xdelta3 -d -B 1073741824 -s GAME.cpk DL1-castellano-prerelease3-GAME.xdelta GAME-es.cpk
 ```
 
 En Linux, `xdelta3` está en los repositorios de tu distribución: `sudo apt install xdelta3` (Ubuntu, Mint, Debian), `sudo dnf install xdelta` (Fedora), `sudo pacman -S xdelta3` (Arch, Manjaro) o `sudo zypper install xdelta3` (openSUSE). En macOS, con [Homebrew](https://brew.sh): `brew install xdelta`.
