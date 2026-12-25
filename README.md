@@ -174,14 +174,10 @@ Estos datos son de la **pre-release 1**.
 
 | Fase | Qué falta | Estado |
 |---|---|---|
-| 1 · Pre-release 1 del juego 1 | Prólogo, 6 rutas, elecciones y menús | ✅ Publicada |
-| 2 · Interfaz nueva | Toda la interfaz rehecha desde cero, con tildes y eñes | ✅ Publicada |
-| 3 · Launcher | Un solo programa para los 6 juegos: Windows, Linux y macOS, y una web para Android | ✅ Publicado |
-| 4 · Pre-releases 2 y 3 | La interfaz al 100 %, comprobada en el juego | ✅ Publicada |
-| 5 · Escenas para adultos | 822 mensajes (452 de Laito y 370 de Subaru), lo último antes de la versión oficial | ✍️ Siguiente |
-| 6 · Prueba en PS Vita | rePatch, tildes, rendimiento y partidas en una consola real | ⏳ Pendiente |
-| 7 · Primera versión oficial | Juego 1 al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
-| 8 · Juego 2 | MORE,BLOOD Limited V Edition, pre-release 1: prólogo, diez rutas e interfaz. Falta jugarlo entero y probarlo en una PS Vita | 🧪 Publicada |
+| 1 · Escenas para adultos | 822 mensajes (452 de Laito y 370 de Subaru), lo último antes de la versión oficial | ✍️ Siguiente |
+| 2 · Prueba en PS Vita | rePatch, tildes, rendimiento y partidas en una consola real | ⏳ Pendiente |
+| 3 · Primera versión oficial | Juego 1 al 100 %: texto, interfaz y escenas | 🎯 Objetivo |
+| 4 · Juego 2 | MORE,BLOOD Limited V Edition, pre-release 1: prólogo, diez rutas e interfaz. Falta jugarlo entero y probarlo en una PS Vita | 🧪 Publicada |
 
 La versión del juego 1 sigue siendo pre-release porque faltan las escenas para adultos, que traduzco yo.
 

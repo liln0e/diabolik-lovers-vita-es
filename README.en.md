@@ -26,7 +26,7 @@ game files: you apply it to your own copy.
 
 > 🌍 **The patch is in Spanish, not in English.** This page is for anyone who wants to follow the project.
 
-> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows) and on a virtual Android device (not a real phone); on Linux, only applying it, opening the game and loading a save; on macOS, only the tool that applies it. Game 2, so far, only in Vita3K for Windows and only parts of it. **Not tested yet:** PS Vita with rePatch, and iPhone, which only has unofficial emulators ([options, in Spanish](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone)).
+> 🧪 **Tested so far:** the patch, in Vita3K for PC (Windows) and on a virtual Android device (not a real phone); on Linux, on 15 distributions in virtual machines with simulated graphics, up to the first dialogues; on macOS, only the tool that applies it. Game 2, so far, only in Vita3K for Windows and only parts of it. **Not tested yet:** PS Vita with rePatch, and iPhone, which only has unofficial emulators ([options, in Spanish](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#iphone)).
 
 ## 📸 Screenshots
 
@@ -99,14 +99,10 @@ These figures are for **pre-release 1**.
 
 | Phase | What is left | Status |
 |---|---|---|
-| 1 · Game 1 pre-release 1 | Prologue, 6 routes, choices and menus | ✅ Released |
-| 2 · New UI | The whole UI redone from scratch, with accents and ñ | ✅ Released |
-| 3 · Launcher | A single program for all 6 games: Windows, Linux and macOS, plus a web version for Android | ✅ Released |
-| 4 · Pre-releases 2 and 3 | The UI at 100%, checked in the game | ✅ Released |
-| 5 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Next |
-| 6 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
-| 7 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
-| 8 · Game 2 | MORE,BLOOD Limited V Edition, pre-release 1: prologue, ten routes and UI. Still to do: a full playthrough and a real PS Vita | 🧪 Released |
+| 1 · Adult scenes | 822 messages (452 for Laito and 370 for Subaru), the last thing before the official release | ✍️ Next |
+| 2 · PS Vita test | rePatch, accents, performance and saves on a real console | ⏳ Not started |
+| 3 · First official release | Game 1 at 100%: text, UI and scenes | 🎯 Goal |
+| 4 · Game 2 | MORE,BLOOD Limited V Edition, pre-release 1: prologue, ten routes and UI. Still to do: a full playthrough and a real PS Vita | 🧪 Released |
 
 Game 1 is still a pre-release because the adult scenes, which I translate myself, are missing.
 

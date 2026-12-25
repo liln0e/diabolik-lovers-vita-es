@@ -48,7 +48,6 @@ Si ya juegas al original en Vita3K, pasa directamente al [launcher](#launcher).
 5. Abre el juego una vez en japonés para comprobar que funciona, y cierra Vita3K.
 
 <a id="launcher"></a>
-<a id="instalador-windows"></a>
 
 ## Con el launcher
 
@@ -123,14 +122,12 @@ Si tienes activado el Control inteligente de aplicaciones, Windows no deja abrir
 ### Qué he probado
 
 - **Con el juego de verdad:** la versión web en un Android 14 virtual. El juego que crea es el correcto, byte a byte, y Vita3K lo instala.
-- **Pasar de la pre-release 1 a la 2:** la app en Windows y la versión web en Chrome. Actualizan y vuelven al japonés con los archivos exactos.
+- **Pasar de una versión a la siguiente:** la app en Windows y la versión web en Chrome. Actualizan y vuelven al japonés con los archivos exactos.
 - **El juego 2:** la app en Windows y la versión web en Chrome, con el juego de verdad. Los archivos salen exactos.
 - **Con archivos de prueba:** la app en Windows, Ubuntu y macOS (Apple e Intel). Instala, vuelve al japonés y se recupera de los errores.
 - **En una carpeta protegida de Windows:** pide permiso de administrador, instala y vuelve al japonés con los archivos exactos. Si no le das permiso, avisa y no cambia nada.
 - **En Linux, con el juego de verdad:** la app en [estas distribuciones](#linux). Instala y vuelve al japonés con los archivos exactos.
 - **Sin probar:** la PS Vita real, un móvil real y el juego en un Mac.
-
-El instalador anterior, solo para Windows, se quedó en la pre-release 1 y no se actualiza. [Sigue disponible](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl1-prerelease1-r2/DL1-castellano-instalador-Vita3K.zip).
 
 ---
 
