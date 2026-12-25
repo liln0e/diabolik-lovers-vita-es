@@ -80,12 +80,12 @@
           },
           "resultado": {
             "bytes": 1469460288,
-            "sha256": "1a9a320a873ce86df18f6b52c97ac43b894918275ed5dca692729691cbfc290b"
+            "sha256": "9f13088ec41c243ed2d0a7c0ab79a1effb46539b02f8f5525d5d53529495f28b"
           },
           "parche": {
             "nombre": "DL3-castellano-prerelease1-launcher.xdelta",
-            "bytes": 39711614,
-            "sha256": "1620d8850317f61e57e39608a3b9d7fc20a4163a3ba5471003f818674fb5dda3",
+            "bytes": 39706466,
+            "sha256": "12eea8526fbb945aa6d6c6e7561f30ac97408ffe97d5c4a2a843613509c06476",
             "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease1/DL3-castellano-prerelease1-launcher.xdelta"
           }
         }
