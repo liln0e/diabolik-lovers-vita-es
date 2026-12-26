@@ -44,7 +44,7 @@
       "id": "PCSG00476",
       "nombre": "More, Blood",
       "subtitulo": "Limited V Edition",
-      "version": "Pre-release 2",
+      "version": "Pre-release 3",
       "archivos": [
         {
           "nombre": "GAME.cpk",
@@ -54,15 +54,19 @@
           },
           "resultado": {
             "bytes": 1411682232,
-            "sha256": "73b92a36bf3f5e681f8c123cba7907655df9185de6772a9e09fc61d0239694e0"
+            "sha256": "452249a2a0a18898d3194d0f94f36249a069f4f2791f666cc7ddae0f4b51a9d7"
           },
           "parche": {
-            "nombre": "DL2-castellano-prerelease2-launcher.xdelta",
-            "bytes": 30472110,
-            "sha256": "5bc62e8f2bc46085e100852f5568fc084e0dcc7d3f74c1d7354b9a85200b79db",
-            "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease2/DL2-castellano-prerelease2-launcher.xdelta"
+            "nombre": "DL2-castellano-prerelease3-launcher.xdelta",
+            "bytes": 30518841,
+            "sha256": "1baa2f71a65b922f5892d09337660b4d3b677a4e95fdf3d6e25fc89ff1d7242c",
+            "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl2-prerelease3/DL2-castellano-prerelease3-launcher.xdelta"
           },
           "anteriores": [
+            {
+              "bytes": 1411682232,
+              "sha256": "73b92a36bf3f5e681f8c123cba7907655df9185de6772a9e09fc61d0239694e0"
+            },
             {
               "bytes": 1411682232,
               "sha256": "363b7e2ae38b86e14b097533fcd73a6b932bbcaa1b7d10c93014bb0064113b56"
@@ -76,7 +80,7 @@
       "plataforma": "vita3k",
       "id": "PCSG00472",
       "nombre": "Vandead Carnival",
-      "version": "Pre-release 2",
+      "version": "Pre-release 3",
       "archivos": [
         {
           "nombre": "GAME.cpk",
@@ -86,15 +90,19 @@
           },
           "resultado": {
             "bytes": 1469462336,
-            "sha256": "d5797d12c0647fd7c2410fe6feb79df5e57880cb78ecfedb887989050ca1828b"
+            "sha256": "10613c06c48072b252e2332cfdd2574bf2f7b6b314c03b70d689a05b1a4ffb1f"
           },
           "parche": {
-            "nombre": "DL3-castellano-prerelease2-launcher.xdelta",
-            "bytes": 39705290,
-            "sha256": "7d180f3d6389278e9276c05431d70703eb3c862f1cc8cd823ee035cfac52404b",
-            "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL3-castellano-prerelease2-launcher.xdelta"
+            "nombre": "DL3-castellano-prerelease3-launcher.xdelta",
+            "bytes": 39541044,
+            "sha256": "590ac5b84878e4becca08d41f14677009454ed2d4ceb530cac21c770987421a5",
+            "url": "https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease3/DL3-castellano-prerelease3-launcher.xdelta"
           },
           "anteriores": [
+            {
+              "bytes": 1469462336,
+              "sha256": "d5797d12c0647fd7c2410fe6feb79df5e57880cb78ecfedb887989050ca1828b"
+            },
             {
               "bytes": 1469460288,
               "sha256": "9f13088ec41c243ed2d0a7c0ab79a1effb46539b02f8f5525d5d53529495f28b"

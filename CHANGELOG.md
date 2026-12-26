@@ -2,6 +2,14 @@
 
 ## Juego 3 · Vandead Carnival
 
+### Pre-release 3 (26-12-2026)
+- «¡NUEVO RÉCORD!» sale entero. Antes se cortaba al final.
+- En la rueda de minijuegos los nombres ya no se montan: ahora pone Platos, Ataúdes, Alfombra, Algodón y Globos, y el nombre completo sale arriba.
+- En la galería, la barra de ayuda de abajo cabe entera y se queda quieta.
+- Más espacio entre los textos en la dificultad, las instrucciones de los minijuegos, los títulos de capítulo, el mapa y el rótulo «Tengo algo que decirte.».
+- Los diálogos son los mismos que en la pre-release 2. Tus partidas siguen valiendo.
+- Con el launcher, pulsa «Actualizar». A mano, aplica el parche sobre el `GAME.cpk` japonés, no sobre el de otra pre-release.
+
 ### Pre-release 2 (25-12-2026)
 - Repaso de los diálogos: 17 frases cambiadas tras la revisión de liln0e.
 - La fuente ya tiene «è», «à» y «û»: los nombres franceses salen con sus tildes («crème brûlée», «Glace à l'Eau», «Riz à l'Impératrice»).
@@ -17,6 +25,13 @@
 - Probado en Vita3K para Windows, por muestras: título, menús, extras, elegir historia y personaje, títulos de capítulo, el principio y algún trozo de las diez rutas, las dos historias de regalo y cinco de los diez minijuegos. Sin probar: el gran final, los otros cinco minijuegos, una PS Vita, un móvil y el juego entero de principio a fin.
 
 ## Juego 2 · More, Blood (Limited V Edition)
+
+### Pre-release 3 (26-12-2026)
+- En la galería, la barra de ayuda de abajo cabe entera y se queda quieta.
+- Títulos de capítulo corregidos: los capítulos del 07 al 10 ponen «historia», como en el original, y la cifra ya no toca el texto.
+- Más espacio entre los textos en los botones de nombre, las fichas de personaje y el rótulo «Tengo algo que decirte.».
+- Los diálogos son los mismos que en la pre-release 2. Tus partidas siguen valiendo.
+- Con el launcher, pulsa «Actualizar». A mano, aplica el parche sobre el `GAME.cpk` japonés, no sobre el de otra pre-release.
 
 ### Pre-release 2 (25-12-2026)
 - Repaso de los diálogos: 106 frases cambiadas tras la revisión de liln0e.

@@ -20,7 +20,7 @@ Origen: **juego** (pasa también en el japonés original) · **Vita3K** · **par
 | 5 | Al empezar otra partida, el hueco del nombre trae una «Y» que no se puede borrar | parche | sin arreglo. Solo pasa si ya habías jugado con una versión antigua del parche y el nombre «Yui», porque se quedó guardado en tus datos. Puedes seguir con «Yui» |
 | 6 | Quedan como en el original el logo, los títulos de las canciones, y Dark, Maniac, Ecstasy, Heaven, After Story, SKIP, AUTO, Opening y Ending | juego | se quedan así |
 
-## Juego 3 · Vandead Carnival (pre-release 2)
+## Juego 3 · Vandead Carnival (pre-release 3)
 
 | # | Problema | Origen | Estado |
 |---|---|---|---|

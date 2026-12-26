@@ -26,7 +26,7 @@ body:
     id: version
     attributes:
       label: Versión del parche
-      placeholder: "Juego 3 · Pre-release 2"
+      placeholder: "Juego 3 · Pre-release 3"
     validations:
       required: true
   - type: dropdown

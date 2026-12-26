@@ -41,8 +41,8 @@ imágenes con texto, con tildes y eñes y sin frases cortadas.
 *Looking for a Diabolik Lovers Spanish patch? [Read this page in English](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/README.en.md).*
 
 <p align="center">
-  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-Windows.exe"><b>⬇️ Descargar el launcher para Windows</b></a><br>
-  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-macOS.zip">macOS</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-Linux">Linux</a> · <a href="https://liln0e.github.io/diabolik-lovers-vita-es/launcher/">Android (web)</a><br>
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease3/DL-castellano-Windows.exe"><b>⬇️ Descargar el launcher para Windows</b></a><br>
+  <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease3/DL-castellano-macOS.zip">macOS</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease3/DL-castellano-Linux">Linux</a> · <a href="https://liln0e.github.io/diabolik-lovers-vita-es/launcher/">Android (web)</a><br>
   <a href="#instalacion">Cómo se usa</a> · <a href="https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md">PS Vita, Android, iPhone, Linux y macOS</a>
 </p>
 
@@ -113,8 +113,8 @@ ritmo. De momento lo pruebo en Vita3K; más adelante lo probaré en mi propia Vi
 | # | Juego | Title ID | Estado |
 |---|---|---|---|
 | 1 | Diabolik Lovers Haunted Dark Bridal (Limited V Edition) | `PCSG00272` | 🧪 Pre-release 3: texto 96,8 % · UI 100 % ([detalles](#progreso-juego-1)) |
-| 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 🧪 Pre-release 2: texto 79,7 % · interfaz hecha ([detalles](#progreso-juego-2)) |
-| 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 🧪 Pre-release 2: texto 79,1 % · interfaz hecha ([detalles](#progreso-juego-3)) |
+| 2 | Diabolik Lovers MORE,BLOOD Limited V Edition | `PCSG00476` | 🧪 Pre-release 3: texto 79,7 % · interfaz hecha ([detalles](#progreso-juego-2)) |
+| 3 | Diabolik Lovers VANDEAD CARNIVAL | `PCSG00472` | 🧪 Pre-release 3: texto 79,1 % · interfaz hecha ([detalles](#progreso-juego-3)) |
 | 4 | Diabolik Lovers DARK FATE | `PCSG00530` | 💤 Pendiente |
 | 5 | Diabolik Lovers LUNATIC PARADE | `PCSG00826` | 💤 Pendiente |
 | 6 | Diabolik Lovers LOST EDEN | `PCSG00910` | 💤 Pendiente |
@@ -158,7 +158,7 @@ Estos datos son de la **pre-release 3**, la versión publicada.
 
 ### 📊 Progreso del juego 2
 
-Estos datos son de la **pre-release 2**.
+Estos datos son de la **pre-release 3**.
 
 **Texto: 79,7 %** (39.527 de 49.598 mensajes)
 
@@ -186,7 +186,7 @@ Estos datos son de la **pre-release 2**.
 
 ### 📊 Progreso del juego 3
 
-Estos datos son de la **pre-release 2**.
+Estos datos son de la **pre-release 3**.
 
 **Texto: 79,1 %** (13.683 de 17.305 mensajes)
 
@@ -257,7 +257,7 @@ Puedes usar el launcher o hacerlo a mano; el resultado es el mismo.
 
 **Con el launcher (Vita3K)**
 
-1. Descárgalo para [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-macOS.zip) o [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease2/DL-castellano-Linux). En Android se usa la [versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/).
+1. Descárgalo para [Windows](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease3/DL-castellano-Windows.exe), [macOS](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease3/DL-castellano-macOS.zip) o [Linux](https://github.com/liln0e/diabolik-lovers-vita-es/releases/download/dl3-prerelease3/DL-castellano-Linux). En Android se usa la [versión web](https://liln0e.github.io/diabolik-lovers-vita-es/launcher/).
 2. Cierra Vita3K y abre el launcher. Si Windows o macOS te avisan, [aquí explico cómo seguir](https://github.com/liln0e/diabolik-lovers-vita-es/blob/main/docs/instalacion.md#avisos).
 3. Pulsa **Instalar**.
 
